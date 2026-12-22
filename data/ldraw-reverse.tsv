@@ -1,0 +1,934 @@
+part	way	brick	outcome	q	r	dx	dy	dz	mismatch
+87994	side	1x3f Horizontal pole	approx	0	1	0	0	0	0.127
+30374	side	4x1f Fence Board	twin	0	1	6	0	0	0.029
+24246	up	1x1F Tile	twin	0	0	0	0	0	0.054
+25269	up	1x1f half-round	twin	1	0	0	0	0	0.053
+25269	down	0.25x0.25F Corner	approx	3	5	0	0	0	0.188
+3024	up	1x1F	twin	0	0	0	0	0	0.000
+3024	down	0.25x0.25F Corner	approx	0	5	0	0	0	0.180
+3070a	up	1x1F Tile	twin	0	0	0	0	0	0.004
+3070a	down	0.25x0.25F Corner	approx	0	5	0	0	0	0.180
+3070b	up	1x1F Tile	twin	0	0	0	0	0	0.004
+3070b	down	0.25x0.25F Corner	approx	0	5	0	0	0	0.180
+6141	up	1x1F	twin	0	0	0	0	0	0.050
+85861	up	1x1F	twin	0	0	0	0	0	0.050
+98138	up	1x1F Tile	twin	0	0	0	0	0	0.054
+1126	up	1x2F Tile	twin	0	0	0	0	0	0.054
+15573	up	1x2F	twin	1	0	0	0	0	0.000
+1745	up	1x2F Half-round	twin	1	0	0	0	0	0.004
+1748	up	1x2F Half-round	twin	1	0	0	0	0	0.054
+2412a	up	1x2F Tile	twin	0	0	0	0	0	0.004
+2412b	up	1x2F Tile	twin	0	0	0	0	0	0.004
+3023a	up	1x2F	twin	1	0	0	0	0	0.000
+3023b	up	1x2F	twin	1	0	0	0	0	0.000
+3069a	up	1x2F Tile	twin	0	0	0	0	0	0.004
+3069b	up	1x2F Tile	twin	0	0	0	0	0	0.004
+35480	up	1x2F	twin	1	0	0	0	0	0.050
+3794a	up	1x2F	twin	1	0	0	0	0	0.000
+3794b	up	1x2F	twin	1	0	0	0	0	0.000
+49668	up	1x2F	approx	2	0	0	0	0	0.092
+96910	up	1x2F Tile	twin	0	0	0	0	0	0.004
+34103	up	1x3F	twin	1	0	0	0	0	0.000
+35459	down	1x3F	twin	1	5	0	0	0	0.020
+3623	up	1x3F	twin	1	0	0	0	0	0.000
+63864	up	1x3F Tile	twin	0	0	0	0	0	0.004
+77850	up	1x3F	twin	1	0	0	0	0	0.050
+2431	up	1x4F Tile	twin	0	0	0	0	0	0.004
+3710	up	1x4F	twin	1	0	0	0	0	0.000
+41740	up	1x4F	twin	1	0	0	0	0	0.000
+77845	up	1x4F	twin	1	0	0	0	0	0.050
+92593	up	1x4F	twin	1	0	0	0	0	0.000
+78329	up	1x5f	twin	1	0	0	0	0	0.003
+3666	up	1x6F	twin	1	0	0	0	0	0.000
+3666	side	1x5 Fence Board	twin	0	3	6	0	0	0.023
+6636	up	1x6F Tile	twin	0	0	0	0	0	0.004
+6636	side	1x5 Fence Board	twin	0	3	6	0	0	0.023
+3460	up	1x8F	twin	1	0	0	0	0	0.000
+4162	up	1x8F Tile	twin	0	0	0	0	0	0.004
+4477	up	1x10F	twin	1	0	0	0	0	0.000
+60479	up	1x12F	twin	1	0	0	0	0	0.000
+99784	up	1x12F	approx	0	0	0	0	0	0.126
+11203	up	2x2F	twin	0	0	0	0	0	0.000
+11203	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+14719	up	1x1F Corner Tile	twin	3	0	0	0	0	0.007
+14769	up	2x2F Round	approx	0	0	0	0	0	0.082
+14769	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.049
+15535	up	2x2F Tile	approx	0	0	0	0	0	0.075
+15535	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.068
+18674	up	2x2F Round	twin	0	0	0	0	0	0.032
+18674	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.049
+2420	up	1x1F Corner Tile	twin	3	0	0	0	0	0.054
+2654a	down	2x2 Octo Plate	approx	0	5	0	0	0	0.180
+2654a	up	2x2F Round	approx	0	0	0	0	0	0.149
+2654a	side	1x2 Octo Plate90	approx	2	1	0	6	0.001	0.078
+2654b	down	2x2 Disc	approx	0	5	0	0	0	0.248
+2654b	up	2x2F Round	approx	0	0	0	0	0	0.121
+2654b	side	1x2 Octo Plate90	approx	2	1	0	6	0	0.080
+26601	up	2x2F	twin	0	0	0	0	0	0.031
+26601	side	1x2 Octo Plate90	approx	0	2	0	6	0	0.200
+27263	up	1x1F Corner Tile	twin	3	0	0	0	0	0.038
+27925	up	1x1F Corner Tile	approx	2	0	0	0	0	0.120
+27925	side	1x2 Octo Plate90	approx	2	1	0	6	0	0.244
+3022	up	2x2F	twin	0	0	0	0	0	0.000
+3022	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+3068a	up	2x2F Tile	twin	0	0	0	0	0	0.004
+3068a	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+3068b	up	2x2F Tile	twin	0	0	0	0	0	0.004
+3068b	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+33909	up	2x2F	twin	0	0	0	0	0	0.000
+33909	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+3396	up	1x1F Corner Tile	approx	1	0	0	0	0	0.087
+3567	up	2x2F Tile	approx	0	0	0	0	0	0.080
+3567	side	1x2 Octo Plate90	twin	2	1	0	6	0	0.040
+4032a	up	2x2F Round	twin	0	0	0	0	0	0.043
+4032a	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.060
+4032b	up	2x2F Round	twin	0	0	0	0	0	0.000
+4032b	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.062
+4150	up	2x2F Round	approx	0	0	0	0	0	0.082
+4150	side	1x2 Octo Plate90	twin	2	1	0	6	0.001	0.049
+4740	up	2x2F Corner Macaroni	approx	0	0	0	0	0	0.223
+4740	down	2x2F Round	approx	0	5	0	0	0	0.096
+4740	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.070
+5520	up	2x2F Round	approx	0	0	0	0	0	0.082
+5520	side	1x2 Octo Plate90	approx	0	2	0	6	0	0.083
+7836	up	1x1F Corner Tile	approx	2	0	0	0	0	0.120
+7836	side	1x2 Octo Plate90	approx	2	1	0	6	0	0.244
+7904	up	2x2F	twin	0	0	0	0	0	0.052
+7904	side	1x2 Octo Plate90	approx	0	2	0	6	0	0.238
+79491	up	1x1F Corner Tile	approx	3	0	0	0	0	0.112
+79491	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.232
+8442	up	2x2F	twin	0	0	0	0	0	0.000
+8442	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.219
+87580	up	2x2F	twin	0	0	0	0	0	0.000
+87580	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.178
+u9251	up	1x1F Corner Tile	twin	3	0	0	0	0	0.041
+u9251	side	1x2 Octo Plate90	approx	0	1	0	6	0	0.226
+22385	up	2x3F Tile	approx	1	0	0	0	0	0.099
+26603	up	2x3F Tile	twin	0	0	0	0	0	0.004
+3021	up	2x3F	twin	1	0	0	0	0	0.000
+3176	up	2x3F	twin	0	0	0	0	0	0.014
+43722a	up	2x3F	approx	0	0	0	0	0	0.075
+43722a	down	2x3F Wedge L	twin	0	5	0	0	0	0.056
+43723a	up	2x3F	approx	0	0	0	0	0	0.075
+43723a	down	2x3F Wedge R	twin	0	5	0	0	0	0.055
+48995	up	2x3F Tile	twin	1	0	0	0	0	0.068
+73831	up	2x3F	twin	1	0	0	0	0	0.056
+21699	side	2x4F	approx	0	2	0	0	0	0.240
+3020	up	2x4F	twin	1	0	0	0	0	0.000
+3395	up	2x4F	twin	1	0	0	0	0	0.000
+41769a	up	2x4F	twin	0	0	0	0	0	0.065
+41769a	down	2x4F Wedge L	twin	0	5	0	0	0	0.061
+41770a	up	2x4F	twin	0	0	0	0	0	0.065
+41770a	down	2x4F Wedge R	twin	0	5	0	0	0	0.059
+65509	up	2x4F	twin	1	0	0	0	0	0.000
+66857	up	2x4F Tile	twin	1	0	0	0	0	0.067
+7531	up	2x4F	approx	1	0	0	0	0	0.152
+87079	up	2x4F Tile	twin	0	0	0	0	0	0.004
+u8200	up	2x4F	twin	1	0	0	0	0	0.000
+3315	up	2x5f	twin	0	0	0	0	0	0.012
+18980	up	2x6F	approx	1	0	0	0	0	0.106
+18980	side	2x5 Fence Board	approx	2	4	6	0	0	0.148
+3776	up	2x6F	twin	1	0	0	0	0	0.021
+3776	side	2x5 Fence Board	twin	0	3	6	0	0	0.024
+3795	up	2x6F	twin	1	0	0	0	0	0.000
+3795	side	2x5 Fence Board	twin	0	3	6	0	0	0.023
+69729	up	2x6F Tile	twin	0	0	0	0	0	0.004
+69729	side	2x5 Fence Board	twin	0	3	6	0	0	0.023
+3034	up	2x8F	twin	1	0	0	0	0	0.000
+u8201	up	2x8F	twin	1	0	0	0	0	0.000
+3832	up	2x10F	twin	1	0	0	0	0	0.000
+2445	up	2x12f	twin	1	0	0	0	0	0.003
+27934	up	2x12f	approx	1	0	0	0	0	0.086
+91988	up	2x14f	twin	1	0	0	0	0	0.003
+4282	up	2x16f	twin	1	0	0	0	0	0.003
+62743	up	2x16f	twin	0	0	0	0	0	0.050
+11212	up	3x3f	twin	0	0	0	0	0	0.003
+15397	up	3x3f	approx	0	0	0	0	0	0.151
+2450	up	3x3f	twin	0	0	0	0	0	0.068
+30357	up	3x3f	approx	0	0	0	0	0	0.076
+39613	up	3x3f	twin	0	0	0	0	0	0.054
+67095	up	3x3F Tile	approx	0	0	0	0	0	0.128
+68568	up	3x3f	approx	0	0	0	0	0	0.215
+77844	up	3x3f	approx	0	0	0	0	0	0.151
+79393	up	3x3F Tile	approx	0	0	0	0	0	0.240
+4859	up	3x4f	approx	1	0	0	0	0	0.134
+737	up	3x4f	twin	1	0	0	0	0	0.066
+7688	up	3x4f	approx	1	0	0	0	0	0.199
+88646	up	3x4f	twin	1	0	0	0	0	0.003
+35470	up	3x5f	approx	1	0	0	0	0	0.080
+18646	up	6x3F Half-round	twin	2	0	0	0	0	0.061
+2419	up	3x6f	twin	1	0	0	0	0	0.068
+6934	up	3x6f	twin	1	0	0	0	0	0.053
+77842	up	3x6f	approx	1	0	0	0	0	0.151
+50304	up	3x8f	approx	0	0	0	0	0	0.082
+50304	down	3x8 Wing L	approx	0	5	-0	-0	-0	0.100
+50305	up	3x8f	approx	0	0	0	0	0	0.082
+50305	down	3x8 Wing R	approx	0	5	0	-0	-0	0.103
+47397	up	3x12f	approx	0	0	0	0	0	0.114
+47397	down	3x12F Wedge R	twin	0	5	0	-0	0	0.053
+47398	up	3x12f	approx	0	0	0	0	0	0.114
+47398	down	3x12F Wedge L	twin	0	5	0	-0	0	0.050
+11833	up	4x4f Round	approx	0	0	0	0	0	0.107
+1751	up	4x4F Tile	twin	0	0	0	0	0	0.004
+1751	down	4x4F Corner Macaroni	approx	0	5	0	0	0	0.214
+2349a	up	4x4F	approx	0	0	0	0	0	0.107
+2349b	up	4x4F	approx	0	0	0	0	0	0.100
+2639	up	2x2F Corner Tile	twin	3	0	0	0	0	0.054
+27507	up	2x2F Corner Tile	approx	2	0	0	0	0	0.182
+3031	up	4x4F	twin	0	0	0	0	0	0.000
+30503	up	2x2F Corner Tile	approx	0	0	0	0	0	0.083
+30565	up	4x4f Round	approx	0	0	0	0	0	0.105
+30565	down	4x4F Corner Macaroni	approx	2	5	0	0	0	0.193
+32627	up	4x4f Round	twin	0	0	0	0	0	0.030
+3477	up	2x2F Corner Tile	approx	2	0	0	0	0	0.182
+35044	up	2x2F Corner Tile	approx	0	0	0	0	0	0.109
+4213	up	4x4F	twin	0	0	0	0	0	0.000
+4213	down	4x4F Corner Macaroni	approx	1	5	0	0	0	0.211
+43719	up	4x4F	approx	0	0	0	0	0	0.165
+60474	up	4x4f Round	twin	0	0	0	0	0	0.039
+6179	up	4x4F	twin	0	0	0	0	0	0.000
+6179	down	4x4F Corner Macaroni	approx	0	5	0	0	0	0.214
+64799	up	4x4F	approx	0	0	0	0	0	0.083
+7864	up	4x4F	twin	0	0	0	0	0	0.066
+27259	up	4x6F	approx	1	0	0	0	0	0.188
+3032	up	4x6F	twin	1	0	0	0	0	0.000
+3032	side	4x5 Fence Board	twin	0	3	6	0	0	0.023
+32059	up	4x6F	twin	3	0	0	0	0	0.025
+32059	side	4x5 Fence Board	approx	2	4	6	0	0	0.075
+3766	up	4x6F	approx	1	0	0	0	0	0.085
+3766	side	4x5 Fence Board	approx	0	3	6	0	0	0.147
+47407	up	4x6F	approx	1	0	0	0	0	0.166
+6180	up	4x6F	twin	1	0	0	0	0	0.000
+6180	side	4x5 Fence Board	twin	0	3	6	0	0	0.023
+709	up	4x6F	twin	1	0	0	0	0	0.003
+709	side	4x5 Fence Board	twin	0	3	6	0	0	0.029
+78168	up	4x6F	approx	3	0	0	0	0	0.172
+22888	up	4x8F	approx	1	0	0	0	0	0.118
+3035	up	4x8F	twin	1	0	0	0	0	0.000
+6576	up	4x8F	twin	1	0	0	0	0	0.000
+68297	up	4x8F	twin	1	0	0	0	0	0.036
+712a	up	4x8F	twin	3	0	0	0	0	0.016
+712b	up	4x8F	twin	3	0	0	0	0	0.020
+713a	up	4x8F	twin	3	0	0	0	0	0.016
+713b	up	4x8F	twin	3	0	0	0	0	0.020
+8165	up	4x8F	twin	1	0	0	0	0	0.050
+83496	down	4x8F	twin	1	5	0	0	0	0.020
+u8202	up	4x8F	twin	1	0	0	0	0	0.000
+u8204	up	4x8F	twin	1	0	0	0	0	0.018
+u8205	up	4x8F	twin	1	0	0	0	0	0.018
+14181	up	4x9f	twin	0	0	0	0	0	0.029
+2413	up	4x9f	twin	0	0	0	0	0	0.030
+3030	up	4x10F	twin	1	0	0	0	0	0.000
+3029	up	4x12F	twin	1	0	0	0	0	0.000
+4607	up	4x16F	twin	1	0	0	0	0	0.050
+8008	up	5x5f	approx	1	0	0	0	0	0.170
+711	up	5x6f	twin	1	0	0	0	0	0.006
+10202	up	6x6F	twin	0	0	0	0	0	0.050
+11213	up	6x6f Round	twin	0	0	0	0	0	0.034
+30062	up	6x6F	approx	0	0	0	0	0	0.176
+3958	up	6x6F	twin	0	0	0	0	0	0.000
+46342	up	6x6F	approx	0	0	0	0	0	0.076
+6003	up	6x6f Round	approx	0	0	0	0	0	0.070
+6106	up	6x6F	twin	0	0	0	0	0	0.069
+6881a	up	6x6F	twin	0	0	0	0	0	0.050
+6881b	up	6x6F	twin	0	0	0	0	0	0.050
+7212	up	6x6f Round	twin	0	0	0	0	0	0.066
+50303	up	6x7f	approx	2	0	0	0	0	0.074
+3036	up	6x8F	twin	1	0	0	0	0	0.000
+6320	up	6x8F	twin	1	0	0	0	0	0.050
+65474	up	6x8F	approx	1	0	0	0	0	0.148
+u8203	up	6x8F	twin	1	0	0	0	0	0.000
+3033	up	6x10F	twin	1	0	0	0	0	0.000
+3028	up	6x12F	twin	1	0	0	0	0	0.000
+30355	up	6x12F	twin	0	0	0	0	0	0.061
+30355	down	6x12 Wing R	twin	0	5	0	-0	0	0.044
+30356	up	6x12F	twin	0	0	0	0	0	0.061
+30356	down	6x12 Wing L	twin	0	5	0	-0	0	0.044
+6178	up	6x12F	twin	1	0	0	0	0	0.000
+3456	up	6x14f	twin	1	0	0	0	0	0.003
+3027	up	6x16F	twin	1	0	0	0	0	0.000
+3058a	up	6x16F	approx	1	0	0	0	0	0.119
+3058b	up	6x16F	approx	1	0	0	0	0	0.125
+6205	up	6x16F	twin	1	0	0	0	0	0.000
+3026	up	6x24F	twin	1	0	0	0	0	0.000
+30504	up	8x8F	approx	0	0	0	0	0	0.123
+4151a	up	8x8 Grill	twin	0	0	0	0	0	0.042
+4151b	up	8x8 Grill	twin	0	0	0	0	0	0.042
+4151c	up	8x8 Grill	twin	0	0	0	0	0	0.019
+4151c	down	8x8F Arrow	approx	0	5	-0	0	0	0.205
+41539	up	8x8F	twin	0	0	0	0	0	0.000
+41948	up	8x8F	approx	0	0	0	0	0	0.084
+6177	up	8x8F	approx	0	0	0	0	0	0.119
+65140	down	8x8 Grill	approx	0	5	0	0	0	0.181
+65140	up	8x8F	twin	0	0	0	0	0	0.066
+74611	down	8x8 Grill	approx	0	5	0	0	0	0.235
+74611	up	8x8F	approx	0	0	0	0	0	0.111
+728	up	8x11f	twin	1	0	0	0	0	0.003
+48288	up	8x16F	twin	1	0	0	0	0	0.050
+90498	up	8x16F	twin	1	0	0	0	0	0.050
+92438	up	8x16F	twin	1	0	0	0	0	0.000
+2401	up	10x10f	approx	0	0	0	0	0	0.114
+6063	up	10x10f	approx	0	0	0	0	0	0.165
+80031	up	10x10f	approx	0	0	0	0	0	0.077
+89523	up	10x10f	twin	0	0	0	0	0	0.058
+92584	up	10x10f	approx	0	0	0	0	0	0.106
+20482	up	Tomato	approx	0	0	0	0	0	0.204
+3386	up	1x1H	approx	0	0	0	0	0	0.095
+35464	up	1x1 Small Ramp	approx	1	0	0	0	0	0.140
+35464	down	1x1 Inverted Ramp	approx	1	5	0	0	0	0.189
+49307	up	1x1H	approx	0	0	0	0	0	0.092
+7818	up	1x1 Right Side Ramp	approx	0	0	0	0	0	0.093
+7818	down	1x1 Inverted Ramp	approx	1	5	0	0	0	0.129
+86996	up	1x1H	twin	0	0	0	0	0	0.003
+11477	up	1x2 Small Ramp	approx	3	0	0	0	0	0.244
+24201	up	1x2 Inverted Ramp	approx	3	0	0	0	-0.028	0.238
+3563	up	1x2H	approx	1	0	0	0	0	0.093
+3938	down	1x2 Right Side Ramp	approx	0	5	0	0	0	0.149
+3938	up	1x2H	approx	1	0	0	0	0	0.097
+5404	up	16.7° 1x2 Ramp	twin	2	0	0	0	-0.1	0.039
+5404	down	1x2 Inverted Ramp	approx	1	5	0	0	-0.1	0.168
+61409b	up	1x2 Small Ramp	twin	3	0	0	0	0.107	0.040
+61409b	down	1x2 Inverted Ramp	approx	1	5	0	0	0.107	0.126
+7769	down	8.53° 1x4 Ramp	approx	1	5	0	0	0	0.213
+7769	up	1x4H	approx	1	0	0	0	0	0.170
+79756	up	1x4H	approx	1	0	0	0	0	0.094
+4873	up	1x6 Rail	approx	3	0	0	0	0	0.101
+6140	up	1x6 Rail	approx	3	0	0	0	0	0.090
+109373	up	2x2H	twin	0	0	0	0	0	0.066
+109373	down	2x2 Small Ramp	approx	0	5	0	0	0	0.156
+15068	up	2x2 Small Ramp	approx	3	0	0	0	0	0.231
+41855	up	2x2H	approx	1	0	0	0	0	0.119
+41855	down	2x2 Inverted Ramp	approx	1	5	0	0	0	0.242
+4304	up	2x2 Small Ramp	approx	1	0	0	0	0	0.146
+4304	down	2x2 Inverted Ramp	approx	3	5	0	0	0	0.156
+47457	up	2x2H	approx	1	0	0	0	0	0.093
+47457	down	2x2 Inverted Ramp	approx	1	5	0	0	0	0.161
+5852	up	2x2 Small Ramp	approx	3	0	0	0	0	0.211
+6134	up	2x2 Inverted Ramp	approx	1	0	0	0	0	0.249
+7037	up	2x2 Inverted Ramp	approx	1	0	0	0	0	0.194
+7037	down	2x2 Small Ramp	approx	3	5	0	0	0	0.214
+71752	up	2x2H	twin	0	0	0	0	0	0.003
+7821	up	2x2 Small Ramp	approx	3	0	0	0	0	0.235
+79757	up	2x2H	approx	0	0	0	0	0	0.145
+99206	up	2x2 Small Ramp	approx	1	0	0	0	0	0.146
+99206	down	2x2 Inverted Ramp	approx	3	5	0	0	0	0.156
+61068	up	2x4 Curved Ramp	twin	2	0	0	0	0	0.040
+88930	up	2x4 Curved Ramp	twin	2	0	0	0	0	0.040
+4083	up	1x4x2 Studded Rail	approx	3	0	0	0	0	0.089
+2486	up	1x8x2 Rail	approx	1	0	0	0	0	0.114
+26604	up	1x1	twin	0	0	0	0	0	0.000
+26604	down	1h Panel Corner 1x	approx	0	5	0	0	0	0.106
+3005	up	1x1	twin	0	0	0	0	0	0.000
+3005	down	1h Panel Corner 1x	approx	0	5	0	0	0	0.106
+3062a	down	1x1	approx	0	5	0	0	0	0.070
+3062a	up	1x1 Round	twin	0	0	0	0	0	0.067
+3062b	up	1x1	twin	0	0	0	0	0	0.050
+3087c	up	1x1	approx	0	0	0	0	0	0.128
+3087c	down	1h Panel Corner 1x	approx	1	5	0	0	0	0.134
+3087cc01	up	1x1	approx	0	0	0	0	0	0.101
+3087cc01	down	1h Panel Corner 1x	approx	1	5	0	0	0	0.106
+36840	side	1x1 Vertical BOTTOM Ramp	approx	0	1	0	0	0	0.122
+36841	side	1x1 Vertical BOTTOM Ramp	approx	2	1	0	0	0	0.122
+4070	up	1x1 Slanted	twin	3	0	0	0	0	0.063
+4070	down	1x1 Vertical TOP Ramp	approx	2	5	0	0	0	0.187
+4589	up	1x1 Cone	twin	0	0	0	0	0	0.061
+4589	down	1x1 cone Inv	twin	0	5	0	0	0	0.055
+4733	up	1x1	twin	0	0	0	0	0	0.000
+4733	down	1h Panel Corner 1x	approx	0	5	0	0	0	0.106
+47905	up	1x1	twin	0	0	0	0	0	0.000
+47905	down	1h Panel Corner 1x	approx	0	5	0	0	0	0.106
+5848	up	1x1 half-round 90	approx	1	0	0	0	0	0.144
+59900	up	1x1	approx	0	0	0	0	0	0.080
+59900	down	1x1 cone Inv	twin	0	5	0	0	0	0.058
+6231	up	1h Panel Corner 1x	twin	1	0	0	0	0	0.053
+7126	up	1x1 half-round 90	approx	2	0	0	0	0	0.076
+7126	down	1x1 Vertical TOP Ramp	approx	2	5	0	0	0	0.179
+87087	up	1x1	twin	0	0	0	0	0	0.000
+87087	down	1h Panel Corner 1x	approx	0	5	0	0	0	0.106
+u9026	down	1x1	approx	0	5	0	0	0	0.070
+u9026	up	1x1 Round	twin	0	0	0	0	0	0.050
+32952	up	2x1 Left Side Ramp	approx	0	0	0	0	0	0.136
+71075a	up	2x1 Left Side Ramp	approx	0	0	0	0	0	0.186
+7729	up	2x1 Left Side Ramp	approx	0	0	0	0	0	0.136
+15444	up	1x1x2	twin	0	0	0	0	0	0.003
+29c	up	1x1x2	approx	0	0	0	0	0	0.142
+29cc01	up	1x1x2	approx	1	0	0	0	0	0.087
+14716	up	1x1x3	twin	0	0	0	0	0	0.003
+2453a	up	1x1x5	twin	0	0	0	0	0	0.000
+2453b	up	1x1x5	twin	0	0	0	0	0	0.000
+43888	up	1x1x6	twin	0	0	0	0	0	0.053
+11211	up	1x2	twin	1	0	0	0	0	0.000
+15571	up	45° Crest End	twin	1	0	0	0	0	0.057
+20310	up	-45° Ramp 1x	approx	2	0	0	0	0	0.079
+20310	down	45° Ramp 1x	approx	0	5	0	0	0	0.134
+23969	up	2x1 half-round 90	approx	2	0	0	0	0	0.168
+27c	up	1x2 Slanted	approx	3	0	0	0	0	0.200
+27c	down	1x2	approx	1	5	0	0	0	0.180
+27cc01	up	1x2	approx	1	0	0	0	0	0.102
+27cc01	down	1x2 Half-round	approx	1	5	0	0	0	0.189
+2877	up	1x2	twin	1	0	0	0	0	0.000
+3004	up	1x2	twin	1	0	0	0	0	0.000
+30136	up	1x2	twin	1	0	0	0	0	0.000
+3040a	down	-45° Ramp 1x	approx	0	5	0	0	0	0.117
+3040a	up	45° Ramp 1x	twin	2	0	0	0	0	0.013
+3040b	down	-45° Ramp 1x	approx	0	5	0	0	0	0.085
+3040b	up	45° Ramp 1x	twin	2	0	0	0	0	0.000
+3044a	down	-45° Ramp 1x	approx	0	5	0	0	0	0.242
+3044a	up	45° Crest 1x	twin	0	0	0	0	0	0.032
+3044b	down	-45° Ramp 1x	approx	0	5	0	0	0	0.211
+3044b	up	45° Crest 1x	twin	0	0	0	0	0	0.000
+3044c	down	-45° Ramp 1x	approx	0	5	0	0	0	0.203
+3044c	up	45° Crest 1x	twin	0	0	0	0	0	0.032
+3048a	up	45° Crest End	twin	1	0	0	0	0	0.057
+3048b	up	45° Crest End	twin	1	0	0	0	0	0.000
+3065	up	1x2	twin	1	0	0	0	0	0.000
+3134	up	1x2	twin	1	0	0	0	0	0.014
+3317	up	1x2	twin	1	0	0	0	0	0.017
+3665a	up	-45° Ramp 1x	twin	2	0	0	0	0	0.045
+3665a	down	45° Ramp 1x	twin	0	5	0	0	0	0.068
+3665b	up	-45° Ramp 1x	twin	2	0	0	0	0	0.000
+3665b	down	45° Ramp 1x	twin	0	5	0	0	0	0.070
+37352	up	2x1 half-round 90	approx	2	0	0	0	0	0.075
+37352	down	2x1 Vertical TOP Ramp	approx	2	5	0	0	0	0.168
+38583	up	-45° Ramp 1x	approx	1	0	0	0	0	0.137
+38583	down	45° Crest 1x	approx	1	5	0	0	0	0.176
+3937c01	up	1x2	twin	1	0	0	0	0	0.000
+4216	up	1x2	twin	1	0	0	0	0	0.021
+45	down	-45° Ramp 1x	approx	1	5	0	0	0	0.208
+45	up	45° Crest 1x	approx	1	0	0	0	0	0.094
+4865a	down	2x1 Vertical TOP Ramp	approx	2	5	0	0	0	0.248
+4865a	up	1h Panel 2x	twin	2	0	0	0	0	0.003
+4865b	down	1x1 Topless Ramp x2 Inverted	approx	1	5	-0	0	0	0.223
+4865b	up	1h Panel 2x	twin	2	0	0	0	0	0.053
+52107	up	1x2	twin	1	0	0	0	0	0.000
+5847	up	45° Ramp 1x	approx	0	0	0	0	0	0.239
+68013	up	1x2	approx	1	0	0	0	0	0.089
+68013	down	1x2 Half-round	twin	3	5	0	0	0	0.030
+7133	up	1x2	twin	1	0	0	0	0	0.000
+7134	up	2x1 half-round 90	approx	2	0	0	0	0	0.075
+7134	down	2x1 Vertical TOP Ramp	approx	2	5	0	0	0	0.205
+73825	side	2x1 Topless Ramp x1 Inverted	approx	1	2	0	0	0	0.222
+7534	up	1x2 half-round 90	approx	1	0	0	0	0	0.127
+77808	up	1x2	approx	1	0	0	0	0	0.140
+78666	down	-45° Ramp 1x	approx	1	5	0	0	0	0.096
+78666	up	45° Ramp 1x	twin	1	0	0	0	0	0.041
+79389	side	2x1 Topless Ramp x1 Inverted	approx	3	2	0	0	0	0.222
+86876	up	1x2	twin	1	0	0	0	0	0.000
+93095	down	-45° Ramp 1x	approx	1	5	0	0	0	0.244
+93095	up	1x2 Half-round	approx	1	0	0	0	0	0.157
+98283	up	1x2	twin	1	0	0	0	0	0.000
+99780	side	2x1 Vertical BOTTOM Ramp	approx	0	1	0	0	0	0.122
+99781	side	2x1 Vertical BOTTOM Ramp	approx	2	1	0	0	0	0.122
+18759	up	-45° Center Ramp 1x	twin	0	0	0	0	0	0.041
+18759	down	45° Center Ramp 1x	twin	0	5	0	0	0	0.065
+2341	up	-45° Center Ramp 1x	twin	0	0	0	0	0	0.064
+2341	down	45° Center Ramp 1x	twin	0	5	0	0	0	0.065
+3622	up	1x3	twin	1	0	0	0	0	0.000
+4286	down	-25° Ramp 1x	approx	0	5	0	0	0	0.078
+4286	up	25° Ramp 1x	twin	2	0	0	0	0	0.012
+4287a	up	-25° Ramp 1x	twin	2	0	0	0	0	0.063
+4287a	down	25° Ramp 1x	twin	0	5	0	0	0	0.064
+4287b	up	-25° Ramp 1x	twin	2	0	0	0	0	0.040
+4287b	down	25° Ramp 1x	twin	0	5	0	0	0	0.064
+4287c	up	-25° Ramp 1x	twin	2	0	0	0	0	0.000
+4287c	down	25° Ramp 1x	approx	0	5	0	0	0	0.071
+4490	up	1x3 Arch	twin	1	0	0	0	0	0.032
+4490	down	1x3 Arch Up	approx	1	5	0	0	0	0.112
+50950	down	-25° Ramp 1x	approx	0	5	0	0	0	0.164
+50950	up	1x3 Curved Ramp	twin	2	0	0	0	0	0.051
+70681	down	-25° Ramp 1x	approx	0	5	0	0	0	0.210
+70681	up	1x3 Curved Ramp	approx	2	0	0	0	0	0.133
+15207	up	1h Panel 4x	twin	2	0	0	0	0	0.053
+15533	up	1x4	twin	1	0	0	0	0	0.000
+16968	up	1x4	approx	1	0	0	0	0	0.073
+2653	up	1x4	approx	1	0	0	0	0	0.130
+3010	up	1x4	twin	1	0	0	0	0	0.000
+30137	up	1x4	twin	1	0	0	0	0	0.000
+30413	up	1h Panel 4x	twin	2	0	0	0	0	0.053
+30414	up	1x4	twin	1	0	0	0	0	0.000
+3066	up	1x4	twin	1	0	0	0	0	0.000
+3633	up	1h Panel 4x	approx	0	0	0	0	0	0.136
+3659	up	1x4 Arch	approx	1	0	0	0	0	0.071
+3659	down	1x4 Arch Up	approx	1	5	0	0	0	0.133
+4045b	up	4x1 half-round 90	approx	2	0	0	0	0	0.134
+5849	up	4x1 half-round 90	approx	2	0	0	0	0	0.075
+60477	up	1x4	approx	0	0	0	0	0	0.208
+60477	down	-18° Ramp 1x	approx	0	5	0	0	0	0.086
+3009	up	1x6	twin	1	0	0	0	0	0.000
+3067a	up	1x6	twin	1	0	0	0	0	0.000
+3067b	up	1x6	twin	1	0	0	0	0	0.000
+3455	up	1x6x1 Arch	twin	1	0	0	0	0	0.008
+3455	down	1x6x1 Arch Up	approx	1	5	0	0	0	0.095
+42022	up	1x6 Curved Ramp	twin	2	0	0	0	0	0.016
+42022	down	1x6 Curved Inverted	twin	0	5	0	0	0	0.063
+42023	up	1x6 Curved Inverted	twin	2	0	0	0	0	0.035
+42023	down	1x6 Curved Ramp	approx	0	5	0	0	0	0.087
+52501	up	1x6x1 Arch Up	approx	0	0	0	0	0	0.234
+92950	up	1x6x1 Arch	twin	1	0	0	0	0	0.036
+92950	down	1x6x1 Arch Up	approx	1	5	0	0	0	0.112
+3008	up	1x8	twin	1	0	0	0	0	0.000
+925	up	1x8	twin	1	0	0	0	0	0.000
+925a	up	1x8	twin	1	0	0	0	0	0.000
+6111	up	1x10	twin	1	0	0	0	0	0.000
+6112	up	1x12	twin	1	0	0	0	0	0.000
+4217	up	1x14	twin	1	0	0	0	0	0.003
+2465	up	1x16	twin	1	0	0	0	0	0.000
+22885	up	2x2 Left Side Ramp	approx	0	0	0	0	0	0.147
+25214	side	1x2 Octo Brick90	approx	2	1	0	0	0	0.239
+2817	side	2x2 Left Side Ramp	approx	1	3	0	0	0	0.127
+67329	up	2x2 Left Side Ramp	approx	0	0	0	0	0	0.147
+71076a	side	1x2 Octo Brick90	approx	0	1	0	0	0	0.248
+80796	up	2x2 Left Side Ramp	approx	0	0	0	0	0	0.147
+2377	up	2h Panel 2x	approx	0	0	0	0	0	0.210
+3081cc01	up	1x2x2	approx	1	0	0	0	0	0.087
+3081cc01	down	65° Ramp 1x	approx	1	5	0	0	0	0.213
+3245a	up	1x2x2	twin	1	0	0	0	0	0.003
+3245b	up	1x2x2	twin	1	0	0	0	0	0.003
+3245c	up	1x2x2	twin	1	0	0	0	0	0.003
+4864a	up	2h Panel 2x	twin	2	0	0	0	0	0.027
+4864b	up	2h Panel 2x	twin	2	0	0	0	0	0.027
+60032	up	2h Panel 2x	approx	0	0	0	0	0	0.210
+60481a	up	65° Ramp 1x	twin	2	0	0	0	0	0.008
+60481a	down	-65° Ramp 1x	twin	0	5	0	0	0	0.068
+60481b	up	65° Ramp 1x	twin	2	0	0	0	0	0.008
+60481b	down	-65° Ramp 1x	twin	0	5	0	0	0	0.052
+60592	up	1x2x2	approx	1	0	0	0	0	0.147
+772	up	1x2x2	twin	1	0	0	0	0	0.003
+87552	up	2h Panel 2x	approx	2	0	0	0	0	0.120
+90195	up	2h Panel 2x	approx	0	0	0	0	0	0.226
+22886	up	1x2x3	twin	1	0	0	0	0	0.003
+2362a	up	1x2x3	approx	1	0	0	0	0	0.211
+2362b	up	1x2x3	approx	1	0	0	0	0	0.211
+2449	up	-72° Ramp 1x	twin	2	0	0	0	0	0.004
+2449	down	72° Ramp 1x	twin	0	5	0	0	0	0.031
+4460a	down	-72° Ramp 1x	approx	0	5	0	0	0	0.084
+4460a	up	72° Ramp 1x	twin	2	0	0	0	0	0.005
+4460b	down	-72° Ramp 1x	approx	0	5	0	0	0	0.084
+4460b	up	72° Ramp 1x	twin	2	0	0	0	0	0.005
+60593	up	1x2x3	approx	1	0	0	0	0	0.169
+87544	up	1x2x3	approx	1	0	0	0	0	0.142
+26599	side	1x4x1.6	approx	2	3	0	0	0	0.152
+2454a	up	1x2x5	twin	1	0	0	0	0	0.000
+2454b	up	1x2x5	twin	1	0	0	0	0	0.000
+46212a	up	1x2x5	twin	1	0	0	0	0	0.000
+6806	side	1x2x5	approx	0	3	0	0	0	0.135
+88393	up	1x2x5	twin	1	0	0	0	0	0.021
+31cc01	up	1x3x2	approx	1	0	0	0	0	0.087
+31cc01	down	65° Center Ramp 1x	approx	3	5	0	0	0	0.248
+33243	up	1x3x2	approx	2	0	0	0	0	0.076
+33243	down	-65° Center Ramp 1x	approx	2	5	0	0	0	0.211
+6798	up	1x3x2	approx	1	0	0	0	0	0.160
+14718	up	2h Panel 4x	approx	2	0	0	0	0	0.120
+15332	up	1x4x2 Bars	twin	1	0	0	0	0	0.000
+19121	up	1x4x2 Bars	approx	1	0	0	0	0	0.160
+30055	up	1x4x2 Bars	twin	1	0	0	0	0	0.000
+3185	up	1x4x2 Fence	approx	0	0	0	0	0	0.153
+32932	up	1x4x2 Bars	approx	1	0	0	0	0	0.149
+33303	up	1x4x2 Picket	twin	0	0	0	0	0	0.059
+4088a	up	1x4x2	approx	1	0	0	0	0	0.146
+4088b	up	1x4x2	approx	1	0	0	0	0	0.146
+453cc01	up	1x4x2	approx	1	0	0	0	0	0.087
+4863	up	2h Panel 4x	approx	0	0	0	0	0	0.210
+5103	up	1x4x2	approx	1	0	0	0	0	0.093
+61345	up	2h Panel 4x	approx	0	0	0	0	0	0.210
+6182	up	1x4x2 Window	approx	0	0	0	0	0	0.238
+6187	up	1x4x2 Fence	approx	0	0	0	0	0	0.196
+u608	up	1x4x2	approx	3	0	0	0	0	0.157
+39266	up	1x5x2	twin	1	0	0	0	0	0.003
+12939	up	1x6x2 Arch	twin	1	0	0	0	0	0.035
+12939	down	1x6x2 Arch Up	approx	1	5	0	0	0	0.107
+15254	up	1x6x2 Arch	twin	1	0	0	0	0	0.022
+15254	down	1x6x2 Arch Up	approx	1	5	0	0	0	0.097
+30077	up	1x6x2	approx	1	0	0	0	0	0.147
+3307	up	1x6x2 Arch	twin	1	0	0	0	0	0.042
+3307	down	1x6x2 Arch Up	approx	1	5	0	0	0	0.115
+6183	up	1x6x2 Arch	approx	1	0	0	0	0	0.139
+6183	down	1x6x2 Arch Up	approx	1	5	0	0	0	0.184
+645cc01	up	1x6x2	approx	1	0	0	0	0	0.087
+51239	up	1x3x3	approx	1	0	0	0	0	0.182
+3755a	up	1x3x5	twin	1	0	0	0	0	0.000
+3755b	up	1x3x5	twin	1	0	0	0	0	0.000
+6079	up	1x8 Country Fence	twin	3	0	0	0	0	0.039
+4215b	up	1x4x3	approx	1	0	0	0	0	0.211
+49311	up	1x4x3	twin	1	0	0	0	0	0.003
+60581	up	1x4x3	approx	1	0	0	0	0	0.142
+6156	up	1x4x3	approx	1	0	0	0	0	0.207
+67440	up	1x4x3	approx	0	0	0	0	0	0.155
+604ac01	up	1x6x3	approx	1	0	0	0	0	0.082
+604bc01	up	1x6x3	approx	1	0	0	0	0	0.082
+40527	up	1x4x4	approx	1	0	0	0	0	0.201
+6154	up	1x4x4	approx	1	0	0	0	0	0.201
+2493a	up	1x4x5	approx	1	0	0	0	0	0.208
+2493b	up	1x4x5	approx	1	0	0	0	0	0.208
+4347c01	up	1x4x5	twin	1	0	0	0	0	0.000
+4463	up	5x4 Glass Pane	approx	1	0	0	0	0	0.223
+60808	up	1x4x5	twin	1	0	0	0	0	0.024
+34732	up	1x4x6	approx	1	0	0	0	0	0.112
+6160c01	up	1x4x6	twin	1	0	0	0	0	0.003
+6160c02	up	1x4x6	twin	1	0	0	0	0	0.003
+6160c03	up	1x4x6	twin	1	0	0	0	0	0.003
+6160c04	up	1x4x6	twin	1	0	0	0	0	0.003
+23405	up	1x6x5	twin	1	0	0	0	0	0.000
+2937	up	1x6x5	approx	2	0	0	0	0	0.214
+30249	up	1x6x5	approx	2	0	0	0	0	0.215
+3754	up	1x6x5	twin	1	0	0	0	0	0.000
+59349	up	1x6x5	twin	1	0	0	0	0	0.000
+64448	up	1x6x5	approx	1	0	0	0	0	0.148
+15627	up	1x6x6	twin	1	0	0	0	0	0.068
+7567	up	1x8x5	twin	1	0	0	0	0	0.003
+30528	up	1x8x6	approx	1	0	0	0	0	0.221
+13548	down	-45° Ramp Corner	approx	0	5	0	0	0	0.119
+13548	up	45° Ramp Corner	twin	1	0	0	0	0	0.043
+17485	up	2x2 Round	twin	0	0	0	0	0	0.065
+1750	up	45° Ramp 2x	approx	0	0	0	0	0	0.250
+2357	up	2x2 Corner	twin	0	0	0	0	0	0.000
+2458	up	2x2 Corner	approx	2	0	0	0	0	0.158
+2458	down	45° Ramp 2x	approx	0	5	0	0	0	0.187
+3003	up	2x2	twin	0	0	0	0	0	0.000
+30165	down	-45° Ramp 2x	approx	0	5	0	0	0	0.200
+30165	up	2x2	approx	0	0	0	0	0	0.110
+30367a	up	2x2 Round	twin	0	0	0	0	0	0.066
+30367a	down	2x2x1 Octo Cone Inv	approx	0	5	0	0	0	0.246
+30367b	up	2x2 Round	twin	0	0	0	0	0	0.066
+30367b	down	2x2x1 Octo Cone Inv	approx	0	5	0	0	0	0.246
+30367c	up	2x2 Round	twin	0	0	0	0	0	0.066
+30367c	down	2x2x1 Octo Cone Inv	approx	0	5	0	0	0	0.246
+3039	down	-45° Ramp 2x	approx	0	5	0	0	0	0.099
+3039	up	45° Ramp 2x	twin	2	0	0	0	0	0.013
+3043	down	-45° Ramp 2x	approx	0	5	0	0	0	0.222
+3043	up	45° Crest 2x	twin	0	0	0	0	0	0.032
+3045	down	-45° Ramp Corner	approx	0	5	0	0	0	0.096
+3045	up	45° Ramp Corner	twin	1	0	0	0	0	0.025
+3046	up	2x2	twin	0	0	0	0	0	0.024
+3049a	up	45° Crest 2x End	approx	3	0	0	0	0	0.074
+3049b	up	45° Crest 2x End	twin	3	0	0	0	0	0.047
+3049c	up	45° Crest 2x End	twin	3	0	0	0	0	0.047
+3049d	up	45° Crest 2x End	twin	3	0	0	0	0	0.047
+30526	up	-45° Ramp 2x	approx	2	0	0	0	0	0.118
+30526	down	45° Ramp 2x	approx	0	5	0	0	0	0.160
+3063a	up	2x2 Corner	approx	3	0	0	0	0	0.123
+3063b	up	2x2 Corner	approx	3	0	0	0	0	0.113
+3130	down	2x2	approx	0	5	0	0	0	0.188
+3130	up	45° Crest Plus	approx	0	0	0	0	0	0.200
+3262	down	-45° Ramp 2x	approx	0	5	0	0	0	0.236
+3262	up	2x2 Round	twin	0	0	0	0	0	0.066
+3660b	up	-45° Ramp 2x	twin	2	0	0	0	0	0.000
+3660b	down	45° Ramp 2x	twin	0	5	0	0	0	0.069
+3676	up	-45° Ramp Corner	approx	1	0	0	0	0	0.086
+3676	down	45° Ramp Corner	twin	0	5	0	0	0	0.062
+3941	up	2x2 Round	twin	0	0	0	0	0	0.000
+44675	down	-45° Ramp 2x	approx	0	5	0	0	0	0.100
+44675	up	45° Crest T	approx	3	0	0	0	0	0.089
+44728	side	2x1 Topless Ramp x2 Inverted	approx	3	2	0	0	0	0.218
+44865	up	2x2 Corner	approx	2	0	0	0	0	0.158
+44865	down	45° Ramp 2x	approx	0	5	0	0	0	0.170
+4588	down	2x2x1 Octo Cone Inv	approx	0	5	0	0	0	0.178
+4588	up	65° Ramp Cone	approx	0	0	0	0	0	0.159
+4727	up	2x2 Petals	approx	0	0	0	0	0	0.123
+4727	down	65° Ramp Cone	approx	0	5	0	0	0	0.198
+53540	up	-45° Ramp 2x	approx	2	0	0	0	0	0.119
+53540	down	45° Ramp 2x	approx	0	5	0	0	0	0.161
+5846	down	-45° Ramp 2x	approx	0	5	0	0	0	0.218
+5846	up	45° Crest Plus	approx	0	0	0	0	0	0.141
+5924	up	2x2 half-round 90	approx	3	0	0	0	0	0.185
+6143	up	2x2 Round	twin	0	0	0	0	0	0.042
+7261	up	-45° Ramp 2x	twin	2	0	0	0	0	0.041
+7261	down	45° Ramp 2x	approx	0	5	0	0	0	0.085
+76959	up	-45° Ramp 2x	approx	2	0	0	0	0	0.094
+76959	down	45° Ramp 2x	approx	0	5	0	0	0	0.118
+85080	up	2x2 Corner	approx	3	0	0	0	0	0.123
+85080	down	45° Crest Plus	approx	0	5	0	0	0	0.191
+87620	up	2x2 Corner	twin	3	0	0	0	0	0.031
+90258	up	2x2	twin	0	0	0	0	0	0.021
+91501	up	2x2 Corner	approx	1	0	0	0	0	0.215
+92947	up	2x2 Round	twin	0	0	0	0	0	0.042
+962	down	-45° Ramp Corner	approx	0	5	0	0	0	0.107
+962	up	45° Crest Corner	twin	2	0	0	0	0	0.026
+98100	down	2x2x1 Octo Cone Inv	approx	0	5	0	0	0	0.209
+98100	up	2x2 Round	approx	0	0	0	0	0	0.070
+99207	side	2x1 Topless Ramp x2 Inverted	approx	1	2	0	0	0	0.218
+u8101	up	2x2	twin	0	0	0	0	0	0.000
+24309	down	-25° Ramp 2x	approx	0	5	0	0	0	0.168
+24309	up	25° Ramp 2x	approx	2	0	0	0	0	0.167
+3002	up	2x3	twin	1	0	0	0	0	0.000
+3038	up	45° Ramp 3x	twin	2	0	0	0	0	0.016
+3038	down	-45° Ramp 3x	approx	0	5	0	0	0	0.096
+3042	down	-45° Ramp 3x	approx	0	5	0	0	0	0.219
+3042	up	45° Ramp 3x	approx	0	0	0	0	0	0.221
+3298	down	-25° Ramp 2x	approx	0	5	0	0	0	0.086
+3298	up	25° Ramp 2x	twin	2	0	0	0	0	0.012
+3747a	up	-25° Ramp 2x	approx	2	0	0	0	0	0.086
+3747a	down	25° Ramp 2x	twin	0	5	0	0	0	0.063
+3747b	up	-25° Ramp 2x	twin	2	0	0	0	0	0.008
+3747b	down	25° Ramp 2x	approx	0	5	0	0	0	0.071
+4730	up	45° 25° Adapter B	approx	3	0	0	0	0	0.118
+4920	up	-25° Ramp 2x	approx	2	0	0	0	0	0.218
+4920	down	25° Ramp 2x	approx	0	5	0	0	0	0.228
+6215	up	2x3	twin	1	0	0	0	0	0.039
+6232	up	45° 25° Adapter A	approx	1	0	0	0	0	0.121
+6564	up	45° 25° Adapter A	twin	2	0	0	0	0	0.059
+6565	up	45° 25° Adapter B	twin	0	0	0	0	0	0.060
+792c01	up	45° 25° Adapter A	approx	0	0	0	0	0	0.131
+792c01	down	25° Ramp 2x	approx	2	5	0	0	0	0.163
+792c02	up	45° 25° Adapter A	approx	0	0	0	0	0	0.131
+792c02	down	25° Ramp 2x	approx	2	5	0	0	0	0.163
+30000	up	2x4	approx	1	0	0	0	0	0.191
+3001	up	2x4	twin	1	0	0	0	0	0.000
+3001b	up	2x4	twin	1	0	0	0	0	0.000
+30363	up	2x4	approx	0	0	0	0	0	0.208
+30363	down	-18° Ramp 2x	approx	0	5	0	0	0	0.091
+3037	up	45° Ramp 4x	twin	2	0	0	0	0	0.013
+3037	down	-45° Ramp 4x	approx	0	5	0	0	0	0.092
+3041	up	45° Crest 4x	twin	0	0	0	0	0	0.031
+3041	down	-45° Ramp 4x	approx	0	5	0	0	0	0.215
+3709a	up	2x4	twin	1	0	0	0	0	0.069
+3709c	up	2x4	twin	1	0	0	0	0	0.069
+39789	up	2x4	twin	1	0	0	0	0	0.000
+41767	up	2x4	approx	0	0	0	0	0	0.082
+41767	down	2x4 Wedge L	approx	0	5	0	0	0	0.073
+41768	up	2x4	approx	0	0	0	0	0	0.082
+41768	down	2x4 Wedge R	approx	0	5	0	0	0	0.073
+43710	up	45° Ramp 4x	approx	1	0	0	0	0	0.212
+43710	down	-18° Ramp 2x	approx	0	5	0	0	0	0.232
+43711	up	45° Ramp 4x	approx	3	0	0	0	0	0.212
+43711	down	-18° Ramp 2x	approx	0	5	0	0	0	0.232
+43720	up	45° Ramp 4x	twin	3	0	0	0	0	0.064
+43720	down	-45° Ramp 4x	approx	3	5	0	0	0	0.158
+43721	up	45° Ramp 4x	twin	1	0	0	0	0	0.064
+43721	down	-45° Ramp 4x	approx	1	5	0	0	0	0.158
+47759	up	45° Ramp 4x	approx	2	0	0	0	0	0.224
+60189	up	2x4	twin	1	0	0	0	0	0.000
+60235	up	2x4	twin	1	0	0	0	0	0.000
+60237	up	2x4	twin	1	0	0	0	0	0.000
+60290	up	2x4	twin	1	0	0	0	0	0.000
+6192a	up	4x2 half-round 90	approx	0	0	0	0	0	0.075
+6192a	down	-45° Ramp 4x	approx	0	5	0	0	0	0.192
+6192b	up	4x2 half-round 90	approx	0	0	0	0	0	0.075
+6192b	down	-45° Ramp 4x	approx	0	5	0	0	0	0.192
+65551	up	2x4	twin	1	0	0	0	0	0.000
+65552	up	2x4	twin	1	0	0	0	0	0.000
+65559	up	2x4	twin	1	0	0	0	0	0.000
+7049a	up	2x4	twin	1	0	0	0	0	0.000
+7049a	down	45° Crest 4x	approx	0	5	0	0	0	0.248
+7049b	up	2x4	twin	1	0	0	0	0	0.000
+7049b	down	45° Crest 4x	approx	0	5	0	0	0	0.248
+7049c	up	2x4	twin	1	0	0	0	0	0.000
+7049c	down	45° Crest 4x	approx	0	5	0	0	0	0.248
+716a	up	2x4	approx	1	0	0	0	0	0.165
+716b	up	2x4	approx	1	0	0	0	0	0.165
+7525	up	45° Ramp 4x	approx	2	0	0	0	0	0.218
+7525	down	-45° Ramp 4x	approx	0	5	0	0	0	0.219
+792c03	up	2x4	approx	0	0	0	0	0	0.214
+u8100	up	2x4	twin	1	0	0	0	0	0.000
+23949	up	2x6	approx	1	0	0	0	0	0.139
+23949	down	2x6 Curved R Inv.	approx	1	5	0	-0	0	0.222
+2456	up	2x6	twin	1	0	0	0	0	0.000
+41747	up	2x6 Curved Ramp	approx	2	0	0	0	0	0.153
+41747	down	2x6 Curved Inverted	approx	0	5	0	0	0	0.226
+41748	up	2x6 Curved Ramp	approx	2	0	0	0	0	0.153
+41748	down	2x6 Curved Inverted	approx	0	5	0	0	0	0.225
+41764	up	2x6 Curved Inverted	approx	2	0	0	0	0	0.208
+41764	down	2x6 Curved Ramp	approx	0	5	0	0	0	0.198
+41765	up	2x6 Curved Inverted	approx	2	0	0	0	0	0.211
+41765	down	2x6 Curved Ramp	approx	0	5	0	0	0	0.195
+44126	up	2x6 Curved Ramp	twin	2	0	0	0	0	0.016
+44126	down	2x6 Curved Inverted	approx	0	5	0	0	0	0.084
+6249	up	2x6	approx	1	0	0	0	0	0.128
+3007	up	2x8	twin	1	0	0	0	0	0.000
+30520	up	2x8	twin	1	0	0	0	0	0.012
+4445	up	45° Ramp 8x	twin	2	0	0	0	0	0.016
+4445	down	-45° Ramp 8x	approx	0	5	0	0	0	0.088
+3006	up	2x10	twin	1	0	0	0	0	0.000
+30382	up	45° Ramp 16x	approx	2	0	0	0	0	0.196
+2462	up	25°Inv Ramp Corner	approx	3	0	0	0	0	0.150
+30505	up	25°Inv Ramp Corner	twin	1	0	0	0	0	0.053
+3675	down	-25° Ramp Corner	approx	0	5	0	0	0	0.073
+3675	up	25° Ramp Corner	twin	1	0	0	0	0	0.022
+4161	down	-25° Ramp 3x	approx	0	5	0	0	0	0.080
+4161	up	25° Ramp 3x	twin	2	0	0	0	0	0.015
+42862	down	-25° Ramp 3x	approx	1	5	0	0	0	0.173
+42862	up	25° Ramp 3x	approx	1	0	0	0	0	0.093
+48165	down	-25° Ramp 3x	approx	3	5	0	0	0	0.173
+48165	up	25° Ramp 3x	approx	3	0	0	0	0	0.093
+5152	down	3x3	approx	0	5	0	0	0	0.244
+5152	up	25°Inv Ramp Corner	approx	3	0	0	0	0	0.211
+73682	down	-25° Ramp Corner	approx	0	5	0	0	0	0.215
+73682	up	25° Ramp Corner	approx	1	0	0	0	0	0.185
+76797	down	-25° Ramp Corner	approx	0	5	0	0	0	0.182
+76797	up	25° Ramp Corner	approx	1	0	0	0	0	0.152
+99301	up	25°Inv Ramp Corner	twin	1	0	0	0	0	0.006
+3297	up	25° Ramp 4x	twin	2	0	0	0	0	0.012
+3297	down	-25° Ramp 4x	approx	0	5	0	0	0	0.076
+4861	up	45° / 25°  Ramp Cap	approx	2	0	0	0	0.01	0.096
+4861	down	-25° Ramp 4x	approx	0	5	0	0	0.01	0.231
+64225	up	45° / 25°  Ramp Cap	approx	2	0	0	0	0	0.146
+64225	down	-25° Ramp 4x	approx	0	5	0	0	0	0.250
+50955	up	3x10 Curved L	approx	0	0	0	0	0.003	0.099
+50956	up	3x10 Curved R	approx	0	0	0	0	0.003	0.100
+42060	up	25° Ramp 12x	approx	3	0	0	0	0	0.200
+42061	up	25° Ramp 12x	approx	1	0	0	0	0	0.197
+2399	up	4x4 Wedge Linked	twin	0	0	0	4.5	0	0.031
+50373	up	4x4 Wedge Linked	twin	0	0	0	4.5	0	0.032
+13349	up	4x4 Ramped Inv.	approx	2	0	0	0	0	0.078
+13349	down	4x4 Ramped	approx	0	5	0	0	0	0.082
+14413	up	4x4	approx	0	0	0	0	0	0.211
+22391	up	4x4 Ramped	approx	2	0	0	0	0	0.107
+22391	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.174
+2577	up	4x4	approx	0	0	0	0	0	0.113
+30182	up	4x4	twin	0	0	0	0	0	0.069
+43708	up	18° Ramp Corner	approx	1	0	0	0	0	0.073
+43708	down	-18° Ramp Corner	approx	0	5	0	0	0	0.169
+4747	up	4x4	approx	0	0	0	0	0	0.185
+4748	up	4x4	approx	0	0	0	0	0	0.241
+4748	down	18° Ramp 4x	approx	0	5	0	0	0	0.204
+47753	up	4x4 Ramped	approx	2	0	0	0	0	0.122
+47753	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.117
+48092	up	4x4 Corner Macaroni	approx	3	0	0	0	0	0.078
+4855	up	4x4 Ramped Inv.	approx	2	0	0	0	0	0.097
+4855	down	4x4 Ramped	approx	0	5	0	0	0	0.082
+4858	up	4x4 Taper	twin	0	0	0	0	-0	0.006
+4858	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.174
+48933	up	4x4 Ramped	twin	2	0	0	0	0	0.054
+48933	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.108
+5649	up	4x4 Corner Macaroni	approx	1	0	0	0	0	0.235
+5651	up	4x4 Corner Macaroni	approx	3	0	0	0	0	0.152
+6069	up	4x4 Ramped	twin	2	0	0	0	0	0.054
+6069	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.101
+6222	up	4x4	approx	0	0	0	0	0	0.113
+64867	up	4x4 Ramped	approx	2	0	0	0	0.002	0.097
+64867	down	4x4 Ramped Inv.	approx	0	5	0	0	0.002	0.145
+68325	down	4x4	approx	0	5	0	0	0	0.128
+702	up	4x4	approx	0	0	0	0	0	0.083
+79850	up	4x4	approx	0	0	0	0	0	0.240
+87081	up	4x4	approx	0	0	0	0	0	0.102
+93348	up	4x4 Taper	twin	0	0	0	0	-0	0.006
+93348	down	4x4 Ramped Inv.	approx	0	5	0	0	0	0.175
+2356	up	4x6	twin	1	0	0	0	0	0.000
+30183	down	4x6	approx	0	5	0	0	0	0.140
+30183	up	4x6 Ramped Inv.	approx	0	0	0	0	0	0.232
+32083	up	4x6	approx	0	0	0	0	0	0.093
+43712	up	4x6 Ramped	approx	0	0	0	0	-0	0.247
+43712	down	4x6 Ramped Inv.	approx	2	5	0	0	0	0.164
+43713	up	4x6 Ramped Inv.	approx	0	0	0	0	0	0.198
+43713	down	4x6 Ramped	approx	2	5	0	0	-0	0.230
+44042	up	4x6	twin	1	0	0	0	0	0.000
+4856	up	4x6 Ramped Inv.	twin	2	0	0	0	0	0.066
+4856	down	4x6 Ramped	approx	0	5	0	0	-0	0.167
+6153a	up	4x6	approx	2	0	0	0	0	0.207
+6153a	down	4x6 Ramped Inv.	approx	2	5	0	0	0	0.161
+6153b	up	4x6	approx	2	0	0	0	0	0.206
+6153b	down	4x6 Ramped Inv.	approx	2	5	0	0	0	0.162
+47974	up	4x8	approx	1	0	0	0	0	0.121
+30181	up	4x10	twin	1	0	0	0	0	0.062
+6212	up	4x10	twin	1	0	0	0	0	0.000
+4202	up	4x12	twin	1	0	0	0	0	0.000
+60033	up	4x12	twin	1	0	0	0	0	0.000
+45301	up	4x16 Curved	twin	0	0	0	-0	0	0.037
+6107	up	5x5	approx	0	0	0	0	0	0.236
+48147	up	5x8	approx	3	0	0	0	0	0.192
+18897	up	6x6	approx	0	0	0	0	0	0.108
+4509	up	6x6	approx	0	0	0	0	0	0.188
+32084	up	6x8	approx	0	0	0	0	0	0.197
+30076	up	6x10	approx	1	0	0	0	0	0.144
+4201	up	8x8	twin	0	0	0	0	0	0.000
+43802	up	8x8	twin	0	0	0	0	0	0.000
+4204	up	8x16	twin	1	0	0	0	0	0.000
+44041	up	8x16	twin	1	0	0	0	0	0.000
+733	up	10x10	twin	0	0	0	0	0	0.000
+700a	up	10x20	twin	1	0	0	0	0	0.000
+700b	up	10x20	twin	1	0	0	0	0	0.000
+52040	up	12x12	twin	0	0	0	0	0	0.003
+6162	up	12x12	approx	0	0	0	0	0	0.103
+30072	up	12x24	twin	1	0	0	0	0	0.000
+33230	up	16x16 Brick	twin	0	0	0	0	0	0.031
+20953	up	2x2x2 Octo T inv	approx	0	0	0	0	0	0.144
+20953	down	2x2x2 Octo Elbow	approx	0	5	0	0	0	0.157
+20953	side	2x2x2 Octo Elbow Horz	approx	3	1	0	0	0	0.139
+30151a	side	2x2 Octo Brick90	approx	2	1	0	0	0	0.087
+30151a	up	2x2x2 Octo Plus Vert	twin	0	0	0	0	0	0.045
+30151b	side	2x2 Octo Brick90	approx	2	1	0	0	0	0.087
+30151b	up	2x2x2 Octo Plus Vert	twin	0	0	0	0	0	0.045
+6039	side	2x2x2 Octo Elbow Horz	approx	0	1	0	0	0	0.200
+6039	up	2x2x2 Octo Elbow	approx	0	0	0	0	0	0.203
+73764	up	2x2x2 Octo Plus Plus	approx	0	0	0	0	0	0.151
+7527	side	2x2x2 Octo Plus Plus	approx	0	3	0	0	0	0.213
+8c01	side	2x2x2 Octo T Horz	approx	3	1	0	0	0	0.221
+8c02	side	2x2x2 Octo T Horz	approx	1	2	0	0	0	0.227
+19789	up	2x2x2Undercarriage	approx	0	0	0	0	0	0.216
+30361a	down	2x2x2	approx	0	5	0	0	0	0.181
+30361a	up	2x2x2 Octo	approx	0	0	0	0	0	0.123
+30361d	down	2x2x2	approx	0	5	0	0	0	0.181
+30361d	up	2x2x2 Octo	approx	0	0	0	0	0	0.130
+33287	up	2x2x2 Octo	approx	0	0	0	0	0	0.117
+3678a	up	65° Ramp 2x	twin	2	0	0	0	0	0.008
+3678a	down	-65° Ramp 2x	approx	0	5	0	0	0	0.158
+3678b	up	65° Ramp 2x	twin	2	0	0	0	0	0.012
+3678b	down	-65° Ramp 2x	approx	0	5	0	0	0	0.097
+3688	up	72° Ramp Cone	approx	0	0	0	0	0	0.110
+3688	down	2x2x2 cone Inv	approx	0	5	0	0	0	0.210
+3940a	up	2x2x2Undercarriage	approx	0	0	0	0	0	0.216
+3940b	up	2x2x2Undercarriage	approx	0	0	0	0	0	0.216
+3940c	up	2x2x2Undercarriage	approx	0	0	0	0	0	0.216
+3942a	up	72° Ramp Cone	twin	0	0	0	0	0	0.053
+3942a	down	2x2x2 Octo Cone Inv	approx	0	5	0	0	0	0.096
+3942b	up	72° Ramp Cone	twin	0	0	0	0	0	0.053
+3942b	down	2x2x2 Octo Cone Inv	approx	0	5	0	0	0	0.097
+3942c	up	2x2x2 Cone	twin	0	0	0	0	0	0.035
+3942c	down	2x2x2 Octo Cone Inv	approx	0	5	0	0	0	0.097
+49309	down	2x2x2 Cone	twin	0	5	0	0	0	0.055
+49309	up	2x2x2 cone Inv	approx	0	0	0	0	0	0.081
+5331	up	2x2x2 Octo	twin	0	0	0	0	0	0.065
+78886	up	65° Ramp Corner	twin	1	0	0	0	0	0.028
+78886	down	-65° Ramp Corner	approx	0	5	0	0	0	0.107
+30145	up	2x2x3	twin	0	0	0	0	0	0.000
+3684a	down	-72° Ramp 2x	approx	0	5	0	0	0	0.097
+3684a	up	72° Ramp 2x	twin	2	0	0	0	0	0.009
+3684c	down	-72° Ramp 2x	approx	0	5	0	0	0	0.097
+3684c	up	72° Ramp 2x	twin	2	0	0	0	0	0.009
+3685	down	-72° Ramp Corner	approx	0	5	0	0	0	0.085
+3685	up	72° Ramp Corner	twin	1	0	0	0	0	0.017
+30987	up	2x2x5	approx	1	0	0	0	0	0.185
+78594	up	2x2x5	approx	3	0	0	0	0	0.109
+30517	up	2x2x10	approx	0	0	0	0	0	0.108
+47855	side	2x2x10	approx	1	3	0	0	0	0.241
+58827	up	2x2x10	approx	0	0	0	0	0	0.078
+95347	up	2x2x10	twin	0	0	0	0	0	0.066
+47122	side	2x2x20	approx	1	3	0	0	0	0.241
+2434	up	2x4x2	twin	1	0	0	0	0	0.003
+24593	up	2x4x2	approx	1	0	0	0	0	0.188
+4744	up	2x4x2	twin	1	0	0	0	0	0.032
+6061a	up	2x4x2	twin	1	0	0	0	0	0.008
+6061b	up	2x4x2	twin	1	0	0	0	0	0.008
+6216	up	2x4x2 Beveled	approx	1	0	0	0	0	0.226
+73090a	up	2x6x2	twin	1	0	0	0	0	0.003
+73090b	up	2x6x2	twin	1	0	0	0	0	0.003
+2634c01	up	2x8x2	approx	1	0	0	0	0	0.232
+2634c02	up	2x8x2	approx	1	0	0	0	0	0.232
+89648c01	up	2x8x2	approx	1	0	0	0	0	0.235
+89648c02	up	2x8x2	approx	1	0	0	0	0	0.235
+89648c03	up	2x8x2	approx	1	0	0	0	0	0.235
+u8104	up	2x10x2	approx	1	0	0	0	0	0.239
+30144	up	2x4x3	twin	1	0	0	0	0	0.000
+4132	up	2x4x3 Tube	approx	0	0	0	0	0	0.128
+30075	up	2x6x3	approx	1	0	0	0	0	0.107
+6213	up	2x6x3	twin	1	0	0	0	0	0.000
+4743	up	2x8x3	approx	1	0	0	0	0	0.210
+30535	up	2x4x4	twin	1	0	0	0	0	0.029
+6259	up	2x4x4	approx	1	0	0	0	0	0.105
+7652	side	2x4x5 Wedge L	twin	2	3	0	0	0	0.054
+85941	up	2x4x5	approx	1	0	0	0	0	0.185
+6214	up	2x8x4	approx	1	0	0	0	0	0.121
+6236	up	2x6x6	approx	1	0	0	0	0	0.135
+3890	up	2x6x7	approx	1	0	0	0	0	0.090
+41749	up	2x3x8 Curved R	approx	0	0	0	0	-0.004	0.114
+41750	up	2x3x8 Curved L	approx	0	0	0	0	-0.004	0.113
+21229	up	4x4x2 Corner Bars	approx	2	0	0	0	0	0.096
+30056	up	4x4x2 Corner Bars	approx	2	0	0	0	0	0.096
+30185c01	up	Bay Window	twin	0	0	0	0	0	0.003
+30185c02	up	Bay Window	twin	0	0	0	0	0	0.003
+30185c03	up	Bay Window	twin	0	0	0	0	0	0.003
+30185c04	up	Bay Window	twin	0	0	0	0	0	0.003
+30185c05	up	Bay Window	twin	0	0	0	0	0	0.003
+48490	down	Bay Window	approx	2	5	0	0	0	0.221
+6159c01	up	4x4x3 Window Slanted	approx	0	0	0	0	0	0.141
+30562	up	4x4x6 Corner Wall	twin	3	0	0	0	0	0.065

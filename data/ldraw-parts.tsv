@@ -1,0 +1,803 @@
+part	title	cx	cy	cz	sx	sy	sz	cuboid
+0901	Baseplate 16 x 30 with Set 080 Yellow House Studs	0	2	0	600	320	4	baseplate 16x30x0
+0902	Baseplate 16 x 24 with Set 080 Small White House Studs	0	2	0	480	320	4	baseplate 16x24x0
+0903	Baseplate 16 x 24 with Set 080 Red House Studs	0	2	0	480	320	4	baseplate 16x24x0
+0904	Baseplate 16 x 24 with Set 080 Large White House Studs	0	2	0	480	320	4	baseplate 16x24x0
+1	Container Bookcase  2 x  4 x  4	0	48	0	80	40	96	box 2x4x12
+10202	Tile  6 x  6 with Groove and Underside Studs	0	4	0	120	120	8	tile 6x6x1
+109373	Brick  2 x  2 x  0.667 with Rubber Foot	0	8	0	40	40	16	
+10a	Baseplate 24 x 32 with Rounded Corners	0	2	0	640	480	4	baseplate 24x32x0
+10b	Baseplate 24 x 32 with Square Corners	0	2	0	640	480	4	baseplate 24x32x0
+11203	Tile  2 x  2 Inverted	0	4	0	40	40	8	
+11211	Brick  1 x  2 with Two Studs on One Side	0	12	0	40	20	24	
+11212	Plate  3 x  3	0	4	0	60	60	8	plate 3x3x1
+11213	Plate  6 x  6 Round with Hole and Snapstud	0	4	0	120	120	8	
+1126	Tile  1 x  2 with Rounded Ends	0	4	0	40	20	8	
+11477	Slope Brick Curved  2 x  1	0	-8	0	20	40	16	
+11833	Plate  4 x  4 Round with  2 x  2 Round Hole	0	4	0	80	80	8	
+12939	Arch  1 x  6 x  2 with Very Thin Top	0	24	0	120	20	48	
+13349	Wedge  4 x  4 Triple Inverted with Ribs between Studs	0	12	-30	80	80	24	
+13548	Slope Brick 45  2 x  2 Double Convex with 45 Corner	10	12	-10	40	40	24	
+14181	Wing  4 x  9 with Stud Notches	0	4	0.032	80	180.064	8	
+14413	Brick  4 x  4 Facet	0	12	0	80	80	24	
+14716	Brick  1 x  1 x  3	0	36	0	20	20	72	brick 1x1x9
+14718	Panel  1 x  4 x  2 with Hollow Studs	0	24	0	80	20	48	
+14719	Tile  2 x  2 Corner	10	4	10	40	40	8	
+14769	Tile  2 x  2 Round with Round Underside Stud	0	4	0	40.001	40.001	8	
+15068	Slope Brick Curved  2 x  2 x  0.667	0	-8	0	40	40	16	
+15207	Panel  1 x  4 x  1 with Rounded Corners, Thin Wall	0	12	0	80	20	24	
+15254	Arch  1 x  6 x  2 with Thin Top	0	24	0	120	20	48	
+15332	Fence Spindled  1 x  4 x  2 with 4 Studs	0	24	0	80	20	48	
+15397	Plate  3 x  3 Cross	0	4	0	60	60	8	
+15444	Brick  1 x  1 x  2 with Square Hole in 1 Side	0	24	0	20	20	48	
+15470	Plate  1 x  1 Round with Swirled Top	0	-8.992	0	20	20	17.985	
+15533	Brick  1 x  4 with Embossed Bricks	0	12	0	80	20	24	brick 1x4x3
+15535	Tile  2 x  2 Round with Hole	0	4	0	40.001	40.001	8	
+15571	Slope Brick 45  1 x  2 Triple with Bottom Stud Holder	0	12	0	40	20	24	
+15573	Plate  1 x  2 with Groove with 1 Centre Stud, without Understud	0	4	0	40	20	8	plate 1x2x1
+15627	Panel  1 x  6 x  6 with  4 x  2 Window Cutout	0	72	0	120	20	144	
+16968	Brick  1 x  4 Disk Shooter	0	12	0	80	20	24	
+1745	Plate  1 x  2 Half Round with 1 Centre Stud	0	4	0	40	20	8	
+1748	Tile  1 x  2 Half Round	0	4	0	40	20	8	
+17485	Brick  2 x  2 Round with Pin Holes	0	12	0	40	40.001	24	
+1750	Brick  2 x  2 x  1 with Curved Bottom	0	12	-10	40	40	24	
+1751	Tile  4 x  4	0	4	0	80	80	8	tile 4x4x1
+18646	Plate  3 x  6 Round Half with  1 x  2 Cutout	0	4	-30	120	60	8	
+18674	Plate  2 x  2 Round with  1 Centre Stud	0	4	0	40.001	40.001	8	
+18759	Slope Brick 45  3 x  1 Inverted Double with Inner Stopper Rings	0	12	0	20	60	24	
+18897	Brick  6 x  6 Round with Holes	0	12	0	120	120	24	
+18980	Plate  2 x  6 with Two Rounded Corners	0	4	0	120	40	8	
+19121	Fence Ornamented  1 x  4 x  2	0	24	0	80	20	48	
+19789	Support  2 x  2 x  2 Round with Open Hole and Reinforced Bottom	0	24	0	40	40	48	
+2	Container Drawers  4 x  4 x  4	0	48	0	80	80	96	box 4x4x12
+20310	Brick  1 x  1 with Scroll with Open Stud	0	12	-10	20	40	24	
+2042	Container Cupboard  2 x  6 x  7	0	84	0	120	40	168	box 2x6x21
+20482	Tile  1 x  1 Round with Pin and Pin Hole	0	0	0	20	20	16	
+20953	Brick Round Sphere  2 x  2 x  1.667 with Stud	0	20	0	40	40	40	
+210	Baseplate 16 x 22	0	2	0	440	320	4	baseplate 16x22x0
+21229	Fence Spindled  4 x  4 x  2 Quarter Round with  3 Studs	40	24	-40	80	80	48	
+21699	Bar  4L Lightsaber Blade with Cross Bar  2L	0	-40	0	40	8	80	
+22385	Tile  3 x  2 with Angled End	0	4	0	40	60	8	tile 2x3x1
+22391	Wedge  4 x  4 Pointed	0	12	-30	80	80	24	
+22885	Brick  1 x  2 x  1.667 with Studs on 1 Side	0	20	0	40	20	40	
+22886	Brick  1 x  2 x  3 without Understud	0	36	0	40	20	72	brick 1x2x9
+22888	Plate  4 x  8 Round Semicircle	0	4	0	160	80	8	
+23405	Panel  1 x  6 x  5 Corrugated	0	60	0	120	20	120	
+2341	Slope Brick 45  3 x  1 Inverted Double without Inner Stopper Rings	0	12	0	20	60	24	
+2349a	Hinge Car Roof  4 x  4 Sunroof without Ledges	0	4	0	80	80	8	
+2349b	Hinge Car Roof  4 x  4 Sunroof with Ledges	0	4	0	80	80	8	
+2352	Windscreen  2 x  4 x  3	0	36	-10	80	40	72	
+2356	Brick  4 x  6	0	12	0	120	80	24	brick 4x6x3
+2357	Brick  2 x  2 Corner	10	12	10	40	40	24	
+2358	Baseplate 32 x 32 Road 7-Stud Straight	0	2	0	640	640	4	baseplate 32x32x0
+2359	Baseplate 32 x 32 Road 7-Stud Curve	0	2	0	640	640	4	baseplate 32x32x0
+2360	Baseplate 32 x 32 Road 7-Stud T-Junction	0	2	0	640	640	4	baseplate 32x32x0
+2361	Baseplate 32 x 32 Road 7-Stud Crossroads	0	2	0	640	640	4	baseplate 32x32x0
+2362a	Panel  1 x  2 x  3 with Solid Studs	0	36	0	40	20	72	
+2362b	Panel  1 x  2 x  3 with Hollow Studs	0	36	0	40	20	72	
+2377	Window  1 x  2 x  2 Plane	0	24	0	40	20	48	
+23949	Slope Brick 45  2 x  6	0	12	-10	120	40	24	
+23969	Panel  1 x  2 x  1 Double Corner with Rounded Corners	0	12	0	40	20	24	
+2399	Wedge  3 x  4	0	12	-25.5	80	71	24	
+2401	Plate 10 x 10 without Corner	0	4	0	200	200	8	
+2412a	Tile  1 x  2 Grille without Groove	0	4	0	40	20	8	
+2412b	Tile  1 x  2 Grille with Groove	0	4	0	40	20	8	
+2413	Wing  4 x  9	0	4	0	80	180	8	
+2419	Plate  3 x  6 without Corners	0	4	0	120	60	8	
+2420	Plate  2 x  2 Corner	10	4	10	40	40	8	
+24201	Slope Brick Curved  2 x  1 Inverted	0	7.972	10	20	40.001	15.944	
+24246	Tile  1 x  1 with Rounded End	0	4	0	20	20	8	
+24309	Slope Brick Curved  3 x  2	0	12	0	40	60	24	
+2431	Tile  1 x  4 with Groove	0	4	0	80	20	8	tile 1x4x1
+2434	Brick  2 x  4 x  2 with Studs on Sides	0	24	0	80	40	48	
+2445	Plate  2 x 12	0	4	0	240	40	8	plate 2x12x1
+2449	Slope Brick 75  2 x  1 x  3 Inverted	0	36	-10	20	40	72	
+2450	Plate  3 x  3 without Corner	0	4	0	60	60	8	
+2453a	Brick  1 x  1 x  5 with Hollow Stud	0	60	0	20	20	120	brick 1x1x15
+2453b	Brick  1 x  1 x  5 with Solid Stud	0	60	0	20	20	120	brick 1x1x15
+2454a	Brick  1 x  2 x  5 with Hollow Studs and Asymmetric Inner Ridges	0	60	0	40	20	120	brick 1x2x15
+2454b	Brick  1 x  2 x  5 with Blocked Open Studs and Symmetric Inner Ridges	0	60	0	40	20	120	brick 1x2x15
+2456	Brick  2 x  6	0	12	0	120	40	24	brick 2x6x3
+2458	Brick  1 x  2 with Pin	0	12	-10	40	40	24	
+24593	Cylinder Half  2 x  4 x  2 with  1 x  2 Cutout	0	24	-20.001	80	40.002	48	
+2462	Brick  3 x  3 Facet	0	12	0	60	60	24	
+2465	Brick  1 x 16	0	12	0	320	20	24	brick 1x16x3
+2486	Bar  1 x  8 x  2	0	24	0	148	16	48	
+24866	Plate  1 x  1 with  5 Petals	0	4	0.272	19.853	19.543	8	plate 1x1x1
+2493a	Window  1 x  4 x  5 with Solid Studs	0	60	0	80	20	120	
+2493b	Window  1 x  4 x  5 with Hollow Studs	0	60	0	80	20	120	
+25214	Cylinder  2 x  2 Elbow with Axle Holes	-10	0	10	40	40	20	
+25269	Tile  1 x  1 Corner Round	0	4	0	20	20	8	
+2577	Brick  4 x  4 Corner Round	40	12	-40	80	80	24	
+2634c01	Window  2 x  8 x  2 Inverted Sloped with TransLightBlue Glass	0	24	-10	160	40	48	
+2634c02	Window  2 x  8 x  2 Inverted Sloped with Trans Brown Glass	0	24	-10	160	40	48	
+2639	Plate  4 x  4 Corner	20	4	20	80	80	8	
+2653	Brick  1 x  4 with Groove	0	12	0	80	20	24	brick 1x4x3
+2654a	Dish  2 x  2 with Rim	0	4	0	40.002	40.002	8	
+2654b	Dish  2 x  2 without Rim	0	4	0	40.001	40.001	8	
+2656	Container Cupboard  2 x  3 x  5	0	60	0	60	40	120	box 2x3x15
+26599	Plate  2 x  4 with Holes	0	10	0	40	80	20	
+26601	Plate  2 x  2 without Corner	0	4	0	40	40	8	
+26603	Tile  2 x  3	0	4	0	60	40	8	tile 2x3x1
+26604	Brick  1 x  1 with Studs on Two Adjacent Sides	0	12	0	20	20	24	
+27259	Plate  1 x  2 with  3 x  6 Hexagonal Extension with  2 Bars	0	4	-30	119.8	80	8	
+27263	Tile  2 x  2 Corner without Corner	10	4	10	40	40	8	
+27507	Tile  4 x  4 Corner Round	40	4	-40	80	80	8	
+27925	Tile  2 x  2 Corner Round	10	4	-10	40	40	8	
+27934	Plate  2 x 12 Modified with Hexagonal Textured Extension	100	4	0	240	40	8	
+27c	Window  1 x  2 x  1 Classic with Short Sill	0	12	0	40	20	24	
+27cc01	Window  1 x  2 x  1 Classic with Short Sill (Complete)	0	12	0	40	20	24	
+2817	Plate  2 x  2 with Holes	0	10	0	40	40	20	
+28598	Cone  2 x  2 x  3 Jagged	0	36	0	40.238	40.526	72	
+2877	Brick  1 x  2 with Grille	0	12	0	40	20	24	
+2937	Slope Brick 55  1 x  6 x  5 with Bottom Stud Holders	0	60	-40	20	120	120	
+29c	Window  1 x  1 x  2 Classic with Short Sill	0	24	0	20	20	48	
+29cc01	Window  1 x  1 x  2 Classic with Short Sill (Complete)	0	24	0	20	20	48	
+30000	Brick  2 x  2 with Pins and Axlehole	0	12	0	80	40	24	
+3001	Brick  2 x  4	0	12	0	80	40	24	brick 2x4x3
+3001b	Brick  2 x  4 with Hole in Top	0	12	0	80	40	24	
+3002	Brick  2 x  3	0	12	0	60	40	24	brick 2x3x3
+3003	Brick  2 x  2	0	12	0	40	40	24	brick 2x2x3
+30030	Baseplate 32 x 32 Racing	0	2	0	640	640	4	baseplate 32x32x0
+3004	Brick  1 x  2	0	12	0	40	20	24	brick 1x2x3
+3005	Brick  1 x  1	0	12	0	20	20	24	brick 1x1x3
+30055	Fence Spindled  1 x  4 x  2	0	24	0	80	20	48	
+30056	Fence Spindled  4 x  4 x  2 Quarter Round with  2 Studs	40	24	-40	80	80	48	
+3006	Brick  2 x 10	0	12	0	200	40	24	brick 2x10x3
+30062	Plate  6 x  6 Octagonal Open Center	0	4	0	120	120	8	
+3007	Brick  2 x  8	0	12	0	160	40	24	brick 2x8x3
+30072	Brick 12 x 24	0	12	0	480	240	24	brick 12x24x3
+30075	Brick  2 x  6 x  3 with Curved Ends	0	36	0	120	40	72	
+30076	Brick  4 x 10 with 4 Pins	0	12	0	200	120	24	
+30077	Fence  1 x  6 x  2	0	24	0	120	20	48	
+3008	Brick  1 x  8	0	12	0	160	20	24	brick 1x8x3
+3009	Brick  1 x  6	0	12	0	120	20	24	brick 1x6x3
+3010	Brick  1 x  4	0	12	0	80	20	24	brick 1x4x3
+30136	Brick  1 x  2 Log	0	12	0	40	19.799	24	
+30137	Brick  1 x  4 Log	0	12	0	80.002	20	24	
+30144	Brick  2 x  4 x  3	0	36	0	80	40	72	brick 2x4x9
+30145	Brick  2 x  2 x  3	0	36	0	40	40	72	brick 2x2x9
+30151a	Cylinder  2 x  2 x  1.667 with Dome Top and Blocked Hollow Stud	0	20	0	40	40	40	
+30151b	Cylinder  2 x  2 x  1.667 with Dome Top and Hollow Stud	0	20	0	40	40	40	
+30165	Brick  2 x  2 with Curved Top and  2 Studs on Top	0	12	0	40	40	24	
+30181	Brick  4 x 10 without Two Corners	0	12	0	200	80	24	
+30182	Slope Brick 45  4 x  4	0	12	0	80	80	24	
+30183	Slope Brick 45  6 x  4 Double Inverted	0	12	0	80	120	24	
+30185c01	Window Bay  3 x  8 x  6 with Trans Brown Glass	0	72	20	160	60	144	
+30185c02	Window Bay  3 x  8 x  6 with Trans-Blue Glass (Complete)	0	72	20	160	60	144	
+30185c03	Window Bay  3 x  8 x  6 with Trans-Light-Blue Glass	0	72	20	160	60	144	
+30185c04	Window Bay  3 x  8 x  6 with Clear Glass	0	72	20	160	60	144	
+30185c05	Window Bay  3 x  8 x  6 with Trans-Green Glass	0	72	20	160	60	144	
+3020	Plate  2 x  4	0	4	0	80	40	8	plate 2x4x1
+3021	Plate  2 x  3	0	4	0	60	40	8	plate 2x3x1
+3022	Plate  2 x  2	0	4	0	40	40	8	plate 2x2x1
+30225b	Baseplate 32 x 32 Road 8-Stud Dual	0	2	0	640	640	4	baseplate 32x32x0
+3023a	Plate  1 x  2 with Flat Pin	0	4	0	40	20	8	
+3023b	Plate  1 x  2	0	4	0	40	20	8	plate 1x2x1
+3024	Plate  1 x  1	0	4	0	20	20	8	plate 1x1x1
+30249	Slope Brick 55  1 x  6 x  5	0	60	-40	20	120	120	
+3026	Plate  6 x 24	0	4	0	480	120	8	plate 6x24x1
+3027	Plate  6 x 16	0	4	0	320	120	8	plate 6x16x1
+3028	Plate  6 x 12	0	4	0	240	120	8	plate 6x12x1
+3029	Plate  4 x 12	0	4	0	240	80	8	plate 4x12x1
+3030	Plate  4 x 10	0	4	0	200	80	8	plate 4x10x1
+3031	Plate  4 x  4	0	4	0	80	80	8	plate 4x4x1
+3032	Plate  4 x  6	0	4	0	120	80	8	plate 4x6x1
+3033	Plate  6 x 10	0	4	0	200	120	8	plate 6x10x1
+3034	Plate  2 x  8	0	4	0	160	40	8	plate 2x8x1
+3035	Plate  4 x  8	0	4	0	160	80	8	plate 4x8x1
+30355	Wing  6 x 12 Left	0	4	0	120	240	8	
+30356	Wing  6 x 12 Right	0	4	0	120	240	8	
+30357	Plate  3 x  3 with  2 x  2 Corner Round	20	4	20	60	60	8	
+3036	Plate  6 x  8	0	4	0	160	120	8	plate 6x8x1
+30361a	Cylinder  2 x  2 x  2 Robot Body without Bottom Axle Holder	0	14	0	40	40	48.001	
+30361d	Cylinder  2 x  2 x  2 Robot Body with Bottom Axle Holder	0	14	0	40	40	48	
+30363	Slope Brick 18  4 x  2	0	12	-30	40	80	24	
+30367a	Cylinder  2 x  2 with Dome Top with Blocked Stud	0	12	0	40.001	40.001	24	
+30367b	Cylinder  2 x  2 with Dome Top with Axle Hole and Blocked Stud	0	12	0	40.001	40.001	24	
+30367c	Cylinder  2 x  2 with Dome Top with Axle Hole and Hollow Stud	0	12	0	40.001	40.001	24	
+3037	Slope Brick 45  2 x  4	0	12	-10	80	40	24	
+30374	Bar  4L Lightsaber Blade	0	40	0	8	8	80	
+3038	Slope Brick 45  2 x  3	0	12	-10	60	40	24	
+30382	Wedge  2 x 12 Triple	0	12	-10	320	40	24	
+3039	Slope Brick 45  2 x  2	0	12	-10	40	40	24	
+30400	Brick  4 x 18 with Reinforced Underside	0	12	0	360	80	24	brick 4x18x3
+3040a	Slope Brick 45  2 x  1 without Centre Stud	0	12	-10	20	40	24	
+3040b	Slope Brick 45  2 x  1	0	12	-10	20	40	24	
+3041	Slope Brick 45  2 x  4 Double	0	12	0	80	40	24	
+30413	Panel  1 x  4 x  1 with Rounded Corners, Thick Wall	0	12	0	80	20	24	
+30414	Brick  1 x  4 with Studs on Side	0	12	0	80	20	24	
+3042	Slope Brick 45  2 x  3 Double	0	12	0	60	40	24	
+3043	Slope Brick 45  2 x  2 Double	0	12	0	40	40	24	
+3044a	Slope Brick 45  2 x  1 Double with Hollow Bottom	0	12	0	20	40	24	
+3044b	Slope Brick 45  2 x  1 Double	0	12	0	20	40	24	
+3044c	Slope Brick 45  2 x  1 Double with Bottom Stud Holder	0	12	0	20	40	24	
+3045	Slope Brick 45  2 x  2 Double Convex	10	12	-10	40	40	24	
+3046	Slope Brick 45  2 x  2 Double Concave	10	12	-10	40	40	24	
+30473	Baseplate 32 x 32 Canyon without Island	0	-70	0	640	640	148	baseplate 32x32x0
+3048a	Slope Brick 45  1 x  2 Triple without Bottom Stud	0	12	0	40	20	24	
+3048b	Slope Brick 45  1 x  2 Triple	0	12	0	40	20	24	
+3049a	Slope Brick 45  1 x  2 Double / Inverted with Centre Tube	0	12	10	40	40	24	
+3049b	Slope Brick 45  1 x  2 Double / Inverted	0	12	10	40	40	24	
+3049c	Slope Brick 45  1 x  2 Double / Inverted without Centre Stud	0	12	10	40	40	24	
+3049d	Slope Brick 45  1 x  2 Double / Inverted with Bottom Stud Holder	0	12	10	40	40	24	
+30503	Plate  4 x  4 without Corner	0	4	0	80	80	8	
+30504	Plate  8 x  8 without Corner	0	4	0	160	160	8	
+30505	Brick  3 x  3 without Corner	0	12	0	60	60	24	
+30517	Support  2 x  2 x 10 Girder Triangular	0	120	0	40	40	240	
+30520	Brick  2 x  8 with Axleholes and  6 Notches	0	12	0	160	40	24	
+30526	Brick  1 x  2 with 2 Pins	0	12	-10	40	40	24	
+30528	Arch  1 x  8 x  6	0	72	0	160	20	144	
+30535	Brick  2 x  4 x  4 with Propeller Housing	0	48	0	80	40	96	brick 2x4x12
+30562	Panel  4 x  4 x  6 Corner Round	40	72	-40	80	80	144	
+30565	Plate  4 x  4 with Corner Round	0	4	0	80	80	8	
+3058a	Plate  6 x 16 with Motor Cutout Type 1	0	4	0	320	120	8	
+3058b	Plate  6 x 16 with Motor Cutout Type 2	0	4	0	320	120	8	
+3062a	Brick  1 x  1 Round with Solid Stud	0	12	0	20	20	24	
+3062b	Brick  1 x  1 Round with Hollow Stud	0	12	0	20	20	24	
+3063a	Brick  2 x  2 Corner Round without Stud Notch	10	12	-10	40	40	24	
+3063b	Brick  2 x  2 Corner Round with Stud Notch	10	12	-10	40	40	24	
+3065	Brick  1 x  2 without Centre Stud	0	12	0	40	20	24	brick 1x2x3
+3066	Brick  1 x  4 without Centre Studs	0	12	0	80	20	24	brick 1x4x3
+3067a	Brick  1 x  6 without Centre Studs	0	12	0	120	20	24	brick 1x6x3
+3067b	Brick  1 x  6 without Centre Studs with Internal Ribs	0	12	0	120	20	24	brick 1x6x3
+3068a	Tile  2 x  2 without Groove	0	4	0	40	40	8	tile 2x2x1
+3068b	Tile  2 x  2 with Groove	0	4	0	40	40	8	tile 2x2x1
+3069a	Tile  1 x  2 without Groove	0	4	0	40	20	8	tile 1x2x1
+3069b	Tile  1 x  2 with Groove	0	4	0	40	20	8	tile 1x2x1
+3070a	Tile  1 x  1 without Groove	0	4	0	20	20	8	tile 1x1x1
+3070b	Tile  1 x  1 with Groove	0	4	0	20	20	8	tile 1x1x1
+3081cc01	Window  1 x  2 x  2 Classic with Short Sill (Complete)	0	24	0	40	20	48	
+3087c	Window  1 x  1 x  1 Classic with Short Sill	0	12	0	20	20	24	
+3087cc01	Window  1 x  1 x  1 Classic with Short Sill (Complete)	0	12	0	20	20	24	
+309	Baseplate 32 x 32 Road 7-Stud Refuge	0	2	0	640	640	4	baseplate 32x32x0
+30987	Cylinder Quarter  2 x  2 x  5 with  1 x  1 Cutout	20	60	-20	40	40	120	
+3130	Panel  2 x  2 x  1 Side Panels	0	-4	0	40	40	24	
+3134	Brick  1 x  2 with Cable Cutout	0	12	0	40	20	24	
+3176	Plate  3 x  2 with Hole	0	4	-10	40	60	8	
+3185	Fence Lattice  1 x  4 x  2	0	24	0	80	20	48	
+31cc01	Window  1 x  3 x  2 Classic with Short Sill (Complete)	0	24	0	60	20	48	
+32059	Plate  4 x  6 without Corners	0	4	0	120	80	8	
+32083	Slope Brick 45  6 x  4 Double	0	12	0	80	120	24	
+32084	Wedge  6 x  8 Triple with Cutout  4 x  4	0	12	0	120	160	24	
+3245a	Brick  1 x  2 x  2	0	24	0	40	20	48	brick 1x2x6
+3245b	Brick  1 x  2 x  2 with Inside Axle Holder	0	24	0	40	20	48	
+3245c	Brick  1 x  2 x  2 without Understud	0	24	0	40	20	48	brick 1x2x6
+3262	Cylinder  2 x  2 with Dome Top with Axle Hole and Vented Stud	0	12	0	40	40	24	
+32627	Plate  4 x  4 Round with Groove with Two Open Centre Studs	0	4	0	80	80	8	
+32932	Fence Ornamented  1 x  4 x  2 with Square Lattice	0	24	0	80	20	48	
+32952	Brick  1 x  1 x  1.667 with Studs on 1 Side	0	20	0	20	20	40	
+3297	Slope Brick 33  3 x  4	0	12	-20	80	60	24	
+3298	Slope Brick 33  3 x  2	0	12	-20	40	60	24	
+3299	Slope Brick 33  2 x  4 Double	0	17	0	80	40	14	
+3300	Slope Brick 33  2 x  2 Double	0	17	0	40	40	14	
+3307	Arch  1 x  6 x  2 with Thick Top and Reinforced Underside	0	24	0	120	20	48	
+3315	Hinge Plate  2 x  4 with Digger Bucket Holder	0	4	-10	40	100	8	
+3317	Brick  1 x  2 with Digger Bucket Arm Holder	0	12	0	40	20	24	brick 1x2x3
+33230	Brick 16 x 16 Quarter Circle	0	12	0	320	320	24	
+33243	Brick  1 x  3 x  2 Curved Top	0	24	-20	20	60	48	
+33287	Cylinder  2 x  2 x  2.4 with Dome Top and Slots	0	-24	0	40	40	48	
+33303	Fence  1 x  4 x  2 Picket	0	24	0	80	20	48	
+3334	Baseplate 16 x 24	0	2	0	480	320	4	baseplate 16x24x0
+3386	Plate  1 x  1 x  0.667 Half Round with Open Side Stud	0	8	0	20	20	16	
+33909	Plate  2 x  2 with 2 Studs on One Edge	0	4	0	40	40	8	
+3395	Tile  2 x  4 Inverted with Groove	0	4	0	80	40	8	
+3396	Tile  2 x  2 with Two  1 x  1 Curved Cutouts	0	4	0	40	40	8	
+34103	Plate  1 x  3 with  2 Studs Offset	0	4	0	60	20	8	plate 1x3x1
+3455	Arch  1 x  6	0	12	0	120	20	24	
+3456	Plate  6 x 14	0	4	0	280	120	8	plate 6x14x1
+3460	Plate  1 x  8	0	4	0	160	20	8	plate 1x8x1
+3471	Plant Tree Pyramidal  4 x  4 x  6.667 Type 1	0	-71.5	0	87.9	88	159	
+34732	Panel  1 x  4 x  6 Wavy	0	72	0	80	20	144	
+3477	Tile  4 x  4 Corner Round Type 2	40	4	-40	80	80	8	
+3497	Baseplate  8 x 24	0	2	0	480	160	4	baseplate 8x24x0
+35044	Plate  4 x  4 with  3 x  3 Quarter Circle Cutout	0	4	0	80	80	8	
+35459	Tile  1 x  3 Inverted with Bar Hole	0	4	0	60	20	8	
+35464	Slope Brick 45  1 x  1 Double	0	-8	0	20	20	16	
+35470	Plate  3 x  5 Cloud Shape with  3 Studs	0	4	0	100	60	8	plate 3x5x1
+35480	Plate  1 x  2 with Round Ends and 2 Open Studs	0	4	0	40	20	8	
+3563	Brick  1 x  2 x  0.667 with Curved Top	0	-8	0	40	20	16	
+3567	Tile  2 x  2 Round Inverted with Groove	0	4	0	40	40	8	
+3622	Brick  1 x  3	0	12	0	60	20	24	brick 1x3x3
+3623	Plate  1 x  3	0	4	0	60	20	8	plate 1x3x1
+3633	Fence Lattice  1 x  4 x  1	0	12	0	80	20	24	
+3645	Baseplate 24 x 40	0	2	0	800	480	4	baseplate 24x40x0
+3659	Arch  1 x  4	0	12	0	80	20	24	
+3660b	Slope Brick 45  2 x  2 Inverted with Flat Bottom Pin with Inner Stopper Ring	0	12	-10	40	40	24	
+3665a	Slope Brick 45  2 x  1 Inverted without Inner Stopper Ring	0	12	-10	20	40	24	
+3665b	Slope Brick 45  2 x  1 Inverted with Inner Stopper Ring	0	12	-10	20	40	24	
+3666	Plate  1 x  6	0	4	0	120	20	8	plate 1x6x1
+367	Baseplate 24 x 24 with Studs on 3 Sides	0	2	0	480	480	4	baseplate 24x24x0
+3675	Slope Brick 33  3 x  3 Double Convex	20	12	-20	60	60	24	
+3676	Slope Brick 45  2 x  2 Inverted Double Convex	10	12	-10	40	40	24	
+3678a	Slope Brick 65  2 x  2 x  2 without Centre Tube	0	24	-10	40	40	48	
+3678b	Slope Brick 65  2 x  2 x  2 with Centre Tube	0	24	-10	40	40	48	
+36840	Bracket  1 x  1 -  1 x  1 Up	0	-2	-2	20	24	20	
+36841	Bracket  1 x  1 -  1 x  1 Down	0	10	-2	20	24	20	
+3684a	Slope Brick 75  2 x  2 x  3 with Hollow Studs	0	36	-10	40	40	72	
+3684c	Slope Brick 75  2 x  2 x  3 with Solid Studs	0	36	-10	40	40	72	
+3685	Slope Brick 75  2 x  2 x  3 Double Convex	10	36	-10	40	40	72	
+3688	Slope Brick 75  2 x  2 x  2 Quadruple Convex	0	24	0	40	40	48	
+3709a	Brick  2 x  4 with Top/Side/End Holes and Hollow Studs	0	12	0	80	40	24	
+3709c	Brick  2 x  4 with Top/Side/End Holes and Solid Studs	0	12	0	80	40	24	
+3710	Plate  1 x  4	0	4	0	80	20	8	plate 1x4x1
+3713	Technic Bush with Two Flanges	0	0	0	18	20	18	
+37352	Brick  1 x  2 with Curved Top	0	12	0	40	20	24	
+374	Baseplate 16 x 32 with Rounded Corners	0	2	0	640	320	4	baseplate 16x32x0
+3747a	Slope Brick 33  3 x  2 Inverted without Ribs between Studs	0	12	-20	40	60	24	
+3747b	Slope Brick 33  3 x  2 Inverted with Ribs between Studs	0	12	-20	40	60	24	
+3754	Brick  1 x  6 x  5	0	60	0	120	20	120	brick 1x6x15
+3755a	Brick  1 x  3 x  5 without Inner Ridges	0	60	0	60	20	120	brick 1x3x15
+3755b	Brick  1 x  3 x  5 with Inner Ridges	0	60	0	60	20	120	brick 1x3x15
+3766	Plate  4 x  6 with Rounded Ends	0	4	0	120	80	8	
+3776	Plate  2 x  6 with Underside Worm Gear Rack	0	4	0	120	40	8	plate 2x6x1
+37762	Cylinder  1 x  1.333 with  0.5L Bar and Bar Hole	0	-12.25	0	14.5	14.5	39.5	
+3794a	Plate  1 x  2 without Groove with 1 Centre Stud	0	4	0	40	20	8	plate 1x2x1
+3794b	Plate  1 x  2 with Groove with 1 Centre Stud	0	4	0	40	20	8	plate 1x2x1
+3795	Plate  2 x  6	0	4	0	120	40	8	plate 2x6x1
+3811	Baseplate 32 x 32	0	2	0	640	640	4	baseplate 32x32x0
+3813	Bar Pointed  1.1L with Towball	0	0	11.65	16	39.3	16	
+3832	Plate  2 x 10	0	4	0	200	40	8	plate 2x10x1
+3857	Baseplate 16 x 32 with Square Corners	0	2	0	640	320	4	baseplate 16x32x0
+38583	Brick  1 x  1 with Half Arch on Opposite Sides	0	12	0	40	20	24	
+385a	Baseplate 50 x 50 Road 3-way Curve	0	2	0	1000	1000	4	baseplate 50x50x0
+3865	Baseplate  8 x 16	0	2	0	320	160	4	baseplate 8x16x0
+3867	Baseplate 16 x 16	0	2	0	320	320	4	baseplate 16x16x0
+3890	Panel  2 x  6 x  7 with Window Hole	0	84	0	120	40	168	
+39266	Brick  1 x  5 x  2	0	24	0	100	20	48	brick 1x5x6
+3933	Wing  4 x  8 Left	-0.645	4	0	78.71	160	8	
+3934	Wing  4 x  8 Right	0.645	4	0	78.71	160	8	
+3937c01	Hinge  1 x  2	0	12	0	40	20	24	
+3938	Hinge  1 x  2 Top	0	8	0	40	20	16	
+3940a	Support  2 x  2 x  2 Round with Blind Hole	0	24	0	40	40	48	
+3940b	Support  2 x  2 x  2 Round with Open Hole and Stud Holders	0	24	0	40	40	48	
+3940c	Support  2 x  2 x  2 Round with Blind Hole and Bottom Stud Holders	0	24	0	40	40	48	
+3941	Brick  2 x  2 Round without Reinforcement	0	12	0	40.001	40.001	24	
+3942a	Cone  2 x  2 x  2 with Solid Stud	0	24	0	40	40	48	
+3942b	Cone  2 x  2 x  2 with Hollow Stud and Axlehole Teeth	0	24	0	40	40	48	
+3942c	Cone  2 x  2 x  2 with Hollow Stud Open	0	24	0	40	40	48	
+3947	Baseplate 32 x 32 with Craters	0	-24.262	0	640	640	56.524	baseplate 32x32x0
+3958	Plate  6 x  6	0	4	0	120	120	8	plate 6x6x1
+39613	Plate  3 x  3 Heart Shape	-0	4	0	60.001	60.001	8	
+397	Baseplate 10 x 16	0	2	0	320	200	4	baseplate 10x16x0
+39789	Brick  2 x  4 with  3 Axleholes Vertical	0	12	0	80	40	24	
+400	Baseplate 14 x 14 with Rounded Corners	0	2	0	280	280	4	baseplate 14x14x0
+4032a	Plate  2 x  2 Round with Axlehole	0	4	0	40.001	40.001	8	
+4032b	Plate  2 x  2 Round with Reduced Axlehole	0	4	0	40.001	40.001	8	
+4045b	Brick  1 x  4 with Curved Top and Corners	0	12	0	80	20	24	
+40527	Window  1 x  4 x  4 with Door Holder	0	48	0	80	20	96	
+4070	Brick  1 x  1 with Headlight	0	12	0	20	20	24	brick 1x1x3
+4083	Bar  1 x  4 x  2 with Studs	0	24	0	76	16	48	
+4088a	Brick  1 x  4 x  2 with Centre Stud Top without Underside Reinforcement	0	24	0	80	20	48	brick 1x4x6
+4088b	Brick  1 x  4 x  2 with Centre Stud Top with Underside Reinforcement	0	24	0	80	20	48	brick 1x4x6
+4132	Window  2 x  4 x  3	0	36	0	80	40	72	
+4150	Tile  2 x  2 Round with Cross Underside Stud	0	4	0	40.001	40.001	8	
+4151a	Plate  8 x  8 with Grille without Hole	0	4	0	160	160	8	
+4151b	Plate  8 x  8 with Grille and Hole	0	4	0	160	160	8	
+4151c	Plate  8 x  8 with Recessed Grille with Diamond-Shaped Centre Hole	0	4	0	160	160	8	
+41539	Plate  8 x  8	0	4	0	160	160	8	plate 8x8x1
+4161	Slope Brick 33  3 x  3	0	12	-20	60	60	24	
+4162	Tile  1 x  8	0	4	0	160	20	8	tile 1x8x1
+41740	Plate  1 x  4 with Two Studs and Groove	0	4	0	80	20	8	plate 1x4x1
+41747	Wedge  2 x  6 Double Right	-10	12	-40	40	120	24	
+41748	Wedge  2 x  6 Double Left	10	12	-40	40	120	24	
+41749	Slope Brick Round  3 x  8 x  2 Right	-20	24	-60	60	160	48	
+41750	Slope Brick Round  3 x  8 x  2 Left	20	24	-60	60	160	48	
+41764	Wedge  2 x  6 Double Inverted Right	0	12	0	40	120	24	
+41765	Wedge  2 x  6 Double Inverted Left	0	12	0	40	120	24	
+41767	Wedge  4 x  2 Right	0	12	0	40	80	24	
+41768	Wedge  4 x  2 Left	0	12	0	40	80	24	
+41769a	Wing  2 x  4 Right without Chamfer	0	4	0	40	80	8	
+41770a	Wing  2 x  4 Left without Chamfer	0	4	0	40	80	8	
+41855	Slope Brick Rounded  2 x  2 x  0.667	0	8	-10	40	40	16	
+4186	Baseplate 48 x 48	0	2	0	960	960	4	baseplate 48x48x0
+4187	Baseplate  8 x 32	0	2	0	640	160	4	baseplate 8x32x0
+41948	Plate  8 x  8 with Rounded End	0	4	0	160	160	8	
+4201	Brick  8 x  8	0	12	0	160	160	24	brick 8x8x3
+4202	Brick  4 x 12	0	12	0	240	80	24	brick 4x12x3
+42022	Slope Brick Curved  6 x  1	0	12	-40	20	120	24	
+42023	Slope Brick Curved  6 x  1 Inverted	0	12	-40	20	120	24	
+4204	Brick  8 x 16	0	12	0	320	160	24	brick 8x16x3
+42060	Wedge 12 x  3 x  1 Double Rounded Right	-20	12	-110	60	240	24	
+42061	Wedge 12 x  3 x  1 Double Rounded Left	20	12	-110	60	240	24	
+4213	Hinge Car Roof  4 x  4	0	4	0	80	80	8	
+4215b	Panel  1 x  4 x  3 with Hollow Studs	0	36	0	80	20	72	
+4216	Brick  1 x  2 with Groove	0	12	0	40	20	24	brick 1x2x3
+4217	Brick  1 x 14 with Groove	0	12	0	280	20	24	brick 1x14x3
+425	Baseplate 32 x 32 Road 9-Stud Layby	0	2	0	640	640	4	baseplate 32x32x0
+4282	Plate  2 x 16	0	4	0	320	40	8	plate 2x16x1
+4286	Slope Brick 33  3 x  1	0	12	-20	20	60	24	
+42862	Wedge  3 x  3 Sloped Left	0	12	0	60	60	24	
+4287a	Slope Brick 33  3 x  1 Inverted with Notch and Thick Front	0	12	-20	20	60	24	
+4287b	Slope Brick 33  3 x  1 Inverted with Notch, Stud Blocker and Thick Front	0	12	-20	20	60	24	
+4287c	Slope Brick 33  3 x  1 Inverted with Notch, Stud Blocker and Thin Front	0	12	-20	20	60	24	
+4304	Plate  2 x  2 x  0.667 with Two Studs On Side and Two Raised with Partial Closed Understud	0	8	10	40	40	16	
+4347c01	Window  1 x  4 x  5 with Fixed Glass (Complete)	0	60	0	80	20	120	
+43708	Slope Brick 18  4 x  4 Corner	30	12	-30	80	80	24	
+43710	Wedge  4 x  2 Double Left	10	12	-30	40	80	24	
+43711	Wedge  4 x  2 Double Right	-10	12	-30	40	80	24	
+43712	Wedge  6 x  4 Triple Curved	0	12	-40	80	120	24	
+43713	Wedge  6 x  4 Triple Curved Inverted	0	12	-40	80	120	24	
+43719	Wing  4 x  4 with  2 x  2 Cutout	0	4	20	80	80	8	
+43720	Wedge  4 x  2 Sloped Right	0	12	0	40	80	24	
+43721	Wedge  4 x  2 Sloped Left	0	12	0	40	80	24	
+43722a	Wing  2 x  3 Right without Chamfer	0	4	0	40	60	8	
+43723a	Wing  2 x  3 Left without Chamfer	0	4	0	40	60	8	
+43802	Brick  8 x  8 with Reinforced Underside	0	12	0	160	160	24	brick 8x8x3
+43888	Brick  1 x  1 x  6 Round with Square Base	0	72	0	20	20	144	
+44041	Brick  8 x 16 with Reinforced Underside	0	12	0	320	160	24	brick 8x16x3
+44042	Brick  4 x  6 with Reinforced Underside	0	12	0	120	80	24	brick 4x6x3
+44126	Slope Brick Curved  6 x  2	0	12	-40	40	120	24	
+44336	Baseplate 32 x 32 Road 6-Stud Straight	0	2	0	640	640	4	
+44341	Baseplate 32 x 32 Road 6-Stud T-Junction	0	2	0	640	640	4	
+44342	Baseplate 32 x 32 Road 6-Stud Curve	0	2	0	640	640	4	
+44343	Baseplate 32 x 32 Road 6-Stud Crossroads	0	2	0	640	640	4	
+4445	Slope Brick 45  2 x  8	0	12	-10	160	40	24	
+4460a	Slope Brick 75  2 x  1 x  3 with Open Stud	0	36	-10	20	40	72	
+4460b	Slope Brick 75  2 x  1 x  3 with Hollow Stud	0	36	-10	20	40	72	
+4463	Window  1 x  4 x  5 Curved Top	0	60	0	80	20	120	
+44675	Slope Brick Curved Top  2 x  2 x  1 with Dimples	0	12	0	40	40	24	
+44728	Bracket  1 x  2 -  2 x  2 Down	0	20	-2	40	24	40	
+4477	Plate  1 x 10	0	4	0	200	20	8	plate 1x10x1
+4478	Baseplate 32 x 32 Road 9-Stud Driveway	0	2	0	640	640	4	baseplate 32x32x0
+44865	Brick  1 x  2 with Pin with Bottom Stud Holder	0	12	-10	40	40	24	
+4490	Arch  1 x  3	0	12	0	60	20	24	
+45	Tile  1 x  2 with Ball	0	-4	0	40	20	24	
+4509	Slope Brick 33  6 x  6 Double	0	12	0	120	120	24	
+45301	Wedge  4 x 16 Triple Curved	0	12	-120	80	320	24	
+4532	Container Cupboard  2 x  3 x  2 with Solid Studs	0	24	0	60	40	48	box 2x3x6
+4534	Container Cupboard  2 x  3 x  4	0	48	0	60	40	96	box 2x3x12
+453cc01	Window  1 x  4 x  2 Classic with Short Sill (Complete)	0	24	0	80	20	48	
+455	Baseplate 16 x 24 with Rounded Corners	0	2	0	480	320	4	baseplate 16x24x0
+4588	Brick  1 x  1 Round with Fins	0	12	0	40	40	24	
+4589	Cone  1 x  1	0	12	0	20	20	24	
+4607	Plate  4 x 16 with Rounded Corners and 3 Groups of 2 x 4 Studs	0	4	0	320	80	8	
+46212a	Brick  1 x  2 x  5 with Hollow Studs without Inner Ridges	0	60	0	40	20	120	brick 1x2x15
+46342	Plate  6 x  6 with Heart Shape	0	4	0	120	120	8	
+47122	Brick  2 x 24 with Grooves and  2 Top Pegs	0	4	0	480	40	40	
+4727	Plant Flower  2 x  2 Leaves	0	12	0	40	40	24	
+4728	Plant Flower  2 x  2 with Hollow Stud	0	12	0	39.363	39.999	24	
+4730	Brick  2 x  2 with Pin	10	12	0	60	40	24	
+4733	Brick  1 x  1 with Studs on Four Sides	0	12	0	20	20	24	
+4738a	Container Treasure Chest with Slots	0	15	0	104	40	34	
+47397	Wing  3 x 12 Left	0	4	0	60	240	8	
+47398	Wing  3 x 12 Right	0	4	0	60	240	8	
+4740	Dish  2 x  2 Inverted	0	4	0	40	40	8	
+47407	Wing  4 x  6 with  2 x  2 Cutout	0	4	0	120	80	8	
+4743	Arch  2 x  8 x  3	0	36	0	160	40	72	
+4744	Brick  2 x  4 x  2 with Curved Top	0	24	0	80	40	48	
+47457	Slope Brick Curved  2 x  2 x   2/3 Triple with Two Top Studs	0	8	-10	40	40	16	
+4747	Brick  2 x  4 with Coupling, Male	0	12	-20	80	80	24	
+4748	Brick  2 x  4 with Coupling, Female	0	12	-20	80	80	24	
+47753	Wedge  4 x  4 Triple Curved without Studs	0	12	0	80	80	24	
+47759	Wedge  2 x  4 Triple	0	12	-10	80	40	24	
+47855	Brick  2 x 12 with Grooves and  2 Top Pegs	0	4	0	240	40	40	
+47905	Brick  1 x  1 with Studs on Two Opposite Sides	0	12	0	20	20	24	
+47974	Brick  4 x  8 Round Half Circle	0	12	-40	160	80	24	
+48092	Brick  4 x  4 Corner Round	40	12	-40	80	80	24	
+48147	Brick  4 x  8 Round Half Circle with Two Pins	0	12	-30	160	100	24	
+48165	Wedge  3 x  3 Sloped Right	0	12	0	60	60	24	
+48288	Tile  8 x 16	0	4	0	320	160	8	tile 8x16x1
+48490	Panel Wall  3 x  8 x  6	0	72	0	160	60	144	
+4855	Wedge  4 x  4 Triple Inverted without Ribs between Studs	0	12	-30	80	80	24	
+4856	Wedge  6 x  4 Inverted	0	12	10	80	120	24	
+4858	Wedge  4 x  4	0	12	-30	80	80	24	
+4859	Wing  3 x  4 with  1 x  2 Cutout without Stud Notches	0	4	10	80	60	8	
+4861	Slope Brick 45  3 x  4 Double / 33	0	12.01	-20	80	60	24.02	
+4863	Window  1 x  4 x  2 Plane	0	24	0	80	20	48	
+4864a	Panel  1 x  2 x  2 with Solid Studs	0	24	0	40	20	48	
+4864b	Panel  1 x  2 x  2 with Hollow Studs	0	24	0	40	20	48	
+4865a	Panel  1 x  2 x  1 with Square Corners	0	12	0	40	20	24	
+4865b	Panel  1 x  2 x  1 with Rounded Corners	0	12	0	40	20	24	
+4873	Bar  1 x  6 with Studs Open	0	12	0	116	16	24	
+48933	Wedge  4 x  4 Triple with Stud Notches	0	12	-30	80	80	24	
+48995	Tile  2 x  3 Rounded with Hole	0	4	-10	40	60	8	
+49059	Baseplate 20 x 26 with 12 x 18 Hole	0	2	0	520	400	4	baseplate 20x26x0
+4920	Brick 1 x 2 with Click Rotation Pin	0	12	-20	40	60	24	
+49307	Brick  1 x  1 x  0.667 with Curved Top	0	-8	0	20	20	16	
+49309	Cone  2 x  2 x  2 Inverted	0	24	0	40	40	48	
+49311	Brick  1 x  4 x  3	0	36	0	80	20	72	brick 1x4x9
+49668	Plate  1 x  1 with Tooth In-line	0	4	-10	20	40	8	
+50303	Wing  7 x  6 with Stud Notches	0	4	0	120	140	8	
+50304	Wing  3 x  8 Pentagonal Right	0	4	0	60	160	8	
+50305	Wing  3 x  8 Pentagonal Left	0	4	0	60	160	8	
+50373	Wedge  3 x  4 with Stud Notches	0	12	-25.5	80	71	24	
+50950	Slope Brick Curved  3 x  1	0	12	0	20	60	24	
+50955	Wedge 10 x  3 x  1 Double Rounded Left	20	12.003	-90	60	200	24.005	
+50956	Wedge 10 x  3 x  1 Double Rounded Right	-20	12.003	-90	60	200	24.005	
+5103	Fence Ornamented  1 x  4 x  2 with Circles	0	24	0	80	20	48	
+51239	Window  1 x  3 x  3 Frame	0	36	0	60	20	72	
+5152	Brick  3 x  3 Corner Round	30	12	-30	60	60	24	
+51595	Baseplate 16 x 16 Driveway	0	2	0	320	320	4	baseplate 16x16x0
+52040	Brick 12 x 12 with 3 Pin Holes on Sides & Axle Holes in Corners	0	12	0	240	240	24	
+52107	Brick  1 x  2 with Studs on Sides	0	12	0	40	20	24	
+52501	Slope Brick 45  6 x  1 Double Inverted with Open Centre	0	12	0	20	120	24	
+5331	Cylinder  2 x  2 x  2 with Crystallized Dome Top	0	24	0	40	40	48	
+53540	Brick  1 x  2 with  2 Pins with Squared Centre Hole	0	12	-10	40	40	24	
+5404	Slope Brick 18  2 x  1 x  0.667	0	-7.9	0	20	40	15.8	
+54200	Slope Brick 31  1 x  1 x  0.667	0	-7.8	0	20	20	15.6	
+54383	Wing  3 x  6 Right	0.5	4	0	59	120	8	
+54384	Wing  3 x  6 Left	-0.5	4	0	59	120	8	
+5520	Tile  2 x  2 with Rounded End	0	4	0	40	40	8	
+5649	Brick  4 x  4 Corner Round with Slope 45 Chamfer	40	12	-40	80	80	24	
+5651	Brick  4 x  4 x  1 Corner Round with Curved Top	40	12	-40	80	80	24	
+5846	Brick  2 x  2 x  1 with Curved Corner Top	-10	12	-10	40	40	24	
+5847	Brick  1 x  2 x  1 with Curved Bottom	0	12	-10	20	40	24	
+5848	Brick  1 x  1 x  1 Round Quarter Dome with Curved Top	10	12	-10	20	20	24	
+5849	Brick  1 x  4 with Curved Top without Understuds	0	12	0	80	20	24	
+5852	Brick  2 x  2 x  0.667 Quarter Circle with Curved Top	0	-8	0	40	40	16	
+58827	Support  2 x  2 x 10 Girder Triangular with Axlehole	0	120	0.001	40.002	40.001	240	
+5924	Brick  2 x  2 x  1 Corner Round with Curved Top	10	12	-10	40	40	24	
+59349	Panel  1 x  6 x  5	0	60	0	120	20	120	
+59900	Cone  1 x  1 with Stop	0	12	0	20	20	24	
+6003	Plate  6 x  6 with  4 x  4 Round Corner	0	4	0	120	120	8	
+60032	Window  1 x  2 x  2 Plane with Single Hole Top and Bottom for Glass	0	24	0	40	20	48	
+60033	Brick  4 x 12 with Reinforced Underside	0	12	0	240	80	24	brick 4x12x3
+60189	Brick Braille 2 x 4 with 1 Stud (DOTS-1)	0	12	0	80	40	24	
+60235	Brick Braille 2 x 4 with 3 Studs (DOTS-235)	0	12	0	80	40	24	
+60237	Brick Braille 2 x 4 with 2 Studs (DOTS-34)	0	12	0	80	40	24	
+6024	Baseplate 32 x 32 Canyon with Island	0	-70	0	640	640	148	baseplate 32x32x0
+60290	Brick Braille 2 x 4 with 6 Studs (DOTS-123456)	0	12	0	80	40	24	
+6039	Cone  2 x  2 x  1.667 Octagonal	0	20	0	40	40	40	
+60474	Plate  4 x  4 Round with Hole and Snapstud	0	4	0	80	80	8	
+60477	Slope Brick 18  4 x  1	0	12	-30	20	80	24	
+60479	Plate  1 x 12	0	4	0	240	20	8	plate 1x12x1
+60481a	Slope Brick 65  2 x  1 x  2 with Symmetric Stud Holder	0	24	-10	20	40	48	
+60481b	Slope Brick 65  2 x  1 x  2 with Asymmetric Stud Holder	0	24	-10	20	40	48	
+604ac01	Window  1 x  6 x  3 Panorama with Solid Studs, Holes (Complete)	0	36	0	120	20	72	
+604bc01	Window  1 x  6 x  3 Panorama with Hollow Studs, Holes (Complete)	0	36	0	120	20	72	
+60581	Panel  1 x  4 x  3 Reinforced	0	36	0	80	20	72	
+60592	Window  1 x  2 x  2 without Sill	0	24	0	40	20	48	
+60593	Window  1 x  2 x  3 without Sill	0	36	0	40	20	72	
+60596	Door  1 x  4 x  6 Frame	0	70	0	80	20	148	
+606	Baseplate 32 x 32 Road 9-Stud Straight	0	2	0	640	640	4	baseplate 32x32x0
+60616a	Door  1 x  4 x  6 Smooth with Square Handle Plinth	31.625	70	0	70.75	7.5	133.5	
+6061a	Brick  2 x  4 x  2 with 3 Reinforced Understuds with Axlehole on Long Sides	0	24	0	80	40	48	
+6061b	Brick  2 x  4 x  2 with 3 Understuds with Axlehole on Long Sides	0	24	0	80	40	48	
+60621	Door  1 x  4 x  6 Barred	32	70	0	72	8	134.5	
+60623	Door  1 x  4 x  6 with 4 Panes and Stud Handle	31.5	70	0	71	6	134	
+6063	Plate 10 x 10 Octagonal Open Center	0	4	0	200	200	8	
+6069	Wedge  4 x  4 Triple	0	12	-30	80	80	24	
+607	Baseplate 32 x 32 Road 9-Stud Crossroads	0	2	0	640	640	4	baseplate 32x32x0
+6079	Fence  1 x  8 x  2	0	32	0	160	20	64	
+608	Baseplate 32 x 32 Road 9-Stud T-Junction	0	2	0	640	640	4	baseplate 32x32x0
+60808	Panel  1 x  4 x  5 with Window	0	60	0	80	20	120	
+609	Baseplate 32 x 32 Road 9-Stud Curve	0	2	0	640	640	4	baseplate 32x32x0
+6099	Baseplate 32 x 32 Road 9-Stud Landing Pad	0	2	0	640	640	4	baseplate 32x32x0
+610	Baseplate 32 x 32 Road 8-Stud Straight	0	2	0	640	640	4	baseplate 32x32x0
+6100	Baseplate 32 x 32 Road 9-Stud 3-Lane	0	2	0	640	640	4	baseplate 32x32x0
+6106	Plate  6 x  6 without Corner	0	4	0	120	120	8	
+61068	Slope Brick Curved  2 x  4 without Underside Studs	0	-8	0	80	40	16	
+6107	Brick  5 x  5 Facet	0	12	0	100	100	24	
+611	Baseplate 32 x 32 Road 8-Stud Crossroads	0	2	0	640	640	4	baseplate 32x32x0
+6111	Brick  1 x 10	0	12	0	200	20	24	brick 1x10x3
+6112	Brick  1 x 12	0	12	0	240	20	24	brick 1x12x3
+612	Baseplate 32 x 32 Road 8-Stud T-Junction	0	2	0	640	640	4	baseplate 32x32x0
+613	Baseplate 32 x 32 Road 8-Stud Curve	0	2	0	640	640	4	baseplate 32x32x0
+6134	Hinge  2 x  2 Top	0	8	10	40	40	16	
+61345	Window  1 x  4 x  2 Plane with Single Hole Top and Bottom for Glass	0	24	0	80	20	48	
+6136	Baseplate 32 x 32 with Craters with Studs	0	-24.262	0	640	640	56.524	baseplate 32x32x0
+6140	Bar  1 x  6 with Studs Closed	0	12	0	116	16	24	
+61409b	Slope Brick 18  2 x  1 x  0.667 Grille	0	-8.107	0	20	40	16.214	
+6141	Plate  1 x  1 Round	0	4	0	20	20	8	
+6143	Brick  2 x  2 Round Reinforced	0	12	0	40.001	40.001	24	
+6153a	Wedge  6 x  4 without Stud Notches	0	12	-10	80	120	24	
+6153b	Wedge  6 x  4 with Stud Notches	0	12	-10	80	120	24	
+6154	Window  1 x  4 x  4 with Door and Glass Holder	0	48	0	80	20	96	
+6156	Panel  1 x  4 x  3 with Fixed Transparent Light Blue Glass	0	36	0	80	20	72	
+6159c01	Window  4 x  4 x  3 Roof with Centre Bar with Fixed Transparent Light Blue Glass	0	36	-30	80	80	72	
+6160c01	Window  1 x  4 x  6 with Fixed Transparent Light Blue Glass	0	72	0	80	20	144	
+6160c02	Window  1 x  4 x  6 with Fixed Transparent Green Glass	0	72	0	80	20	144	
+6160c03	Window  1 x  4 x  6 with Fixed Transparent Dark Blue Glass	0	72	0	80	20	144	
+6160c04	Window  1 x  4 x  6 with Fixed Trans Brown Glass	0	72	0	80	20	144	
+6162	Brick 12 x 12 with 10 x 10 Corner Round	0	12	0	240	240	24	
+6177	Plate  8 x  8 Round with  2 x  2 Centre Studs	0	4	0	160	160	8	
+6178	Plate  6 x 12 with 22 Studs on Three Edges	0	4	0	240	120	8	
+6179	Plate  4 x  4 with 4 Studs on One Edge	0	4	0	80	80	8	
+6180	Plate  4 x  6 with 12 Studs on Three Edges	0	4	0	120	80	8	
+6182	Arch  1 x  4 x  2	0	24	0	80	20	48	
+6183	Arch  1 x  6 x  2 with Curved Top	0	24	0	120	20	48	
+6187	Bar  1 x  4 x  2	0	24	0	80	20	48	
+6192a	Brick  2 x  4 with Curved Top	0	12	0	80	40	24	
+6192b	Brick  2 x  4 with Curved Top and Groove	0	12	0	80	40	24	
+6205	Plate  6 x 16 with 26 Studs on Three Edges	0	4	0	320	120	8	
+6212	Brick  4 x 10	0	12	0	200	80	24	brick 4x10x3
+6213	Brick  2 x  6 x  3	0	36	0	120	40	72	brick 2x6x9
+6214	Brick  2 x  8 x  4 with Curved Ends	0	48	0	160	40	96	
+6215	Brick  2 x  3 with Curved Top	10	12	0	60	40	24	
+6216	Brick  2 x  4 x  2 with Triple Curved Top	0	24	0	80	40	48	
+6222	Brick  4 x  4 Round with Holes	0	12	0	80.001	80.001	24	
+6231	Panel  1 x  1 x  1 Corner with Rounded Corners	0	12	0	20	20	24	
+6232	Brick  2 x  2 with Pin and Axlehole	10	12	0	60	40	24	
+6236	Panel  2 x  6 x  6 with Window Hole	0	72	0	120	40	144	
+6249	Brick  2 x  4 with Pins	0	12	0	120	40	24	
+6259	Cylinder  2 x  4 x  4	0	48	-20	80	40	96	
+62743	Wedge Plate  2 x 16 x  0.333 Triple with Axlehole	0	4	-140	40	320	8	
+6320	Tile  6 x  8	0	4	0	160	120	8	tile 6x8x1
+63864	Tile  1 x  3	0	4	0	60	20	8	tile 1x3x1
+64225	Wedge  4 x  3 Triple Curved without Studs	0	12	0	80	60.001	24	
+64448	Support  1 x  6 x  5 Girder Rectangular	0	60	0	120	20	120	
+645cc01	Window  1 x  6 x  2 Classic with Short Sill (Complete)	0	24	0	120	20	48	
+64799	Plate  4 x  4 with Open Centre  2 x  2	0	4	0	80	80	8	plate 4x4x1
+648	Baseplate 16 x 32 with Railway Station Studs	0	2	0	640	320	4	baseplate 16x32x0
+64867	Wedge  4 x  4 Fractured Polygon Top	0	12.002	-30	80	80	24.004	
+65140	Plate  8 x  8 with Rounded Corners	0	4	0	160	160	8	plate 8x8x1
+65474	Tile  6 x  8 with Rounded Corners and Groove	0	4	0	160	120	8	tile 6x8x1
+65509	Plate  2 x  4 with Groove with  2 Studs	0	4	0	80	40	8	plate 2x4x1
+65551	Brick Braille 2 x 4 with 1 Stud (DOTS-3)	0	12	0	80	40	24	
+65552	Brick Braille 2 x 4 with 1 Stud (DOTS-2)	0	12	0	80	40	24	
+65559	Brick Braille 2 x 4 with 1 Stud (DOTS-5)	0	12	0	80	40	24	
+6564	Wedge  3 x  2 Right	0	12	0	40	60	24	
+6565	Wedge  3 x  2 Left	0	12	0	40	60	24	
+6576	Plate  4 x  8 with Studs in Centre	0	4	0	160	80	8	plate 4x8x1
+6636	Tile  1 x  6	0	4	0	120	20	8	tile 1x6x1
+66857	Tile  2 x  4 with Rounded Ends	0	4	0	40.001	80.001	8	
+67095	Tile  3 x  3 Round	0	4	0	60	60	8	
+67329	Brick  1 x  2 x  1.667 with 8 Studs on 3 Sides	0	20	0	40	20	40	
+67440	Slope Brick 60  4 x  1 x  3 Inverted	0	36	-20	20	80	72	
+6798	Window  1 x  3 x  2 Frame	0	24	0	60	20	48	
+68013	Cylinder Half  1 x  2 with Cutout	0	12	-10	40	20	24	
+6806	Arch  2 x  6 x  0.833 Inverted	0	-10	0	120	40	20	
+68297	Plate  4 x  8 without Corners	0	4	0	160	80	8	
+68325	Brick  4 x  4 Round with  3 x  3 Recess with Hole and Snapstud	0	-4	0	80	80	24	
+6850	Baseplate 16 x 18	0	2	0	360	320	4	baseplate 16x18x0
+68568	Plate  3 x  3 with  2 x  2 Corner Round and  2 x  2 with  1 x  1 Corner Round Cutout	20	4	20	60	60	8	
+6881a	Tile  6 x  6 without Underside Details	0	4	0	120	120	8	tile 6x6x1
+6881b	Tile  6 x  6 with Underside Details	0	4	0	120	120	8	tile 6x6x1
+6934	Tile  3 x  6	0	4	0	120	60	8	tile 3x6x1
+69729	Tile  2 x  6	0	4	0	120	40	8	tile 2x6x1
+700a	Brick 10 x 20 without Underside Studs	0	12	0	400	200	24	brick 10x20x3
+700b	Brick 10 x 20 with Underside Studs	0	12	0	400	200	24	brick 10x20x3
+702	Brick  4 x  4 Corner	20	12	20	80	80	24	
+7037	Slope Brick Curved  2 x  2 x  0.667 Half Round with 2 Studs	0	8	-10	40	40	16	
+7049a	Brick  2 x  4 with 4 Red Axle Bushes and Red Underside	0	12	0	80	40	24	
+7049b	Brick  2 x  4 with 4 Red Axle Bushes and Trans-Clear Underside	0	12	0	80	40	24	
+7049c	Brick  2 x  4 with 4 Black Axle Bushes and Trans-Clear Underside	0	12	0	80	40	24	
+70681	Slope Brick Curved  1 x  3 with  1 x  2 Inverted Cutout	0	12	-20	20	60	24	
+709	Plate  4 x  6 with Hole	0	4	0	120	80	8	
+71075a	Brick  1 x  1 x  1.667 Round	0	20	0	20	20	40	
+71076a	Cylinder  2 x  2 Elbow	-10	0	10	40.001	40.001	20.002	
+711	Plate  5 x  6 with Hole	0	4	0	120	100	8	
+7126	Brick  1 x  1 with Curved Top	0	12	0	20	20	24	
+712a	Plate  4 x  8 Curved Left without Stud Cutouts	0	4	0	160	80	8	
+712b	Plate  4 x  8 Curved Left with Stud Cutouts	-0.001	4	0	160.002	80	8	
+7133	Brick  1 x  2 with Centred Stud on Long Side without Bottom Stud Holder	0	12	0	40	20	24	
+7134	Brick  1 x  2 with Curved Top without Stud Holders	0	12	0	40	20	24	
+713a	Plate  4 x  8 Curved Right without Stud Cutouts	0	4	0	160	80	8	
+713b	Plate  4 x  8 Curved Right with Stud Cutouts	0.001	4	0	160.002	80	8	
+716a	Brick  2 x  4 Half Round without Cutouts	0	12	0	80	40	24	
+716b	Brick  2 x  4 Half Round with Cutouts	0	12	0	80	40	24	
+71752	Brick  2 x  2 x  0.667 Ribbed Horizontally	0	8	0	40	40	16	
+7212	Tile  6 x  6 Round	0	4	0	120	120	8	
+7261	Slope Brick 45  2 x  2 Inverted with Inner Stopper Ring without Bottom Stud	0	12	-10	40	40	24	
+728	Plate  8 x 11	0	4	0	220	160	8	plate 8x11x1
+73090a	Brick  2 x  6 x  2 Weight with Split Bottom	0	24	0	120	40	48	brick 2x6x6
+73090b	Brick  2 x  6 x  2 Weight with Plate Bottom	0	24	0	120	40	48	brick 2x6x6
+733	Brick 10 x 10	0	12	0	200	200	24	brick 10x10x3
+73682	Slope Brick Curved 3 x 3 Corner with Inverted Cutout	0	12	0	60	60	24	
+737	Plate  2 x  4 with Coupling, Female	0	4	-10	80	60	8	
+73764	Brick  2 x  2 x  1.667 with Hole for Worm Screw  6L	0	20	0	40	40	40	
+73825	Bracket  1 x  1 -  2 x  1 Up	0	-12	-2	20	24	40	
+73831	Plate  2 x  3 with  1 x  1 Cutout	0	4	0	60	40	8	
+74611	Plate  8 x  8 Round with Hole and Snapstud	0	4	0	160	160	8	
+7525	Brick  2 x  4 with Triple Curved Top	0	12	0	80	40	24	
+7527	Brick Curved  2 x  2 x  1.667	0	20	-10	40	40	40	
+7531	Plate  2 x  4 with  1 x  2 Cutout and Rounded Corners	0	4	0	80	40	8	
+7534	Brick  1 x  2 Round Curved with Side Stud and Bar	10	12	0	40	20	24	
+7567	Panel  1 x  8 x  5	0	60	0	160	20	120	
+7652	Slope Brick Curved  4 x  6 x  1.667	0	20	0	120	80	40	
+76797	Brick 3 x 3 x 1 Quarter Circle with Curved Top	20	12	-20	60	60	24	
+7688	Dish  4 x  3 Elliptic	0	4	0	80	60	8	
+76959	Slope Brick 45  2 x  2 Inverted with Round Bottom Pin with Inner Stopper Ring	0	12	-10	40	40	24	
+772	Brick  1 x  2 x  2 without Centre Studs	0	24	0	40	20	48	brick 1x2x6
+7729	Brick  1 x  1 x  1.667 with Studs on 3 Sides	0	20	0	20	20	40	
+7769	Plate  1 x  4 x  0.667 with  1 x  2 Bottom Cutout	0	8	0	80	20	16	
+77808	Brick  1 x  2 with Rounded Ends and Central Bars	0	12	0	40	20	24	
+77842	Plate  3 x  6 with  2 x  4 Cutout	0	4	0	120	60	8	
+77844	Plate  3 x  3 Corner	20	4	20	60	60	8	
+77845	Plate  1 x  4 Round Ends with  2 Open Studs on Ends	0	4	0	80	20	8	
+77850	Plate  1 x  3 with Round Ends and  3 Open Studs	0	4	0	60	20	8	
+78168	Plate  2 x  6 with Centred  2 x  2 Rounded Holder	0	4	20	120	80	8	
+7818	Brick  1 x  1 x  0.667 with Curved Top Corner	0	0	0	20	20	16	
+782	Baseplate 50 x 50	0	2	0	1000	1000	4	baseplate 50x50x0
+7821	Slope Brick Curved  2 x  2 with Two Cutouts	0	-8	0	40	40	16	
+7827	Slope Brick 31  1 x  1 x  0.667 Double Concave	0	-7.8	0	20	20	15.6	
+78329	Plate  1 x  5	0	4	0	100	20	8	plate 1x5x1
+7836	Tile  2 x  2 Corner Round with Understud	10	4	-10	40	40	8	
+785	Baseplate 24 x 32 with Studs on 3 Sides	0	2	0	640	480	4	baseplate 24x32x0
+78594	Panel Wall  2 x  2 x  5 Corner Faceted	0	60	0	40	40	120	
+7864	Plate  4 x  4 with Rounded Corners and 9 Holes	0	4	0	80	80	8	
+78666	Arch  1 x  2 x  1 Inverted	10	12	0	40	20	24	
+78886	Slope Brick 65  2 x  2 x  2 Double Convex with 45 Corner	10	24	-10	40	40	48	
+7904	Plate  2 x  2 Quarter Circle	0	4	0	40	40	8	
+792c01	Brick  2 x  2 Arm Holder without Hole and 1 Arm (Complete)	0	12	10	40	60	24	
+792c02	Brick  2 x  2 Arm Holder with Hole and 1 Arm (Complete)	0	12	10	40	60	24	
+792c03	Brick  2 x  2 Arm Holder with Hole and 2 Arms (Complete)	0	12	0	40	80	24	
+79389	Bracket  1 x  1 -  2 x  1 Down	0	20	-2	20	24	40	
+79393	Tile  3 x  3 Corner Round	30	4	-30	60	60	8	
+79491	Plate  2 x  2 with Corner Round	10	4	10	40	40	8	
+79756	Brick  1 x  4 x  0.667 with Curved Top	0	-8	0	80	20	16	
+79757	Brick  2 x  2 x  0.667 Corner with Curved Top	10	-8	10	40	40	16	
+79759	Baseplate  8 x  8 with Sharp Corners	0	2	0	160	160	4	baseplate 8x8x0
+79850	Brick  4 x  4 x  1  Round with Rounded Top and Round  2 x  2 x  0.667 Cutout	0	4	0	80	80	24	
+80031	Plate 10 x 10 with Rounded End	0	4	0	200	200	8	
+8008	Plate  5 x  5 Round Quarter with  2 x  2 Cutout	50	4	-50	100	100	8	
+80319	Baseplate  8 x  8 with Adhesive Tape	0	2.125	0	160	160	4.25	baseplate 8x8x0
+80796	Brick  1 x  2 x  1.667 with 8 Studs on 2 Opposite Sides	0	20	0	40	20	40	
+811	Baseplate 16 x 32 Warehouse Set 341	0	2	0	640	320	4	baseplate 16x32x0
+8165	Tile  4 x  8	0	4	0	160	80	8	tile 4x8x1
+819	Baseplate  8 x 12	0	2	0	240	160	4	baseplate 8x12x0
+83496	Tile  4 x  8 Inverted	0	4	0	160	80	8	
+837	Homemaker Cupboard  4 x  4 x  4	0	48	0	80	80	96	box 4x4x12
+8442	Plate  2 x  2 with Cutouts	0	4	0	40	40	8	
+85080	Brick  2 x  2 Corner Round with Stud Notch and Reinforced Underside	10	12	-10	40	40	24	
+85861	Plate  1 x  1 Round with Open Stud	0	4	0	20	20	8	
+85941	Cylinder Half  2 x  4 x  5 with  1 x  2 cutout	0	60	-20.001	80	40.002	120	
+85984	Slope Brick 31  1 x  2 x  0.667	0	-7.8	0	40	20	15.6	
+86876	Brick  1 x  2 with Centred Stud on Long Side	0	12	0	40	20	24	
+86996	Plate  1 x  1 x  0.667	0	8	0	20	20	16	
+87079	Tile  2 x  4	0	4	0	80	40	8	tile 2x4x1
+87081	Brick  4 x  4 Round with Pinhole and Snapstud	0	12	0	80	80	24	
+87087	Brick  1 x  1 with Stud on 1 Side	0	12	0	20	20	24	
+87544	Panel  1 x  2 x  3 Reinforced	0	36	0	40	20	72	
+87552	Panel  1 x  2 x  2 Reinforced	0	24	0	40	20	48	
+87580	Plate  2 x  2 with Groove with 1 Centre Stud	0	4	0	40	40	8	plate 2x2x1
+87620	Brick  2 x  2 Facet	0	12	0	40	40	24	
+87994	Bar  3L	0	30	0	8	8	60	
+88393	Brick  1 x  2 x  5 with Groove	0	60	0	40	20	120	brick 1x2x15
+88646	Plate  3 x  4 with 4 Studs in Centre	0	4	0	80	60	8	plate 3x4x1
+88930	Slope Brick Curved  2 x  4 with Underside Studs	0	-8	0	80	40	16	
+89523	Plate 10 x 10 Octagonal with Hole and Snapstud	0	4	0	200	200	8	
+896	Baseplate 14 x 20 with Rounded Corners	0	2	0	400	280	4	baseplate 14x20x0
+89648c01	Window  2 x  8 x  2 Inverted Sloped Reinforced with Trans Brown Glass	0	24	-10	160	40	48	
+89648c02	Window  2 x  8 x  2 Inverted Sloped Reinforced with TransLightBlue Glass	0	24	-10	160	40	48	
+89648c03	Window  2 x  8 x  2 Inverted Sloped Reinforced with Trans Clear Glass	0	24	-10	160	40	48	
+8c01	Plate  2 x  2 with 2 Wheel Clips Perpendicular with Wheel Red with Tyre 6/ 50 x  8 Offset Tread	0	20	0	40	40	40	
+8c02	Plate  2 x  2 with 2 Wheel Clips Perpendicular with Red Wheel with Tyre 4/ 80 x  8 Single Smooth Type 1	0	20	0	40	40	40	
+90194	Wing  3 x  4 with  1 x  2 Cutout with Stud Notches and Rounded Underside Corners	0	4	10	78	60	8	
+90195	Panel  1 x  2 x  2 Hollow Stud with Arched Window Opening	0	24	0	40	20	48	
+90258	Brick  2 x  2 with Slots and Axlehole	0	12	0	40	40	24	
+90498	Tile  8 x 16 Type 2	0	4	0	320	160	8	tile 8x16x1
+911	Baseplate 10 x 48 Train-Ferry Set 343	0	0	120	960	200	8	baseplate 10x48x0
+912	Baseplate 16 x 16 Control Tower Set 340	0	2	0	320	320	4	baseplate 16x16x0
+91405	Plate 16 x 16 with Underside Ribs	0	4	0	320	320	8	plate 16x16x1
+915	Baseplate 24 x 32 Fire-House	0	2	0	640	480	4	baseplate 24x32x0
+91501	Panel  2 x  2 x  1 Corner with Rounded Corners	10	12	-10	40	40	24	
+91988	Plate  2 x 14	0	4	0	280	40	8	plate 2x14x1
+92410	Container Cupboard  2 x  3 x  2 with Hollow Studs	0	24	0	60	40	48	box 2x3x6
+92438	Plate  8 x 16	0	4	0	320	160	8	plate 8x16x1
+925	Brick  1 x  8 without Center Studs	0	12	0	160	20	24	brick 1x8x3
+92584	Plate 10 x 10 without Corner without Studs in Center	0	4	0	200	200	8	
+92593	Plate  1 x  4 with Two Studs	0	4	0	80	20	8	plate 1x4x1
+925a	Brick  1 x  8 without Centre Studs with 2 Internal Ribs	0	12	0	160	20	24	brick 1x8x3
+92947	Brick  2 x  2 Round with Grille	0	12	0	39.976	39.976	24	
+92950	Arch  1 x  6 Raised	0	12	0	120	20	24	
+93095	Panel  1 x  2 x  1 with Thin Central Divider and Rounded Corners	0	12	0	40	20	24	
+93348	Wedge  4 x  4 with Stud Notches	0	12	-30	80	80	24	
+95347	Support  2 x  2 x 10 Girder Triangular  3 Sections with Axlehole	0	120	0	40	40	240	
+962	Slope Brick 45  2 x  2 Double Concave / Double Convex	0	12	0	40	40	24	
+96910	Tile  1 x  2 Chamfered with  2 Top Indentations	0	4	0	40	20	8	tile 1x2x1
+98100	Cone  2 x  2 Truncated	0	12	0	40	40	24	
+98138	Tile  1 x  1 Round with Groove	0	4	0	20	20	8	
+98283	Brick  1 x  2 with Embossed Bricks	0	12	0	40	20	24	brick 1x2x3
+99206	Plate  2 x  2 x  0.667 with Two Studs On Side and Two Raised with Closed Understud	0	8	10	40	40	16	
+99207	Bracket  1 x  2 -  2 x  2 Up	0	-12	-2	40	24	40	
+99301	Slope Brick 33  3 x  3 Double Concave	20	12	-20	60	60	24	
+99780	Bracket  1 x  2 -  1 x  2 Up	0	-2	-2	40	24	20	
+99781	Bracket  1 x  2 -  1 x  2 Down	0	10	-2	40	24	20	
+99784	Bar 12L with Plate  1 x  2 with Hollow Studs and Hollow Stud	0	4	0	20	240	8	
+u1193	Baseplate 24 x 24	0	2	0	480	480	4	baseplate 24x24x0
+u1454	Baseplate 14 x 20	0	2	0	400	280	4	baseplate 14x20x0
+u568	Baseplate  8 x 22	0	2	0	440	160	4	baseplate 8x22x0
+u608	Brick  1 x  4 x  2 Bellshaped	0	24	0	80	20	48	
+u8100	Brick  2 x  4 Minitalia with Underside Cross Studs	0	12	0	80	40	24	
+u8101	Brick  2 x  2 Minitalia with Underside Cross Stud	0	12	0	40	40	24	
+u8104	Arch  2 x 10 x  2 Minitalia	0	24	0	200	40	48	
+u8200	Plate  2 x  4 with Square Underside Studholes	0	4	0	80	40	8	plate 2x4x1
+u8201	Plate  2 x  8 with Square Underside Studholes	0	4	0	160	40	8	plate 2x8x1
+u8202	Plate  4 x  8 with Square Underside Studholes	0	4	0	160	80	8	plate 4x8x1
+u8203	Plate  6 x  8 with Square Underside Studholes	0	4	0	160	120	8	plate 6x8x1
+u8204	Plate  4 x  8 Curved Left with Square Underside Studholes	0	4	0	160	80	8	
+u8205	Plate  4 x  8 Curved Right with Square Underside Studholes	0	4	0	160	80	8	
+u9026	Brick  1 x  1 Round without Groove	0	12	0	20	20	24	
+u9251	Tile  2 x  2 with  1 x  1 Quarter Circle Cutout	0	4	0	40	40	8	

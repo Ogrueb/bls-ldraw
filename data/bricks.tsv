@@ -1,0 +1,1784 @@
+uiName	datablock	sizeX	sizeY	sizeZ	blb	studs	source
+-18° Center Ramp 1x	brick1x4rampCenterUpData	1	7	3	SPECIAL	1	Brick_1RandomPack.zip/1x4rampcenterup.blb
+-18° Ramp 1x	brick1x4rampUpData	1	4	3	SPECIAL	1	Brick_18Degree.zip/1x4rampup.blb
+-18° Ramp 2x	brick2x4rampUpData	2	4	3	SPECIAL	1	Brick_18Degree.zip/2x4rampup.blb
+-18° Ramp Corner	brick4x4rampUpCornerData	4	4	3	SPECIAL	1	Brick_18Degree.zip/4x4rampupcorner.blb
+-25° Center Ramp 1x	brick1x5rampCenterUpData	1	5	3	SPECIAL	1	Brick_1RandomPack.zip/1x5rampcenterup.blb
+-25° Inv Ramp Corner	brick25InvRampCornerUpData	3	3	3	SPECIAL	1	Brick_1RandomPack.zip/25invrampcornerup.blb
+-25° Ramp 12x	brick12x3rampUpData	12	3	3	SPECIAL	1	Brick_1RandomPack.zip/12x3rampup.blb
+-25° Ramp 16x	brick16x3rampUpData	16	3	3	SPECIAL	1	Brick_1RandomPack.zip/16x3rampup.blb
+-25° Ramp 1x	brick1x3RampUpData	1	3	3	SPECIAL	1	base/data/bricks/ramps/1x3rampUp.blb
+-25° Ramp 2x	brick2x3RampUpData	2	3	3	SPECIAL	1	base/data/bricks/ramps/2x3rampUp.blb
+-25° Ramp 3x	brick3x3rampUpData	3	3	3	SPECIAL	1	Brick_1RandomPack.zip/3x3rampup.blb
+-25° Ramp 4x	brick4x3rampUpData	4	3	3	SPECIAL	1	Brick_1RandomPack.zip/4x3rampup.blb
+-25° Ramp 8x	brick8x3rampUpData	8	3	3	SPECIAL	1	Brick_1RandomPack.zip/8x3rampup.blb
+-25° Ramp Corner	brick3x3RampUpCornerData	3	3	3	SPECIAL	1	base/data/bricks/ramps/3x3rampUpCorner.blb
+-45° -25° Inv Adapter C	brick2545RampAdapterCupData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadaptercup.blb
+-45° -25° Inv Adapter D	brick2545RampAdapterDupData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapterdup.blb
+-45° Center Ramp 1x	brick1x3rampCenterUpData	1	3	3	SPECIAL	1	Brick_1RandomPack.zip/1x3rampcenterup.blb
+-45° Ramp 12x	brick12x2rampUpData	12	2	3	SPECIAL	1	Brick_1RandomPack.zip/12x2rampup.blb
+-45° Ramp 16x	brick16x2rampUpData	16	2	3	SPECIAL	1	Brick_1RandomPack.zip/16x2rampup.blb
+-45° Ramp 1x	brick1x2RampUpData	1	2	3	SPECIAL	1	base/data/bricks/ramps/1x2rampUp.blb
+-45° Ramp 2x	brick2x2RampUpData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2rampUp.blb
+-45° Ramp 2x Print	brick2x2RampUpPrintData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2rampUpPrint.blb
+-45° Ramp 3x	brick3x2rampUpData	3	2	3	SPECIAL	1	Brick_1RandomPack.zip/3x2rampup.blb
+-45° Ramp 4x	brick4x2rampUpData	4	2	3	SPECIAL	1	Brick_1RandomPack.zip/4x2rampup.blb
+-45° Ramp 8x	brick8x2rampUpData	8	2	3	SPECIAL	1	Brick_1RandomPack.zip/8x2rampup.blb
+-45° Ramp Corner	brick2x2RampUpCornerData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2rampUpCorner.blb
+-45°-25° Inv Adapter A	brick2545RampAdapterAupData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapteraup.blb
+-45°-25° Inv Adapter B	brick2545RampAdapterBupData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapterbup.blb
+-65° Center Ramp 1x	brick1x2x2rampCenterUpData	1	3	6	SPECIAL	1	Brick_1RandomPack.zip/1x2x2rampcenterup.blb
+-65° Ramp 1x	brick1x2x2rampUpData	1	2	6	SPECIAL	1	Brick_ExtraRamps.zip/1x2x2rampup.blb
+-65° Ramp 2x	brick2x2x2rampUpData	2	2	6	SPECIAL	1	Brick_ExtraRamps.zip/2x2x2rampup.blb
+-65° Ramp Corner	brick2x2x2rampUpCornerData	2	2	6	SPECIAL	1	Brick_ExtraRamps.zip/2x2x2rampupcorner.blb
+-72° Center Ramp 1x	brick1x3x3rampCenterUpData	1	3	9	SPECIAL	1	Brick_1RandomPack.zip/1x3x3rampcenterup.blb
+-72° Ramp 1x	brick1x2x3RampUpData	1	2	9	SPECIAL	1	base/data/bricks/ramps/1x2x3rampUp.blb
+-72° Ramp 2x	brick2x2x3RampUpData	2	2	9	SPECIAL	1	base/data/bricks/ramps/2x2x3rampUp.blb
+-72° Ramp Corner	brick2x2x3RampUpCornerData	2	2	9	SPECIAL	1	base/data/bricks/ramps/2x2x3rampUpCorner.blb
+-80° Center Ramp 1x	brick1x3x5rampCenterUpData	1	3	15	SPECIAL	1	Brick_1RandomPack.zip/1x3x5rampcenterup.blb
+-80° Ramp 1x	brick1x2x5RampUpData	1	2	15	SPECIAL	1	base/data/bricks/ramps/1x2x5rampUp.blb
+-80° Ramp 2x	brick2x2x5RampUpData	2	2	15	SPECIAL	1	base/data/bricks/ramps/2x2x5rampUp.blb
+-80° Ramp Corner	brick2x2x5RampUpCornerData	2	2	15	SPECIAL	1	base/data/bricks/ramps/2x2x5rampUpCorner.blb
+0.25x0.25 Corner	brick025x025CornerData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.25x0.25corner.blb
+0.25x0.25 Corner No Overlap	brick025x025CornerNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x0.25cornernooverlap.blb
+0.25x0.25 Edge	brick025x025EdgeData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.25x0.25edge.blb
+0.25x0.25 Edge No Overlap	brick025x025EdgeNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x0.25edgenooverlap.blb
+0.25x0.25F	brick025x025fEdgeData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.25x0.25fedge.blb
+0.25x0.25F Corner	brick025x025fCornerData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.25x0.25fcorner.blb
+0.25x0.25F Corner No Overlap	brick025x025fCornerNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x0.25fcornernooverlap.blb
+0.25x0.25F No Overlap	brick025x025fEdgeNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x0.25fedgenooverlap.blb
+0.25x1	brick025x1PlateData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.25x1.blb
+0.25x1 No Overlap	brick025x1PlateNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x1nooverlap.blb
+0.25x1F	brick025x1fPlateData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.25x1f.blb
+0.25x1F No Overlap	brick025x1fPlateNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x1fnooverlap.blb
+0.25x2	brick025x2PlateData	2	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.25x2.blb
+0.25x2 No Overlap	brick025x2PlateNoOverlapData	2	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x2nooverlap.blb
+0.25x2F	brick025x2fPlateData	2	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.25x2f.blb
+0.25x2F No Overlap	brick025x2fPlateNoOverlapData	2	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.25x2fnooverlap.blb
+0.5x0.5 Corner	brick05x05CornerData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.5x0.5corner.blb
+0.5x0.5 Corner No Overlap	brick05x05CornerNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x0.5cornernooverlap.blb
+0.5x0.5 Edge	brick05x05EdgeData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.5x0.5edge.blb
+0.5x0.5 Edge No Overlap	brick05x05EdgeNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x0.5edgenooverlap.blb
+0.5x0.5F	brick05x05fEdgeData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.5x0.5fedge.blb
+0.5x0.5F Corner	brick05x05fCornerData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.5x0.5fcorner.blb
+0.5x0.5F Corner No Overlap	brick05x05fCornerNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x0.5fcornernooverlap.blb
+0.5x0.5F No Overlap	brick05x05fEdgeNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x0.5fedgenooverlap.blb
+0.5x1	brick05x1PlateData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.5x1.blb
+0.5x1 No Overlap	brick05x1PlateNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x1nooverlap.blb
+0.5x1F	brick05x1fPlateData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.5x1f.blb
+0.5x1F No Overlap	brick05x1fPlateNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x1fnooverlap.blb
+0.5x2	brick05x2PlateData	2	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.5x2.blb
+0.5x2 No Overlap	brick05x2PlateNoOverlapData	2	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x2nooverlap.blb
+0.5x2F	brick05x2fPlateData	2	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.5x2f.blb
+0.5x2F No Overlap	brick05x2fPlateNoOverlapData	2	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.5x2fnooverlap.blb
+0.75x0.75 Corner	brick075x075CornerData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.75x0.75corner.blb
+0.75x0.75 Corner No Overlap	brick075x075CornerNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x0.75cornernooverlap.blb
+0.75x0.75 Edge	brick075x075EdgeData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.75x0.75edge.blb
+0.75x0.75 Edge No Overlap	brick075x075EdgeNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x0.75edgenooverlap.blb
+0.75x0.75F	brick075x075fEdgeData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.75x0.75fedge.blb
+0.75x0.75F Corner	brick075x075fCornerData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.75x0.75fcorner.blb
+0.75x0.75F Corner No Overlap	brick075x075fCornerNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x0.75fcornernooverlap.blb
+0.75x0.75F No Overlap	brick075x075fEdgeNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x0.75fedgenooverlap.blb
+0.75x1	brick075x1PlateData	1	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.75x1.blb
+0.75x1 No Overlap	brick075x1PlateNoOverlapData	1	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x1nooverlap.blb
+0.75x1F	brick075x1fPlateData	1	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.75x1f.blb
+0.75x1F No Overlap	brick075x1fPlateNoOverlapData	1	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x1fnooverlap.blb
+0.75x2	brick075x2PlateData	2	1	3	SPECIAL	0	Brick_SmallBricks.zip/0.75x2.blb
+0.75x2 No Overlap	brick075x2PlateNoOverlapData	2	1	3	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x2nooverlap.blb
+0.75x2F	brick075x2fPlateData	2	1	1	SPECIAL	0	Brick_SmallBricks.zip/0.75x2f.blb
+0.75x2F No Overlap	brick075x2fPlateNoOverlapData	2	1	1	SPECIAL	0	Brick_SmallBricksNoOverlap.zip/0.75x2fnooverlap.blb
+10x10	brick10x10Data	10	10	3	BRICK	1	base/data/bricks/bricks/10x10.blb
+10x10f	brick10x10fData	10	10	1	BRICK	1	Brick_GIANTBrickpackv2.zip/10x10f.blb
+10x12	brick10x12x3BrickData	10	12	3	BRICK	1	Brick_BlackDragonIV.zip/10x12.blb
+10x14	brick10x14x1Data	10	14	3	BRICK	1	Brick_DemiansCBFix.zip/10x14x1.blb
+10x16	brick10x16x3BrickData	10	16	3	BRICK	1	Brick_BlackDragonIV.zip/10x16.blb
+10x20	brick10x20Data	10	20	3	BRICK	1	base/data/bricks/bricks/10x20.blb
+10x20f	brick10x20fData	10	20	1	BRICK	1	Brick_GIANTBrickpackv2.zip/10x20f.blb
+10° Ramp 8x	brick6x8rampData	8	6	2	SPECIAL	0	Brick_ExtraRamps.zip/6x8ramp.blb
+11.31° 1x3 Ramp	brick1x3xdot666rampData	1	3	2	SPECIAL	0	Brick_1RandomPack.zip/1x3xdot666ramp.blb
+128x128 base	brick128x128bData	128	128	1	BRICK	1	Brick_DemiansCBFix.zip/128x128b.blb
+12x12	brick12x12x3BrickData	12	12	3	BRICK	1	Brick_BlackDragonIV.zip/12x12.blb
+12x12F	brick12x12fData	12	12	1	BRICK	1	Brick_DemiansCBFix.zip/12x12f.blb
+12x14	brick12x14x1Data	12	14	3	BRICK	1	Brick_DemiansCBFix.zip/12x14x1.blb
+12x16	brick12x16x3BrickData	12	16	3	BRICK	1	Brick_BlackDragonIV.zip/12x16.blb
+12x24	brick12x24Data	12	24	3	BRICK	1	base/data/bricks/bricks/12x24.blb
+14x14	brick14x14x1Data	14	14	3	BRICK	1	Brick_DemiansCBFix.zip/14x14x1.blb
+14x14F	brick14x14fData	14	14	1	BRICK	1	Brick_DemiansCBFix.zip/14x14f.blb
+14x16	brick14x16x1Data	14	16	3	BRICK	1	Brick_DemiansCBFix.zip/14x16x1.blb
+16.7° 1x2 Ramp	brick1x2xdot666rampData	1	2	2	SPECIAL	0	Brick_1RandomPack.zip/1x2xdot666ramp.blb
+16x CorA 1/2h Inv.	brick16CornerA3InvData	16	16	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccainv1-2.blb
+16x CorA 1/4h Inv.	brick16CornerA4InvData	16	16	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccainv1-4.blb
+16x CorA 3/4h Inv.	brick16CornerA2InvData	16	16	30	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccainv3-4.blb
+16x CorA Inv.	brick16CornerA1InvData	16	16	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccainv.blb
+16x CorA Steep Inv.	brick16CornerA5InvData	16	16	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccainvsteep.blb
+16x CorB 1/2h Inv.	brick16CornerB3InvData	16	16	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccbinv1-2.blb
+16x CorB 1/4h Inv.	brick16CornerB4InvData	16	16	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccbinv1-4.blb
+16x CorB 3/4h Inv.	brick16CornerB2InvData	16	16	30	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccbinv3-4.blb
+16x CorB Inv.	brick16CornerB1InvData	16	16	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccbinv.blb
+16x CorB Steep Inv.	brick16CornerB5InvData	16	16	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccbinvsteep.blb
+16x CorC 1/2h Inv.	brick16CornerC3InvData	16	16	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16cccinv1-2.blb
+16x CorC 1/4h Inv.	brick16CornerC4InvData	16	16	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16cccinv1-4.blb
+16x CorC 3/4h Inv.	brick16CornerC2InvData	16	16	30	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16cccinv3-4.blb
+16x CorC Inv.	brick16CornerC1InvData	16	16	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16cccinv.blb
+16x CorC Steep Inv.	brick16CornerC5InvData	16	16	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16cccinvsteep.blb
+16x CorD 1/2h Inv.	brick16CornerD3InvData	16	16	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccdinv1-2.blb
+16x CorD 1/4h Inv.	brick16CornerD4InvData	16	16	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccdinv1-4.blb
+16x CorD 3/4h Inv.	brick16CornerD2InvData	16	16	30	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccdinv3-4.blb
+16x CorD Inv.	brick16CornerD1InvData	16	16	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccdinv.blb
+16x CorD Steep Inv.	brick16CornerD5InvData	16	16	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16ccdinvsteep.blb
+16x CornerA	brick16CornerA1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cca.blb
+16x CornerA 1/2h	brick16CornerA3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cca1-2.blb
+16x CornerA 1/4h	brick16CornerA4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cca1-4.blb
+16x CornerA 3/4h	brick16CornerA2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cca3-4.blb
+16x CornerA Steep	brick16CornerA5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccasteep.blb
+16x CornerB	brick16CornerB1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccb.blb
+16x CornerB 1/2h	brick16CornerB3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccb1-2.blb
+16x CornerB 1/4h	brick16CornerB4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccb1-4.blb
+16x CornerB 3/4h	brick16CornerB2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccb3-4.blb
+16x CornerB Steep	brick16CornerB5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccbsteep.blb
+16x CornerC	brick16CornerC1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccc.blb
+16x CornerC 1/2h	brick16CornerC3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccc1-2.blb
+16x CornerC 1/4h	brick16CornerC4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccc1-4.blb
+16x CornerC 3/4h	brick16CornerC2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccc3-4.blb
+16x CornerC Steep	brick16CornerC5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cccsteep.blb
+16x CornerD	brick16CornerD1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccd.blb
+16x CornerD 1/2h	brick16CornerD3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccd1-2.blb
+16x CornerD 1/4h	brick16CornerD4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccd1-4.blb
+16x CornerD 3/4h	brick16CornerD2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccd3-4.blb
+16x CornerD Steep	brick16CornerD5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16ccdsteep.blb
+16x Cube	brick16xCubeData	16	16	40	BRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/16x cube.blb
+16x Cube 1/2h	brick16Cube3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16c1-2.blb
+16x Cube 1/4h	brick16Cube4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16c1-4.blb
+16x Cube 1/8h	brickModter16x16x5Cubedata	16	16	5	SPECIAL	0	Brick_ModTer_siba.zip/16xcube1-8.blb
+16x Cube 3/4h	brick16Cube2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16c3-4.blb
+16x Cube Steep	brick16Cube5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16csteep.blb
+16x Rail 1/4h	brickModter16x2x15Raildata	16	2	15	SPECIAL	0	Brick_ModTer_siba.zip/16xrail1-4.blb
+16x Ramp	brick16Ramp1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cr.blb
+16x Ramp 1/2h	brick16Ramp3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cr1-2.blb
+16x Ramp 1/2h Inv.	brick16Ramp3InvData	16	16	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16crinv1-2.blb
+16x Ramp 1/4h	brick16Ramp4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cr1-4.blb
+16x Ramp 1/4h Inv.	brick16Ramp4InvData	16	16	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16crinv1-4.blb
+16x Ramp 3/4h	brick16Ramp2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cr3-4.blb
+16x Ramp 3/4h Inv.	brick16Ramp2InvData	16	16	30	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16crinv3-4.blb
+16x Ramp Inv.	brick16Ramp1InvData	16	16	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16crinv.blb
+16x Ramp Steep	brick16Ramp5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16crsteep.blb
+16x Ramp Steep Inv.	brick16Ramp5InvData	16	16	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/16crinvsteep.blb
+16x Water	brick16xWaterData	16	16	20	SPECIALBRICK	1	Brick_Large_Walls.zip/16x water.blb
+16x Wedge	brick16Wedge1Data	16	16	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cw.blb
+16x Wedge 1/2h	brick16Wedge3Data	16	16	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cw1-2.blb
+16x Wedge 1/4h	brick16Wedge4Data	16	16	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cw1-4.blb
+16x Wedge 3/4h	brick16Wedge2Data	16	16	30	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cw3-4.blb
+16x Wedge Steep	brick16Wedge5Data	16	16	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/16cwsteep.blb
+16x1/2 Cube	brick16xHalfCubeData	16	16	20	BRICK	1	Brick_Large_Walls.zip/16xhalf cube.blb
+16x1/4 Cube	brick16xQuarterCubeData	16	16	10	BRICK	1	Brick_Large_Walls.zip/16xquarter cube.blb
+16x16	brick16x16x1Data	16	16	3	BRICK	1	Brick_DemiansCBFix.zip/16x16x1.blb
+16x16 Base	brick16x16fData	16	16	1	BRICK	1	base/data/bricks/baseplates/16x16F.blb
+16x16 Block	block16x16Data	16	16	20	BRICK	1	Brick_Other_Bricks.zip/16x16 block.blb
+16x16 Brick	brick16x16Data	16	16	3	BRICK	1	Brick_Other_Bricks.zip/16x16 brick.blb
+16x16F Road	brick16x16FRoadData	16	16	1	SPECIAL	1	Brick_DecorativeBlocks.zip/16x16froad.blb
+16x16x32 Cube	brick16x16x32cData	16	16	80	BRICK	1	Brick_DemiansCBFix.zip/16x16x32c.blb
+16x16x4 Cube	brick16x16x4cData	16	16	10	BRICK	1	Brick_DemiansCBFix.zip/16x16x4c.blb
+16x16x64 Cube	brick16x16x64cData	16	16	160	BRICK	1	Brick_DemiansCBFix.zip/16x16x64c.blb
+16x16x8 Cube	brick16x16x8cData	16	16	20	BRICK	1	Brick_DemiansCBFix.zip/16x16x8c.blb
+16x2 Water	brick16x2WaterData	16	16	40	SPECIALBRICK	1	Brick_Large_Walls.zip/16x2 water.blb
+16x32	brick16x32x1Data	16	32	3	BRICK	1	Brick_DemiansCBFix.zip/16x32x1.blb
+16x32 Base	brick16x32fData	16	32	1	BRICK	1	base/data/bricks/baseplates/16x32F.blb
+16x32 Block	block16x32Data	16	32	20	BRICK	1	Brick_Other_Bricks.zip/16x32 block.blb
+16x32 Brick	brick16x32Data	16	32	3	BRICK	1	Brick_Other_Bricks.zip/16x32 brick.blb
+16x48 Base	brick16x48x1BrickData	16	48	1	BRICK	1	Brick_BlackDragonIV.zip/16x48base.blb
+16x64 Base	brick16x64x1BrickData	16	64	1	BRICK	1	Brick_BlackDragonIV.zip/16x64base.blb
+16xHalf Water	brick16xHalfWaterData	16	16	10	SPECIALBRICK	1	Brick_Large_Walls.zip/16xhalf water.blb
+18° Center Diag Ramp 1x	brick1x4rampCenterDiagData	1	7	3	SPECIAL	1	Brick_1RandomPack.zip/1x4rampcenterdiag.blb
+18° Center Ramp 1x	brick1x4rampCenterData	1	7	3	SPECIAL	1	Brick_1RandomPack.zip/1x4rampcenter.blb
+18° Ramp 1x	brick1x4rampData	1	4	3	SPECIAL	1	Brick_18Degree.zip/1x4ramp.blb
+18° Ramp 2x	brick2x4rampData	2	4	3	SPECIAL	1	Brick_18Degree.zip/2x4ramp.blb
+18° Ramp 4x	brick4x4rampData	4	4	3	SPECIAL	1	Brick_18Degree.zip/4x4ramp.blb
+18° Ramp Corner	brick4x4rampCornerData	4	4	3	SPECIAL	1	Brick_18Degree.zip/4x4rampcorner.blb
+1F 1x1F Vertical Corner Print	brick1f_1x1fVerticalPrintCornerData	1	1	1	SPECIAL	0	Brick_VerticalPlatePack.zip/1f_1x1fverticalprintcorner.blb
+1F 1x1F Vertical Print	brick1f_1x1fVerticalPrintEdgeData	1	1	1	SPECIAL	0	Brick_VerticalPlatePack.zip/1f_1x1fverticalprintedge.blb
+1F 1x2F Vertical Print	brick1f_1x2fVerticalPrintData	1	1	1	SPECIAL	0	Brick_VerticalPlatePack.zip/1f_1x2fverticalprint.blb
+1F 2x2F Vertical Print	brick1f_2x2fVerticalPrintData	2	1	1	SPECIAL	0	Brick_VerticalPlatePack.zip/1f_2x2fverticalprint.blb
+1h Panel 1x	brick1x1x1PanelData	1	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x1x1panel.blb
+1h Panel 2x	brick1x2x1PanelData	2	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x2x1panel.blb
+1h Panel 4x	brick1x4x1PanelData	4	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x4x1panel.blb
+1h Panel Corner 1x	brick1x1x1PanelCornerData	1	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x1x1panelcorner.blb
+1x 1x1F Vertical Corner Print	brick1x1x1fVerticalPrintCornerData	1	1	3	SPECIAL	0	Brick_VerticalPlatePack.zip/1x1x1fverticalprintcorner.blb
+1x 1x1F Vertical Edge Print	brick1x1x1fVerticalPrintEdgeData	1	1	3	SPECIAL	0	Brick_VerticalPlatePack.zip/1x1x1fverticalprintedge.blb
+1x 1x2F Vertical Print	brick1x1x2fVerticalPrintData	1	1	3	SPECIAL	0	Brick_VerticalPlatePack.zip/1x1x2fverticalprint.blb
+1x 2x2F Vertical Print	brick1x2x2fVerticalPrintData	2	1	3	SPECIAL	0	Brick_VerticalPlatePack.zip/1x2x2fverticalprint.blb
+1x1	brick1x1Data	1	1	3	BRICK	1	base/data/bricks/bricks/1x1.blb
+1x1 Bamboo	brick1x1BambooData	3	3	3	SPECIAL	0	Brick_Plant.zip/1x1bamboo.blb
+1x1 Beveled	brick1x1BevelData	1	1	3	SPECIAL	0	Brick_BevelBricks.zip/1x1bevel.blb
+1x1 C Slanted	brick1x1CSlantedData	1	1	3	SPECIAL	0	Brick_Slanted.zip/1x1cslanted.blb
+1x1 Cement	brick1x1BlockData	1	1	3	SPECIAL	1	Brick_DecorativeBlocks.zip/1x1block.blb
+1x1 Cone	brick1x1ConeData	1	1	3	SPECIAL	0	base/data/bricks/rounds/1x1cone.blb
+1x1 Cup	brick1x1CupData	1	1	3	SPECIAL	0	Brick_DecorativeBlocks.zip/1x1cup.blb
+1x1 Fence Board	Brick1x1plankData	1	1	3	SPECIAL	0	Brick_PrivacyFence.zip/1x1plank.blb
+1x1 Flowers	brick1x1FlowersData	1	1	2	SPECIAL	0	Brick_Plant.zip/1x1stemflowers.blb
+1x1 Glass Pane	brick1x1_GlassPaneData	1	1	3	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/1x1_glasspane.blb
+1x1 Inverted Ramp	brick1x1SmallRampDownsideData	1	1	2	SPECIAL	1	Brick_SmallRampsPack.zip/1x1smallrampdownside.blb
+1x1 Left Side Ramp	brick1x1SmallRampLeftData	1	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/1x1smallrampleft.blb
+1x1 Octo	brick1x1x1OctoBrickData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/1x1x1octobrick.blb
+1x1 Octo Plate	brick1x1OctoPlateData	2	2	1	SPECIAL	0	Brick_1RandomPack.zip/1x1octoplate.blb
+1x1 Pole	brick1x1poleData	1	1	3	SPECIAL	0	Brick_PoleAdapters.zip/1x1pole.blb
+1x1 Print	brick1x1PrintData	1	1	3	SPECIAL	1	base/data/bricks/bricks/1x1Print.blb
+1x1 Right Side Ramp	brick1x1SmallRampRightData	1	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/1x1smallrampright.blb
+1x1 Round	brick1x1RoundData	1	1	3	SPECIAL	0	base/data/bricks/rounds/1x1round.blb
+1x1 Slanted	brick1x1SlantedData	1	1	3	SPECIAL	1	Brick_Slanted.zip/1x1slanted.blb
+1x1 Small Ramp	brick1x1SmallRampData	1	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/1x1smallramp.blb
+1x1 Stem	brick1x1StemData	1	1	2	SPECIAL	0	Brick_Plant.zip/1x1stem.blb
+1x1 Thick Pole	brickTPole1x1Data	1	1	3	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolehorizx1.blb
+1x1 Topless Ramp x1	brick1x1toplessrampx1Data	1	1	3	SPECIAL	0	Brick_ToplessRamps.zip/1x1toplessrampx1.blb
+1x1 Topless Ramp x1 Inverted	brick1x1toplessrampinvx1Data	1	1	3	SPECIAL	0	Brick_ToplessRamps.zip/1x1toplessrampinvx1.blb
+1x1 Topless Ramp x2	brick1x1toplessrampx2Data	1	2	3	SPECIAL	0	Brick_ToplessRamps.zip/1x1toplessrampx2.blb
+1x1 Topless Ramp x2 Inverted	brick1x1toplessrampinvx2Data	1	2	3	SPECIAL	0	Brick_ToplessRamps.zip/1x1toplessrampinvx2.blb
+1x1 Vert Thick Pole	brickVertThickPole1x1Data	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolevertx1.blb
+1x1 Vertical BOTTOM Ramp	brick1x1VerticalRampBOTTOMData	1	1	3	SPECIAL	0	Brick_SmallRampsPack.zip/1x1verticalrampbottom.blb
+1x1 Vertical TOP Ramp	brick1x1VerticalRampTOPData	1	1	3	SPECIAL	0	Brick_SmallRampsPack.zip/1x1verticalramptop.blb
+1x1 Wedge	brick1x1wedgeData	1	1	3	SPECIAL	1	Brick_WedgePlus.zip/1x1wedge.blb
+1x1 cone Inv	brick1x1coneInvData	1	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x1coneinv.blb
+1x1 half-round	brick1x1halfroundData	1	1	3	SPECIAL	1	Brick_1RandomPack.zip/1x1halfround.blb
+1x1 half-round 90	brick1x1halfround90Data	1	1	3	SPECIAL	0	Brick_1RandomPack.zip/1x1halfround90.blb
+1x10	brick1x10Data	1	10	3	BRICK	1	base/data/bricks/bricks/1x10.blb
+1x10F	brick1x10fData	1	10	1	BRICK	1	base/data/bricks/flats/1x10F.blb
+1x10F Tile	brick1x10F_TileData	10	1	1	SPECIAL	0	Brick_TilePlates (2).zip/1x10f_tile.blb
+1x10H	brick1x10x2BrickData	1	10	2	BRICK	1	Brick_BlackDragonIV.zip/1x10h.blb
+1x10x10	brick1x10x10Data	1	10	30	BRICK	1	Brick_DemiansCBFix.zip/1x10x10.blb
+1x10x2	brick1x10x2Data	1	10	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x2.blb
+1x10x20	brick1x10x20Data	1	10	60	BRICK	1	Brick_20xHeights.zip/1x10x20.blb
+1x10x3	brick1x10x3Data	1	10	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x3.blb
+1x10x3 Brick	brick1x10x3Data	1	10	9	BRICK	1	Brick_Large_Walls.zip/1x10x3 brick.blb
+1x10x4	brick1x10x4Data	1	10	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x4.blb
+1x10x5	brick1x10x5Data	1	10	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x5.blb
+1x10x6	brick1x10x6Data	1	10	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x6.blb
+1x10x7	brick1x10x7Data	1	10	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x7.blb
+1x10x8	brick1x10x8Data	1	10	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x10x8.blb
+1x11	brick1x11Data	1	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11.blb
+1x11f	brick1x11fData	1	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11f.blb
+1x11x10	brick1x11x10Data	1	11	30	BRICK	1	Brick_DemiansCBFix.zip/1x11x10.blb
+1x11x2	brick1x11x2Data	1	11	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x2.blb
+1x11x20	brick1x11x20Data	1	11	60	BRICK	1	Brick_20xHeights.zip/1x11x20.blb
+1x11x3	brick1x11x3Data	1	11	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x3.blb
+1x11x4	brick1x11x4Data	1	11	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x4.blb
+1x11x5	brick1x11x5Data	1	11	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x5.blb
+1x11x6	brick1x11x6Data	1	11	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x6.blb
+1x11x7	brick1x11x7Data	1	11	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x7.blb
+1x11x8	brick1x11x8Data	1	11	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x11x8.blb
+1x12	brick1x12Data	1	12	3	BRICK	1	base/data/bricks/bricks/1x12.blb
+1x12F	brick1x12fData	1	12	1	BRICK	1	base/data/bricks/flats/1x12F.blb
+1x12H	brick1x12x2BrickData	1	12	2	BRICK	1	Brick_BlackDragonIV.zip/1x12h.blb
+1x12x10	brick1x12x10Data	1	12	30	BRICK	1	Brick_DemiansCBFix.zip/1x12x10.blb
+1x12x2	brick1x12x2Data	1	12	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x2.blb
+1x12x20	brick1x12x20Data	1	12	60	BRICK	1	Brick_20xHeights.zip/1x12x20.blb
+1x12x3	brick1x12x3Data	1	12	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x3.blb
+1x12x3 Brick	brick1x12x3Data	1	12	9	BRICK	1	Brick_Large_Walls.zip/1x12x3 brick.blb
+1x12x4	brick1x12x4Data	1	12	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x4.blb
+1x12x5	brick1x12x5Data	1	12	15	BRICK	1	base/data/bricks/bricks/1x12x5.blb
+1x12x6	brick1x12x6Data	1	12	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x6.blb
+1x12x7	brick1x12x7Data	1	12	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x7.blb
+1x12x8	brick1x12x8Data	1	12	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x12x8.blb
+1x13	brick1x13Data	1	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13.blb
+1x13f	brick1x13fData	1	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13f.blb
+1x13x10	brick1x13x10Data	1	13	30	BRICK	1	Brick_DemiansCBFix.zip/1x13x10.blb
+1x13x2	brick1x13x2Data	1	13	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x2.blb
+1x13x20	brick1x13x20Data	1	13	60	BRICK	1	Brick_20xHeights.zip/1x13x20.blb
+1x13x3	brick1x13x3Data	1	13	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x3.blb
+1x13x4	brick1x13x4Data	1	13	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x4.blb
+1x13x5	brick1x13x5Data	1	13	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x5.blb
+1x13x6	brick1x13x6Data	1	13	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x6.blb
+1x13x7	brick1x13x7Data	1	13	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x7.blb
+1x13x8	brick1x13x8Data	1	13	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x13x8.blb
+1x14	brick1x14Data	1	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14.blb
+1x14 Brick	brick1x14Data	1	14	3	BRICK	1	Brick_Other_Bricks.zip/1x14 brick.blb
+1x14 Plate	plate1x14Data	1	14	1	BRICK	1	Brick_Other_Bricks.zip/1x14 plate.blb
+1x14f	brick1x14fData	1	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14f.blb
+1x14x10	brick1x14x10Data	1	14	30	BRICK	1	Brick_DemiansCBFix.zip/1x14x10.blb
+1x14x2	brick1x14x2Data	1	14	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x2.blb
+1x14x20	brick1x14x20Data	1	14	60	BRICK	1	Brick_20xHeights.zip/1x14x20.blb
+1x14x3	brick1x14x3Data	1	14	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x3.blb
+1x14x4	brick1x14x4Data	1	14	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x4.blb
+1x14x5	brick1x14x5Data	1	14	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x5.blb
+1x14x6	brick1x14x6Data	1	14	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x6.blb
+1x14x7	brick1x14x7Data	1	14	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x7.blb
+1x14x8	brick1x14x8Data	1	14	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x14x8.blb
+1x15	brick1x15Data	1	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15.blb
+1x15f	brick1x15fData	1	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15f.blb
+1x15x10	brick1x15x10Data	1	15	30	BRICK	1	Brick_DemiansCBFix.zip/1x15x10.blb
+1x15x2	brick1x15x2Data	1	15	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x2.blb
+1x15x20	brick1x15x20Data	1	15	60	BRICK	1	Brick_20xHeights.zip/1x15x20.blb
+1x15x3	brick1x15x3Data	1	15	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x3.blb
+1x15x4	brick1x15x4Data	1	15	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x4.blb
+1x15x5	brick1x15x5Data	1	15	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x5.blb
+1x15x6	brick1x15x6Data	1	15	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x6.blb
+1x15x7	brick1x15x7Data	1	15	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x7.blb
+1x15x8	brick1x15x8Data	1	15	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x15x8.blb
+1x16	brick1x16Data	1	16	3	BRICK	1	base/data/bricks/bricks/1x16.blb
+1x16 Cube	brick1x16x16cData	1	16	40	BRICK	1	Brick_DemiansCBFix.zip/1x16x16c.blb
+1x16F	brick1x16fData	1	16	1	BRICK	1	base/data/bricks/flats/1x16F.blb
+1x16H	brick1x16x2BrickData	1	16	2	BRICK	1	Brick_BlackDragonIV.zip/1x16h.blb
+1x16x10	brick1x16x10Data	1	16	30	BRICK	1	Brick_DemiansCBFix.zip/1x16x10.blb
+1x16x2	brick1x16x2Data	1	16	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x2.blb
+1x16x20	brick1x16x20Data	1	16	60	BRICK	1	Brick_20xHeights.zip/1x16x20.blb
+1x16x3	brick1x16x3Data	1	16	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x3.blb
+1x16x3 Brick	brick1x16x3Data	1	16	9	BRICK	1	Brick_Large_Walls.zip/1x16x3 brick.blb
+1x16x4	brick1x16x4Data	1	16	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x4.blb
+1x16x5	brick1x16x5Data	1	16	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x5.blb
+1x16x6	brick1x16x6Data	1	16	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x6.blb
+1x16x7	brick1x16x7Data	1	16	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x7.blb
+1x16x8	brick1x16x8Data	1	16	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x16x8.blb
+1x1F	brick1x1fData	1	1	1	BRICK	1	base/data/bricks/flats/1x1F.blb
+1x1F Beveled	brick1x1fBevelData	1	1	1	SPECIAL	0	Brick_BevelBricks.zip/1x1fbevel.blb
+1x1F Ceiling Print Plate	brick1x1FPrintPlateCData	1	1	1	SPECIAL	1	Brick_PrintPlatesCeiling.zip/1x1fprintplatec.blb
+1x1F Cement	brick1x1FBlockData	1	1	1	SPECIAL	0	Brick_DecorativeBlocks.zip/1x1fblock.blb
+1x1F Corner Tile	brick1x1Corner_TileData	2	2	1	SPECIAL	0	Brick_TilePlates.zip/1x1corner_tile.blb
+1x1F Left Side Ramp	brick1x1FSmallRampLeftData	1	1	1	SPECIAL	0	Brick_SmallRampsPack.zip/1x1fsmallrampleft.blb
+1x1F Pole	brick1x1fpoleData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fpole.blb
+1x1F Pole Corner	brick1x1FHorizCornerData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fhorizcorner.blb
+1x1F Pole Corner down	brick1x1FVertCornerDData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fvertcornerd.blb
+1x1F Pole Corner up	brick1x1FVertCornerData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fvertcorner.blb
+1x1F Pole T	brick1x1FVertTData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fhorizt.blb
+1x1F Pole T down	brick1x1FVertTDData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fverttd.blb
+1x1F Pole T up	brick1x1FVertTUData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fverttu.blb
+1x1F Pole X	brick1x1FHorizPlusData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fhorizplus.blb
+1x1F Pole X Vert	brick1x1FVertPlusData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fvertplus.blb
+1x1F Pole plus	brick1x1FPoleFullData	1	1	1	SPECIAL	0	Brick_PoleAdapters.zip/1x1fpolefull.blb
+1x1F Print	brick1x1fPrintData	1	1	1	SPECIAL	0	base/data/bricks/flats/1x1FPrint.blb
+1x1F Print Plate	brick1x1FPPrintPlateData	1	1	1	SPECIAL	0	Brick_PrintPlates.zip/1x1fprintplate.blb
+1x1F Right Side Ramp	brick1x1FSmallRampRightData	1	1	1	SPECIAL	0	Brick_SmallRampsPack.zip/1x1fsmallrampright.blb
+1x1F Round	brick1x1fRoundData	1	1	1	SPECIAL	0	base/data/bricks/rounds/1x1FRound.blb
+1x1F Tile	brick1x1F_TileData	1	1	1	SPECIAL	0	Brick_TilePlates.zip/1x1f_tile.blb
+1x1F Vertical Corner Print	brick1x1fVerticalPrintCornerData	1	1	5	SPECIAL	0	Brick_VerticalPlatePack.zip/1x1fverticalprintcorner.blb
+1x1F Vertical Edge Print	brick1x1fVerticalPrintEdgeData	1	1	5	SPECIAL	0	Brick_VerticalPlatePack.zip/1x1fverticalprintedge.blb
+1x1F Wedge	brick1x1FwedgeData	1	1	1	SPECIAL	1	Brick_WedgePlus.zip/1x1fwedge.blb
+1x1FF Beveled	brick1x1ffBevelData	1	1	2	SPECIAL	0	Brick_BevelBricks.zip/1x1ffbevel.blb
+1x1H	brick1x1x2BrickData	1	1	2	BRICK	1	Brick_BlackDragonIV.zip/1x1h.blb
+1x1f Fence Board	Brick1x1fplankData	1	1	1	SPECIAL	0	Brick_PrivacyFence.zip/1x1fplank.blb
+1x1f Horizontal pole	brick1x1fHorizPoleData	1	1	1	SPECIAL	0	Brick_HorizPoles.zip/1x1fhorizpole.blb
+1x1f Thick Pole	brickTPole1x1fData	1	1	1	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolehorizx1f.blb
+1x1f half-round	brick1x1fhalfroundData	1	1	1	SPECIAL	1	Brick_1RandomPack.zip/1x1fhalfround.blb
+1x1x1 Window	brick1x1x1WindowData	1	1	3	SPECIAL	1	Brick_Window.zip/1x1x1window.blb
+1x1x10	brick1x1x10Data	1	1	30	BRICK	1	Brick_DemiansCBFix.zip/1x1x10.blb
+1x1x2	brick1x1x2Data	1	1	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x2.blb
+1x1x2 Beveled	brick1x1x2BevelData	1	1	6	SPECIALBRICK	0	Brick_BevelBricks.zip/1x1x2bevel.blb
+1x1x2 Octo	brick1x1x2OctoBrickData	2	2	6	SPECIAL	0	Brick_1RandomPack.zip/1x1x2octobrick.blb
+1x1x2 Window	brick1x1x2WindowData	1	1	6	SPECIAL	1	Brick_Window.zip/1x1x2window.blb
+1x1x20	brick1x1x20Data	1	1	60	BRICK	1	Brick_20xHeights.zip/1x1x20.blb
+1x1x3	brick1x1x3Data	1	1	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x3.blb
+1x1x3 Beveled	brickBevel1x1x3Data	1	1	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel1x1x3.blb
+1x1x3 Brick	brick1x1x3Data	1	1	9	BRICK	1	Brick_Large_Walls.zip/1x1x3 brick.blb
+1x1x3 Pole	brick1x1x3poleData	1	1	9	SPECIAL	0	Brick_PoleAdapters.zip/1x1x3pole.blb
+1x1x3 Window	brick1x1x3WindowData	1	1	9	SPECIAL	1	Brick_Window.zip/1x1x3window.blb
+1x1x4	brick1x1x4Data	1	1	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x4.blb
+1x1x5	brick1x1x5Data	1	1	15	BRICK	1	base/data/bricks/bricks/1x1x5.blb
+1x1x5 Wedge	brick1x1x5wedgeData	1	1	15	SPECIAL	1	Brick_WedgePlus.zip/1x1x5wedge.blb
+1x1x6	brick1x1x6Data	1	1	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x6.blb
+1x1x7	brick1x1x7Data	1	1	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x7.blb
+1x1x8	brick1x1x8Data	1	1	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x1x8.blb
+1x2	brick1x2Data	1	2	3	BRICK	1	base/data/bricks/bricks/1x2.blb
+1x2 Beveled	brick1x2BevelData	1	2	3	SPECIAL	0	Brick_BevelBricks.zip/1x2bevel.blb
+1x2 Cement	brick1x2BlockData	1	2	3	SPECIAL	1	Brick_DecorativeBlocks.zip/1x2block.blb
+1x2 Glass Pane	brick1x2_GlassPaneData	1	2	3	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/1x2_glasspane.blb
+1x2 Half-round	brick1x2halfroundData	1	2	3	SPECIAL	1	Brick_1RandomPack.zip/1x2halfround.blb
+1x2 Inverted Ramp	brick1x2SmallRampDownsideData	2	1	2	SPECIAL	1	Brick_SmallRampsPack.zip/1x2smallrampdownside.blb
+1x2 Left Side Ramp	brick2x1SmallRampLeftData	2	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/2x1smallrampleft.blb
+1x2 Octo Brick90	brick1x2OctoBrick90Data	2	1	5	SPECIAL	1	Brick_1RandomPack.zip/1x2octobrick90.blb
+1x2 Octo Plate90	brick1x2OctoPlate90Data	2	1	5	SPECIAL	1	Brick_1RandomPack.zip/1x2octoplate90.blb
+1x2 Print	brick1x2PrintData	1	2	3	SPECIAL	1	Brick_ExtraPrints.zip/1x2print.blb
+1x2 Ridged	brick1x2RidgedData	1	2	3	SPECIAL	1	Brick_1RandomPack.zip/1x2ridged.blb
+1x2 Right Side Ramp	brick2x1SmallRampRightData	2	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/2x1smallrampright.blb
+1x2 Slanted	brick1x2SlantedData	1	2	3	SPECIAL	1	Brick_Slanted.zip/1x2slanted.blb
+1x2 Small Ramp	brick1x2SmallRampData	2	1	2	SPECIAL	0	Brick_SmallRampsPack.zip/1x2smallramp.blb
+1x2 Thick Pole	brickHorizThickPole2XData	1	1	6	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolehorizx2.blb
+1x2 Topless Ramp x1	brick1x2toplessrampx1Data	1	1	6	SPECIAL	0	Brick_ToplessRamps.zip/1x2toplessrampx1.blb
+1x2 Topless Ramp x1 Inverted	brick1x2toplessrampinvx1Data	1	1	6	SPECIAL	0	Brick_ToplessRamps.zip/1x2toplessrampinvx1.blb
+1x2 Topless Ramp x2	brick1x2toplessrampx2Data	1	2	6	SPECIAL	0	Brick_ToplessRamps.zip/1x2toplessrampx2.blb
+1x2 Topless Ramp x2 Inverted	brick1x2toplessrampinvx2Data	1	2	6	SPECIAL	0	Brick_ToplessRamps.zip/1x2toplessrampinvx2.blb
+1x2 Vert Thick Pole	brickVertThickPole1X2Data	2	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolevertx2.blb
+1x2 Vertical BOTTOM Ramp	brick1x2VerticalRampBOTTOMData	1	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/1x2verticalrampbottom.blb
+1x2 Vertical TOP Ramp	brick1x2VerticalRampTOPData	1	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/1x2verticalramptop.blb
+1x2 Wedge 1/4th Female Left	brick1x2Diagnol1_4FemaleLeftData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag1_4fl.blb
+1x2 Wedge 1/4th Female Right	brick1x2Diagnol1_4FemaleRightData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag1_4fr.blb
+1x2 Wedge 1/4th Male Left	brick1x2Diagnol1_4MaleLeftData	1	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag1_4ml.blb
+1x2 Wedge 1/4th Male Right	brick1x2Diagnol1_4MaleRightData	1	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag1_4mr.blb
+1x2 Wedge 3/4th Female Left	brick1x2Diagnol3_4FemaleLeftData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag3_4fl.blb
+1x2 Wedge 3/4th Female Right	brick1x2Diagnol3_4FemaleRightData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag3_4fr.blb
+1x2 Wedge 3/4th Male Left	brick1x2Diagnol3_4MaleLeftData	1	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag3_4ml.blb
+1x2 Wedge 3/4th Male Right	brick1x2Diagnol3_4MaleRightData	1	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diag3_4mr.blb
+1x2 Wedge Left	brick1x2WedgeLeftData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diagl.blb
+1x2 Wedge Right	brick1x2WedgeRightData	2	1	1	SPECIAL	1	Brick_Overlaps.zip/1x2diagr.blb
+1x2 half-round 90	brick1x2halfround90Data	1	2	3	SPECIAL	0	Brick_1RandomPack.zip/1x2halfround90.blb
+1x28	brick1x28Data	1	28	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28.blb
+1x28f	brick1x28fData	1	28	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28f.blb
+1x28x10	brick1x28x10Data	1	28	30	BRICK	1	Brick_DemiansCBFix.zip/1x28x10.blb
+1x28x2	brick1x28x2Data	1	28	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x2.blb
+1x28x3	brick1x28x3Data	1	28	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x3.blb
+1x28x4	brick1x28x4Data	1	28	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x4.blb
+1x28x5	brick1x28x5Data	1	28	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x5.blb
+1x28x6	brick1x28x6Data	1	28	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x6.blb
+1x28x7	brick1x28x7Data	1	28	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x7.blb
+1x28x8	brick1x28x8Data	1	28	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x28x8.blb
+1x2F	brick1x2fData	1	2	1	BRICK	1	base/data/bricks/flats/1x2F.blb
+1x2F Beveled	brick1x2fBevelData	1	2	1	SPECIAL	0	Brick_BevelBricks.zip/1x2fbevel.blb
+1x2F Ceiling Print Plate	brick1x2FPrintPlateCData	2	1	1	SPECIAL	1	Brick_PrintPlatesCeiling.zip/1x2fprintplatec.blb
+1x2F Cement	brick1x2FBlockData	1	2	1	SPECIAL	0	Brick_DecorativeBlocks.zip/1x2fblock.blb
+1x2F Half-round	brick1x2FhalfroundData	1	2	1	SPECIAL	1	Brick_1RandomPack.zip/1x2fhalfround.blb
+1x2F Print	brick1x2fPrintData	2	1	1	SPECIAL	0	base/data/bricks/flats/1x2FPrint.blb
+1x2F Print Plate	brick1x2FPrintPlateData	2	1	1	SPECIAL	0	Brick_PrintPlates.zip/1x2fprintplate.blb
+1x2F Tile	brick1x2F_TileData	2	1	1	SPECIAL	0	Brick_TilePlates.zip/1x2f_tile.blb
+1x2F Vertical Print	brick1x2fVerticalPrintData	1	1	5	SPECIAL	0	Brick_VerticalPlatePack.zip/1x2fverticalprint.blb
+1x2FF Beveled	brick1x2ffBevelData	1	2	2	SPECIAL	0	Brick_BevelBricks.zip/1x2ffbevel.blb
+1x2H	brick1x2x2BrickData	1	2	2	BRICK	1	Brick_BlackDragonIV.zip/1x2h.blb
+1x2Log	brick1x2LogData	1	2	3	SPECIAL	1	Brick_1RandomPack.zip/1x2log.blb
+1x2f Horizontal pole	brick1x2fHorizPoleData	1	2	1	SPECIAL	0	Brick_HorizPoles.zip/1x2fhorizpole.blb
+1x2x1 Window	brick1x2x1WindowData	2	1	3	SPECIAL	1	Brick_Window.zip/1x2x1window.blb
+1x2x10	brick1x2x10Data	1	2	30	BRICK	1	Brick_DemiansCBFix.zip/1x2x10.blb
+1x2x2	brick1x2x2Data	1	2	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x2.blb
+1x2x2 Beveled	brickBevel1x2x2Data	1	2	6	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel1x2x2.blb
+1x2x2 Print	brick1x2x2PrintData	1	2	6	SPECIAL	1	Brick_ExtraPrints.zip/1x2x2print.blb
+1x2x2 Window	brick1x2x2WindowData	2	1	6	SPECIAL	1	Brick_Window.zip/1x2x2window.blb
+1x2x20	brick1x2x20Data	1	2	60	BRICK	1	Brick_20xHeights.zip/1x2x20.blb
+1x2x3	brick1x2x3Data	1	2	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x3.blb
+1x2x3 Beveled	brickBevel1x2x3Data	1	2	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel1x2x3.blb
+1x2x3 Brick	brick1x2x3Data	1	2	9	BRICK	1	Brick_Large_Walls.zip/1x2x3 brick.blb
+1x2x3 Window	brick1x2x3WindowData	2	1	9	SPECIAL	1	Brick_Window.zip/1x2x3window.blb
+1x2x4	brick1x2x4Data	1	2	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x4.blb
+1x2x5	brick1x2x5Data	1	2	15	BRICK	1	base/data/bricks/bricks/1x2x5.blb
+1x2x5 Ladder Helper	brickzoneLadderup	1	2	15	SPECIAL	1	Brick_Zones.zip/ladder.blb
+1x2x6	brick1x2x6Data	1	2	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x6.blb
+1x2x7	brick1x2x7Data	1	2	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x7.blb
+1x2x8	brick1x2x8Data	1	2	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x2x8.blb
+1x3	brick1x3Data	1	3	3	BRICK	1	base/data/bricks/bricks/1x3.blb
+1x3 Arch	brick1x3ArchData	1	3	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x3arch.blb
+1x3 Arch Up	brick1x3ArchUpData	1	3	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x3archup.blb
+1x3 Curved Ramp	brick1x3curvedrampData	1	3	3	SPECIAL	0	Brick_ExtraRamps.zip/1x3curvedramp.blb
+1x3 Fence Board	Brick1x3plankData	1	1	9	SPECIAL	0	Brick_PrivacyFence.zip/1x3plank.blb
+1x3 Glass Pane	brick1x3_GlassPaneData	1	3	3	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/1x3_glasspane.blb
+1x3 Thick Pole	brickTPole1x3Data	1	1	9	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolehorizx3.blb
+1x3 Vert Thick Pole	brickVertThickPole1X3Data	3	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolevertx3.blb
+1x30	brick1x30Data	1	30	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30.blb
+1x30f	brick1x30fData	1	30	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30f.blb
+1x30x10	brick1x30x10Data	1	30	30	BRICK	1	Brick_DemiansCBFix.zip/1x30x10.blb
+1x30x2	brick1x30x2Data	1	30	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x2.blb
+1x30x20	brick1x30x20Data	1	30	60	BRICK	1	Brick_20xHeights.zip/1x30x20.blb
+1x30x3	brick1x30x3Data	1	30	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x3.blb
+1x30x4	brick1x30x4Data	1	30	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x4.blb
+1x30x5	brick1x30x5Data	1	30	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x5.blb
+1x30x6	brick1x30x6Data	1	30	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x6.blb
+1x30x7	brick1x30x7Data	1	30	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x7.blb
+1x30x8	brick1x30x8Data	1	30	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x30x8.blb
+1x31x20	brick1x31x20Data	1	31	60	BRICK	1	Brick_20xHeights.zip/1x31x20.blb
+1x32	brick1x32Data	1	32	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32.blb
+1x32 Cube	brick1x32x32cData	1	32	80	BRICK	1	Brick_DemiansCBFix.zip/1x32x32c.blb
+1x32f	brick1x32fData	1	32	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32f.blb
+1x32x10	brick1x32x10Data	1	32	30	BRICK	1	Brick_DemiansCBFix.zip/1x32x10.blb
+1x32x2	brick1x32x2Data	1	32	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x2.blb
+1x32x20	brick1x32x20Data	1	32	60	BRICK	1	Brick_20xHeights.zip/1x32x20.blb
+1x32x3	brick1x32x3Data	1	32	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x3.blb
+1x32x4	brick1x32x4Data	1	32	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x4.blb
+1x32x5	brick1x32x5Data	1	32	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x5.blb
+1x32x6	brick1x32x6Data	1	32	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x6.blb
+1x32x7	brick1x32x7Data	1	32	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x7.blb
+1x32x8	brick1x32x8Data	1	32	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x32x8.blb
+1x3F	brick1x3fData	1	3	1	BRICK	1	base/data/bricks/flats/1x3F.blb
+1x3F Tile	brick1x3F_TileData	3	1	1	SPECIAL	0	Brick_TilePlates.zip/1x3f_tile.blb
+1x3H	brick1x3x2BrickData	1	3	2	BRICK	1	Brick_BlackDragonIV.zip/1x3h.blb
+1x3f Horizontal pole	brick1x3fHorizPoleData	1	3	1	SPECIAL	0	Brick_HorizPoles.zip/1x3fhorizpole.blb
+1x3x10	brick1x3x10Data	1	3	30	BRICK	1	Brick_DemiansCBFix.zip/1x3x10.blb
+1x3x2	brick1x3x2Data	1	3	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x2.blb
+1x3x2 Window	brick1x3x2WindowData	3	1	6	SPECIAL	1	Brick_Window.zip/1x3x2window.blb
+1x3x20	brick1x3x20Data	1	3	60	BRICK	1	Brick_20xHeights.zip/1x3x20.blb
+1x3x3	brick1x3x3Data	1	3	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x3.blb
+1x3x3 Brick	brick1x3x3Data	1	3	9	BRICK	1	Brick_Large_Walls.zip/1x3x3 brick.blb
+1x3x4	brick1x3x4Data	1	3	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x4.blb
+1x3x5	brick1x3x5Data	1	3	15	BRICK	1	base/data/bricks/bricks/1x3x5.blb
+1x3x6	brick1x3x6Data	1	3	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x6.blb
+1x3x7	brick1x3x7Data	1	3	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x7.blb
+1x3x8	brick1x3x8Data	1	3	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x3x8.blb
+1x4	brick1x4Data	1	4	3	BRICK	1	base/data/bricks/bricks/1x4.blb
+1x4 Arch	brick1x4ArchData	1	4	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x4arch.blb
+1x4 Arch Up	brick1x4ArchUpData	1	4	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x4archup.blb
+1x4 Cube	brick1x4x4cData	1	4	10	BRICK	1	Brick_DemiansCBFix.zip/1x4x4c.blb
+1x4 Fence	brick1x4FenceData	1	4	3	SPECIAL	0	Brick_Fence (v4).zip/1x4fence.blb
+1x4 Glass Pane	brick1x4_GlassPaneData	1	4	3	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/1x4_glasspane.blb
+1x4 Slanted	brick1x4SlantedData	1	4	3	SPECIAL	1	Brick_Slanted.zip/1x4slanted.blb
+1x46x20	brick1x46x20Data	1	46	60	BRICK	1	Brick_20xHeights.zip/1x46x20.blb
+1x47x20	brick1x47x20Data	1	47	60	BRICK	1	Brick_20xHeights.zip/1x47x20.blb
+1x4F	brick1x4fData	1	4	1	BRICK	1	base/data/bricks/flats/1x4F.blb
+1x4F Tile	brick1x4F_TileData	4	1	1	SPECIAL	0	Brick_TilePlates.zip/1x4f_tile.blb
+1x4H	brick1x4x2BrickData	1	4	2	BRICK	1	Brick_BlackDragonIV.zip/1x4h.blb
+1x4f Horizontal pole	brick1x4fHorizPoleData	1	4	1	SPECIAL	0	Brick_HorizPoles.zip/1x4fhorizpole.blb
+1x4x1.6	brick1x4x16sData	1	4	5	BRICK	1	Brick_DemiansCBFix.zip/1x4x16s.blb
+1x4x10	brick1x4x10Data	1	4	30	BRICK	1	Brick_DemiansCBFix.zip/1x4x10.blb
+1x4x2	brick1x4x2Data	1	4	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x2.blb
+1x4x2 Bars	brick1x4x2BarsData	1	4	6	SPECIAL	1	v19 Add-Ons/Brick_V15.zip/1x4x2bars.blb
+1x4x2 Beveled	brickBevel1x4x2Data	1	4	6	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel1x4x2.blb
+1x4x2 Fence	brick4x1x2FenceData	4	1	6	SPECIAL	0	base/data/bricks/special/4x1x2Fence.blb
+1x4x2 Picket	brick4x1x2PicketData	4	1	6	SPECIAL	0	v19 Add-Ons/Brick_V15.zip/4x1x2picket.blb
+1x4x2 Rail	brick1x4x2RailData	1	4	6	SPECIAL	0	Brick_Fence (v4).zip/1x4x2rail.blb
+1x4x2 Studded Rail	brick1x4x2StuddedRailData	1	4	6	SPECIAL	0	Brick_Fence (v4).zip/1x4x2studdedrail.blb
+1x4x2 Window	brick1x4x2WindowData	4	1	6	SPECIAL	1	Brick_Window.zip/1x4x2window.blb
+1x4x20	brick1x4x20Data	1	4	60	BRICK	1	Brick_20xHeights.zip/1x4x20.blb
+1x4x2vertwing	brick1x4x2vertwingData	4	1	6	SPECIAL	1	Brick_1RandomPack.zip/1x4x2vertwing.blb
+1x4x3	brick1x4x3Data	1	4	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x3.blb
+1x4x3 Beveled	brickBevel1x4x3Data	1	4	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel1x4x3.blb
+1x4x3 Brick	brick1x4x3Data	1	4	9	BRICK	1	Brick_Large_Walls.zip/1x4x3 brick.blb
+1x4x3 Window	brick1x4x3WindowData	4	1	9	SPECIAL	1	Brick_Window.zip/1x4x3window.blb
+1x4x4	brick1x4x4Data	1	4	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x4.blb
+1x4x4 Print	brick1x4x4PrintData	4	1	12	SPECIAL	1	base/data/bricks/bricks/1x4x4Print.blb
+1x4x5	brick1x4x5Data	1	4	15	BRICK	1	base/data/bricks/bricks/1x4x5.blb
+1x4x5 Window	brick4x1x5windowData	4	1	15	SPECIAL	1	base/data/bricks/special/4x1x5window.blb
+1x4x6	brick1x4x6Data	1	4	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x6.blb
+1x4x7	brick1x4x7Data	1	4	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x7.blb
+1x4x8	brick1x4x8Data	1	4	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x4x8.blb
+1x5	brick1x5Data	1	5	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5.blb
+1x5 Arch	brick1x5ArchData	1	5	6	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x5arch.blb
+1x5 Arch Up	brick1x5ArchUpData	1	5	6	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x5archup.blb
+1x5 Brick	brick1x5Data	1	5	3	BRICK	1	Brick_Other_Bricks.zip/1x5 brick.blb
+1x5 Fence Board	Brick1x5plankData	1	1	15	SPECIAL	0	Brick_PrivacyFence.zip/1x5plank.blb
+1x5 Plate	plate1x5Data	1	5	1	BRICK	1	Brick_Other_Bricks.zip/1x5 plate.blb
+1x5F Tile	brick1x5F_TileData	5	1	1	SPECIAL	0	Brick_TilePlates (2).zip/1x5f_tile.blb
+1x5f	brick1x5fData	1	5	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5f.blb
+1x5x10	brick1x5x10Data	1	5	30	BRICK	1	Brick_DemiansCBFix.zip/1x5x10.blb
+1x5x2	brick1x5x2Data	1	5	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x2.blb
+1x5x20	brick1x5x20Data	1	5	60	BRICK	1	Brick_20xHeights.zip/1x5x20.blb
+1x5x3	brick1x5x3Data	1	5	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x3.blb
+1x5x3vertwing	brick1x5x3vertwingData	5	1	9	SPECIAL	1	Brick_1RandomPack.zip/1x5x3vertwing.blb
+1x5x4	brick1x5x4Data	1	5	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x4.blb
+1x5x5	brick1x5x5Data	1	5	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x5.blb
+1x5x6	brick1x5x6Data	1	5	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x6.blb
+1x5x7	brick1x5x7Data	1	5	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x7.blb
+1x5x8	brick1x5x8Data	1	5	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x5x8.blb
+1x6	brick1x6Data	1	6	3	BRICK	1	base/data/bricks/bricks/1x6.blb
+1x6 Curved Inverted	brick1x6curvedrampUpData	1	6	3	SPECIAL	1	Brick_ExtraRamps.zip/1x6curvedrampup.blb
+1x6 Curved Ramp	brick1x6curvedrampData	1	6	3	SPECIAL	1	Brick_ExtraRamps.zip/1x6curvedramp.blb
+1x6 Rail	brick1x6RailData	1	6	3	SPECIAL	0	Brick_Fence (v4).zip/1x6rail.blb
+1x6 Slanted	brick1x6SlantedData	1	6	3	SPECIAL	1	Brick_Slanted.zip/1x6slanted.blb
+1x60	brick1x60Data	1	60	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60.blb
+1x60f	brick1x60fData	1	60	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60f.blb
+1x60x10	brick1x60x10Data	1	60	30	BRICK	1	Brick_DemiansCBFix.zip/1x60x10.blb
+1x60x2	brick1x60x2Data	1	60	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x2.blb
+1x60x20	brick1x60x20Data	1	60	60	BRICK	1	Brick_20xHeights.zip/1x60x20.blb
+1x60x3	brick1x60x3Data	1	60	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x3.blb
+1x60x4	brick1x60x4Data	1	60	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x4.blb
+1x60x5	brick1x60x5Data	1	60	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x5.blb
+1x60x6	brick1x60x6Data	1	60	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x6.blb
+1x60x7	brick1x60x7Data	1	60	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x7.blb
+1x60x8	brick1x60x8Data	1	60	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x60x8.blb
+1x61x20	brick1x61x20Data	1	61	60	BRICK	1	Brick_20xHeights.zip/1x61x20.blb
+1x62	brick1x62Data	1	62	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62.blb
+1x62f	brick1x62fData	1	62	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62f.blb
+1x62x10	brick1x62x10Data	1	62	30	BRICK	1	Brick_DemiansCBFix.zip/1x62x10.blb
+1x62x2	brick1x62x2Data	1	62	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x2.blb
+1x62x20	brick1x62x20Data	1	62	60	BRICK	1	Brick_20xHeights.zip/1x62x20.blb
+1x62x3	brick1x62x3Data	1	62	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x3.blb
+1x62x4	brick1x62x4Data	1	62	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x4.blb
+1x62x5	brick1x62x5Data	1	62	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x5.blb
+1x62x6	brick1x62x6Data	1	62	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x6.blb
+1x62x7	brick1x62x7Data	1	62	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x7.blb
+1x62x8	brick1x62x8Data	1	62	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x62x8.blb
+1x64	brick1x64Data	1	64	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64.blb
+1x64 Cube	brick1x64x64cData	1	64	180	BRICK	1	Brick_DemiansCBFix.zip/1x64x64c.blb
+1x64f	brick1x64fData	2	64	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64f.blb
+1x64x10	brick1x64x10Data	1	64	30	BRICK	1	Brick_DemiansCBFix.zip/1x64x10.blb
+1x64x2	brick1x64x2Data	1	64	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x2.blb
+1x64x3	brick1x64x3Data	1	64	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x3.blb
+1x64x4	brick1x64x4Data	1	64	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x4.blb
+1x64x5	brick1x64x5Data	1	64	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x5.blb
+1x64x6	brick1x64x6Data	1	64	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x6.blb
+1x64x7	brick1x64x7Data	1	64	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x7.blb
+1x64x8	brick1x64x8Data	1	64	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x64x8.blb
+1x6F	brick1x6fData	1	6	1	BRICK	1	base/data/bricks/flats/1x6F.blb
+1x6F Tile	brick1x6F_TileData	6	1	1	SPECIAL	0	Brick_TilePlates.zip/1x6f_tile.blb
+1x6H	brick1x6x2BrickData	1	6	2	BRICK	1	Brick_BlackDragonIV.zip/1x6h.blb
+1x6f Horizontal pole	brick1x6fHorizPoleData	1	6	1	SPECIAL	0	Brick_HorizPoles.zip/1x6fhorizpole.blb
+1x6x1 Arch	brick1x6x1ArchData	1	6	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x6x1arch.blb
+1x6x1 Arch Up	brick1x6x1ArchUpData	1	6	3	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x6x1archup.blb
+1x6x10	brick1x6x10Data	1	6	30	BRICK	1	Brick_DemiansCBFix.zip/1x6x10.blb
+1x6x2	brick1x6x2Data	1	6	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x2.blb
+1x6x2 Arch	brick1x6x2ArchData	1	6	6	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x6x2arch.blb
+1x6x2 Arch Up	brick1x6x2ArchUpData	1	6	6	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x6x2archup.blb
+1x6x2 Arched Fence	brick1x6x2ArchedFenceData	1	6	6	SPECIAL	1	Brick_Fence (v4).zip/1x6x2archedfence.blb
+1x6x2 Train Fence	brick1x6x2TrainFenceData	2	6	6	SPECIAL	1	Brick_Fence (v4).zip/1x6x2trainfence.blb
+1x6x20	brick1x6x20Data	1	6	60	BRICK	1	Brick_20xHeights.zip/1x6x20.blb
+1x6x3	brick1x6x3Data	1	6	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x3.blb
+1x6x3 Brick	brick1x6x3Data	1	6	9	BRICK	1	Brick_Large_Walls.zip/1x6x3 brick.blb
+1x6x4	brick1x6x4Data	1	6	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x4.blb
+1x6x5	brick1x6x5Data	1	6	15	BRICK	1	base/data/bricks/bricks/1x6x5.blb
+1x6x6	brick1x6x6Data	1	6	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x6.blb
+1x6x7	brick1x6x7Data	1	6	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x7.blb
+1x6x8	brick1x6x8Data	1	6	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x6x8.blb
+1x7	brick1x7Data	1	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7.blb
+1x7 Brick	brick1x7Data	1	7	3	BRICK	1	Brick_Other_Bricks.zip/1x7 brick.blb
+1x7 Plate	plate1x7Data	1	7	1	BRICK	1	Brick_Other_Bricks.zip/1x7 plate.blb
+1x7F Tile	brick1x7F_TileData	7	1	1	SPECIAL	0	Brick_TilePlates (2).zip/1x7f_tile.blb
+1x7f	brick1x7fData	1	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7f.blb
+1x7x10	brick1x7x10Data	1	7	30	BRICK	1	Brick_DemiansCBFix.zip/1x7x10.blb
+1x7x2	brick1x7x2Data	1	7	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x2.blb
+1x7x20	brick1x7x20Data	1	7	60	BRICK	1	Brick_20xHeights.zip/1x7x20.blb
+1x7x3	brick1x7x3Data	1	7	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x3.blb
+1x7x4	brick1x7x4Data	1	7	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x4.blb
+1x7x5	brick1x7x5Data	1	7	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x5.blb
+1x7x6	brick1x7x6Data	1	7	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x6.blb
+1x7x7	brick1x7x7Data	1	7	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x7.blb
+1x7x8	brick1x7x8Data	1	7	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x7x8.blb
+1x8	brick1x8Data	1	8	3	BRICK	1	base/data/bricks/bricks/1x8.blb
+1x8 Arch	brick1x8ArchData	1	8	9	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x8arch.blb
+1x8 Arch Up	brick1x8ArchUpData	1	8	9	SPECIAL	1	v19 Add-Ons/Brick_Arch.zip/1x8archup.blb
+1x8 Country Fence	brick1x8CountryFenceData	1	8	8	SPECIAL	1	Brick_Fence (v4).zip/1x8countryfence.blb
+1x8 Cube	brick1x8x8cData	1	8	20	BRICK	1	Brick_DemiansCBFix.zip/1x8x8c.blb
+1x8 Slanted	brick1x8SlantedData	1	8	3	SPECIAL	1	Brick_Slanted.zip/1x8slanted.blb
+1x8F	brick1x8fData	1	8	1	BRICK	1	base/data/bricks/flats/1x8F.blb
+1x8F Tile	brick1x8F_TileData	8	1	1	SPECIAL	0	Brick_TilePlates.zip/1x8f_tile.blb
+1x8H	brick1x8x2BrickData	1	8	2	BRICK	1	Brick_BlackDragonIV.zip/1x8h.blb
+1x8f Horizontal pole	brick1x8fHorizPoleData	1	8	1	SPECIAL	0	Brick_HorizPoles.zip/1x8fhorizpole.blb
+1x8x10	brick1x8x10Data	1	8	30	BRICK	1	Brick_DemiansCBFix.zip/1x8x10.blb
+1x8x2	brick1x8x2Data	1	8	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x2.blb
+1x8x2 Rail	brick1x8x2RailData	1	8	6	SPECIAL	0	Brick_Fence (v4).zip/1x8x2rail.blb
+1x8x20	brick1x8x20Data	1	8	60	BRICK	1	Brick_20xHeights.zip/1x8x20.blb
+1x8x3	brick1x8x3Data	1	8	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x3.blb
+1x8x3 Brick	brick1x8x3Data	1	8	9	BRICK	1	Brick_Large_Walls.zip/1x8x3 brick.blb
+1x8x4	brick1x8x4Data	1	8	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x4.blb
+1x8x5	brick1x8x5Data	1	8	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x5.blb
+1x8x6	brick1x8x6Data	1	8	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x6.blb
+1x8x7	brick1x8x7Data	1	8	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x7.blb
+1x8x8	brick1x8x8Data	1	8	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x8x8.blb
+1x9	brick1x9Data	1	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9.blb
+1x9F Tile	brick1x9F_TileData	9	1	1	SPECIAL	0	Brick_TilePlates (2).zip/1x9f_tile.blb
+1x9f	brick1x9fData	1	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9f.blb
+1x9x10	brick1x9x10Data	1	9	30	BRICK	1	Brick_DemiansCBFix.zip/1x9x10.blb
+1x9x2	brick1x9x2Data	1	9	6	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x2.blb
+1x9x20	brick1x9x20Data	1	9	60	BRICK	1	Brick_20xHeights.zip/1x9x20.blb
+1x9x3	brick1x9x3Data	1	9	9	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x3.blb
+1x9x4	brick1x9x4Data	1	9	12	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x4.blb
+1x9x5	brick1x9x5Data	1	9	15	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x5.blb
+1x9x6	brick1x9x6Data	1	9	18	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x6.blb
+1x9x7	brick1x9x7Data	1	9	21	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x7.blb
+1x9x8	brick1x9x8Data	1	9	24	BRICK	1	Brick_GIANTBrickpackv2.zip/1x9x8.blb
+24x Cube	brick24xcubeData	24	24	60	BRICK	1	Brick_GIANTBrickpackv2.zip/24xcube.blb
+24x24 Base	brick24x24bData	24	24	1	BRICK	1	Brick_GIANTBrickpackv2.zip/24x24b.blb
+24x48 Base	brick24x48bData	28	48	1	BRICK	1	Brick_GIANTBrickpackv2.zip/24x48b.blb
+25° Center Diag Ramp 1x	brick1x5rampCenterDiagData	1	5	3	SPECIAL	1	Brick_1RandomPack.zip/1x5rampcenterdiag.blb
+25° Center Ramp 1x	brick1x5rampCenterData	1	5	3	SPECIAL	1	Brick_1RandomPack.zip/1x5rampcenter.blb
+25° Crest 1x	brick1x2crestLowData	1	2	3	SPECIAL	0	base/data/bricks/ramps/1x2crestLow.blb
+25° Crest 2x	brick2x2crestLowData	2	2	3	SPECIAL	0	base/data/bricks/ramps/2x2crestLow.blb
+25° Crest 2x End	brick2x2crestLowEndData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2crestlowend.blb
+25° Crest 4x	brick4x2crestLowData	4	2	3	SPECIAL	0	base/data/bricks/ramps/4x2crestLow.blb
+25° Crest Corner	brick2x2crestLowCornerData	2	2	3	SPECIAL	0	base/data/bricks/ramps/2x2crestLowCorner.blb
+25° Crest End	brick1x2crestLowEndData	1	2	3	SPECIAL	0	base/data/bricks/ramps/1x2crestLowEnd.blb
+25° Crest Plus	brick2x2crestLowplusData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2crestlowplus.blb
+25° Crest T	brick2x2crestLowTData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2crestlowt.blb
+25° Ramp 12x	brick12x3rampData	12	3	3	SPECIAL	1	Brick_1RandomPack.zip/12x3ramp.blb
+25° Ramp 16x	brick16x3rampData	16	3	3	SPECIAL	1	Brick_1RandomPack.zip/16x3ramp.blb
+25° Ramp 1x	brick1x3RampData	1	3	3	SPECIAL	1	base/data/bricks/ramps/1x3ramp.blb
+25° Ramp 2x	brick2x3RampData	2	3	3	SPECIAL	1	base/data/bricks/ramps/2x3ramp.blb
+25° Ramp 3x	brick3x3rampData	3	3	3	SPECIAL	1	Brick_1RandomPack.zip/3x3ramp.blb
+25° Ramp 4x	brick4x3RampData	4	3	3	SPECIAL	1	base/data/bricks/ramps/4x3ramp.blb
+25° Ramp 8x	brick8x3rampData	8	3	3	SPECIAL	1	Brick_1RandomPack.zip/8x3ramp.blb
+25° Ramp Corner	brick3x3RampCornerData	3	3	3	SPECIAL	1	base/data/bricks/ramps/3x3rampCorner.blb
+25°Inv Ramp Corner	brick25InvRampCornerData	3	3	3	SPECIAL	1	Brick_1RandomPack.zip/25invrampcorner.blb
+2h Panel 1x	brick1x1x2PanelData	1	1	6	SPECIAL	1	Brick_1RandomPack.zip/1x1x2panel.blb
+2h Panel 2x	brick1x2x2PanelData	2	1	6	SPECIAL	1	Brick_1RandomPack.zip/1x2x2panel.blb
+2h Panel 4x	brick1x4x2PanelData	4	1	6	SPECIAL	1	Brick_1RandomPack.zip/1x4x2panel.blb
+2x Corner+	brickModter2x2x5CornerUpdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner+.blb
+2x Corner+ Inv	brickModter2x2x5CornerUpInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner+ inv.blb
+2x Corner-	brickModter2x2x5CornerDowndata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner-.blb
+2x Corner- Inv	brickModter2x2x5CornerDownInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner- inv.blb
+2x Cube	brick2xcubeData	2	2	5	BRICK	1	Brick_GIANTBrickpackv2.zip/2xcube.blb
+2x Cube 2x H	brickModter2x4x5Cubedata	2	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/2x4x5.blb
+2x Cube 2x V	brickModter2x2x10Cubedata	2	2	10	SPECIALBRICK	0	Brick_ModTer_siba.zip/2x2x10.blb
+2x Cube 4x H	brickModter2x8x5Cubedata	2	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/2x8x5.blb
+2x Cube 4x V	brickModter2x2x20Cubedata	2	2	20	SPECIALBRICK	0	Brick_ModTer_siba.zip/2x2x20.blb
+2x Cube 4x4 V	brickModter2x4x10Cubedata	2	4	10	SPECIALBRICK	0	Brick_ModTer_siba.zip/2x4x10.blb
+2x Cube Print	brick2xCubePrintData	2	2	5	SPECIAL	0	Brick_PrintCubes.zip/2xcubeprint.blb
+2x Ramp	brickModter2x2x5Rampdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/ramp.blb
+2x Ramp Inv	brickModter2x2x5RampInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/ramp inv.blb
+2x Slant+	brickModter2x2x5SlantUpdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant+.blb
+2x Slant+ Inv	brickModter2x2x5SlantUpInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant+ inv.blb
+2x Slant-	brickModter2x2x5SlantDowndata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant-.blb
+2x Slant- Inv	brickModter2x2x5SlantDownInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant- inv.blb
+2x Wedge	brickModter2x2x5Wedgedata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/wedge.blb
+2x to 4x Adapter L	brickModter2xto4xAdapterLdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/2xto4xadapterl.blb
+2x to 4x Adapter R	brickModter2xto4xAdapterRdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/2xto4xadapterr.blb
+2x1 Fence Board	Brick2x1plankData	1	2	3	SPECIAL	0	Brick_PrivacyFence.zip/2x1plank.blb
+2x1 Inverted Ramp	brick2x1SmallRampDownsideData	1	2	2	SPECIAL	1	Brick_SmallRampsPack.zip/2x1smallrampdownside.blb
+2x1 Left Side Ramp	brick1x2SmallRampLeftData	1	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/1x2smallrampleft.blb
+2x1 Right Side Ramp	brick1x2SmallRampRightData	1	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/1x2smallrampright.blb
+2x1 Small Ramp	brick2x1SmallRampData	1	2	2	SPECIAL	0	Brick_SmallRampsPack.zip/2x1smallramp.blb
+2x1 Topless Ramp x1	brick2x1toplessrampx1Data	2	1	3	SPECIAL	0	Brick_ToplessRamps.zip/2x1toplessrampx1.blb
+2x1 Topless Ramp x1 Inverted	brick2x1toplessrampinvx1Data	2	1	3	SPECIAL	0	Brick_ToplessRamps.zip/2x1toplessrampinvx1.blb
+2x1 Topless Ramp x2	brick2x1toplessrampx2Data	2	2	3	SPECIAL	0	Brick_ToplessRamps.zip/2x1toplessrampx2.blb
+2x1 Topless Ramp x2 Inverted	brick2x1toplessrampinvx2Data	2	2	3	SPECIAL	0	Brick_ToplessRamps.zip/2x1toplessrampinvx2.blb
+2x1 Vertical BOTTOM Ramp	brick2x1VerticalRampBOTTOMData	2	1	3	SPECIAL	0	Brick_SmallRampsPack.zip/2x1verticalrampbottom.blb
+2x1 Vertical TOP Ramp	brick2x1VerticalRampTOPData	2	1	3	SPECIAL	0	Brick_SmallRampsPack.zip/2x1verticalramptop.blb
+2x1 half-round 90	brick2x1halfround90Data	2	1	3	SPECIAL	0	Brick_1RandomPack.zip/2x1halfround90.blb
+2x10	brick2x10Data	2	10	3	BRICK	1	base/data/bricks/bricks/2x10.blb
+2x10F	brick2x10fData	2	10	1	BRICK	1	base/data/bricks/flats/2x10F.blb
+2x10H	brick2x10x2BrickData	2	10	2	BRICK	1	Brick_BlackDragonIV.zip/2x10h.blb
+2x10x10	brick2x10x10Data	2	10	30	BRICK	1	Brick_DemiansCBFix.zip/2x10x10.blb
+2x10x2	brick2x10x2Data	2	10	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x2.blb
+2x10x20	brick2x10x20Data	2	10	60	BRICK	1	Brick_20xHeights.zip/2x10x20.blb
+2x10x3	brick2x10x3Data	2	10	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x3.blb
+2x10x4	brick2x10x4Data	2	10	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x4.blb
+2x10x5	brick2x10x5Data	2	10	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x5.blb
+2x10x6	brick2x10x6Data	2	10	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x6.blb
+2x10x7	brick2x10x7Data	2	10	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x7.blb
+2x10x8	brick2x10x8Data	2	10	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x10x8.blb
+2x11	brick2x11Data	2	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11.blb
+2x11f	brick2x11fData	2	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11f.blb
+2x11x2	brick2x11x2Data	2	11	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x2.blb
+2x11x20	brick2x11x20Data	2	11	60	BRICK	1	Brick_20xHeights.zip/2x11x20.blb
+2x11x3	brick2x11x3Data	2	11	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x3.blb
+2x11x4	brick2x11x4Data	2	11	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x4.blb
+2x11x5	brick2x11x5Data	2	11	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x5.blb
+2x11x6	brick2x11x6Data	2	11	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x6.blb
+2x11x7	brick2x11x7Data	2	11	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x7.blb
+2x11x8	brick2x11x8Data	2	11	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x11x8.blb
+2x12	brick2x12Data	2	12	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12.blb
+2x12 Brick	brick2x12Data	2	12	3	BRICK	1	Brick_Other_Bricks.zip/2x12 brick.blb
+2x12 Plate	plate2x12Data	2	12	1	BRICK	1	Brick_Other_Bricks.zip/2x12 plate.blb
+2x12F	brick2x12x1BrickData	2	12	1	BRICK	1	Brick_BlackDragonIV.zip/2x12f.blb
+2x12H	brick2x12x2BrickData	2	12	2	BRICK	1	Brick_BlackDragonIV.zip/2x12h.blb
+2x12f	brick2x12fData	2	12	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12f.blb
+2x12x1	brick2x12x1Data	2	12	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x12x1.blb
+2x12x10	brick2x12x10Data	2	12	30	BRICK	1	Brick_DemiansCBFix.zip/2x12x10.blb
+2x12x2	brick2x12x2Data	2	12	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x2.blb
+2x12x20	brick2x12x20Data	2	12	60	BRICK	1	Brick_20xHeights.zip/2x12x20.blb
+2x12x3	brick2x12x3Data	2	12	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x3.blb
+2x12x4	brick2x12x4Data	2	12	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x4.blb
+2x12x5	brick2x12x5Data	2	12	15	BRICK	1	base/data/bricks/bricks/2x12x5.blb
+2x12x6	brick2x12x6Data	2	12	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x6.blb
+2x12x7	brick2x12x7Data	2	12	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x7.blb
+2x12x8	brick2x12x8Data	2	12	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x12x8.blb
+2x13	brick2x13Data	2	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13.blb
+2x13f	brick2x13fData	2	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13f.blb
+2x13x10	brick2x13x10Data	2	13	30	BRICK	1	Brick_DemiansCBFix.zip/2x13x10.blb
+2x13x2	brick2x13x2Data	2	13	6	BRICK	1	Brick_DemiansCBFix.zip/2x13x2.blb
+2x13x20	brick2x13x20Data	2	13	60	BRICK	1	Brick_20xHeights.zip/2x13x20.blb
+2x13x3	brick2x13x3Data	2	13	9	BRICK	1	Brick_DemiansCBFix.zip/2x13x3.blb
+2x13x4	brick2x13x4Data	2	13	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13x4.blb
+2x13x5	brick2x13x5Data	2	13	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13x5.blb
+2x13x6	brick2x13x6Data	2	13	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13x6.blb
+2x13x8	brick2x13x8Data	2	13	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x13x8.blb
+2x14	brick2x14Data	2	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14.blb
+2x14 Brick	brick2x14Data	2	14	3	BRICK	1	Brick_Other_Bricks.zip/2x14 brick.blb
+2x14 Plate	plate2x14Data	2	14	1	BRICK	1	Brick_Other_Bricks.zip/2x14 plate.blb
+2x14f	brick2x14fData	2	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14f.blb
+2x14x1	brick2x14x1Data	2	14	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x14x1.blb
+2x14x10	brick2x14x10Data	2	14	30	BRICK	1	Brick_DemiansCBFix.zip/2x14x10.blb
+2x14x2	brick2x14x2Data	2	14	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x2.blb
+2x14x20	brick2x14x20Data	2	14	60	BRICK	1	Brick_20xHeights.zip/2x14x20.blb
+2x14x3	brick2x14x3Data	2	14	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x3.blb
+2x14x4	brick2x14x4Data	2	14	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x4.blb
+2x14x5	brick2x14x5Data	2	14	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x5.blb
+2x14x6	brick2x14x6Data	2	14	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x6.blb
+2x14x7	brick2x14x7Data	2	14	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x7.blb
+2x14x8	brick2x14x8Data	2	14	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x14x8.blb
+2x15	brick2x15Data	2	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15.blb
+2x15f	brick2x15fData	2	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15f.blb
+2x15x1	brick2x15x1Data	2	15	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x15x1.blb
+2x15x10	brick2x15x10Data	2	15	30	BRICK	1	Brick_DemiansCBFix.zip/2x15x10.blb
+2x15x2	brick2x15x2Data	2	15	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x2.blb
+2x15x20	brick2x15x20Data	2	15	60	BRICK	1	Brick_20xHeights.zip/2x15x20.blb
+2x15x3	brick2x15x3Data	2	15	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x3.blb
+2x15x4	brick2x15x4Data	2	15	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x4.blb
+2x15x5	brick2x15x5Data	2	15	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x5.blb
+2x15x6	brick2x15x6Data	2	15	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x6.blb
+2x15x7	brick2x15x7Data	2	15	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x7.blb
+2x15x8	brick2x15x8Data	2	15	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x15x8.blb
+2x16	brick2x16Data	2	16	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16.blb
+2x16 Brick	brick2x16Data	2	16	3	BRICK	1	Brick_Other_Bricks.zip/2x16 brick.blb
+2x16 Fence	brickModter2x16Fencedata	2	16	12	SPECIAL	0	Brick_ModTer_siba.zip/2x16fence.blb
+2x16 Plate	plate2x16Data	2	16	1	BRICK	1	Brick_Other_Bricks.zip/2x16 plate.blb
+2x16F	brick2x16x1BrickData	2	16	1	BRICK	1	Brick_BlackDragonIV.zip/2x16f.blb
+2x16H	brick2x16x2BrickData	2	16	2	BRICK	1	Brick_BlackDragonIV.zip/2x16h.blb
+2x16f	brick2x16fData	2	16	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16f.blb
+2x16x1	brick2x16x1Data	2	16	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x16x1.blb
+2x16x10	brick2x16x10Data	2	16	30	BRICK	1	Brick_DemiansCBFix.zip/2x16x10.blb
+2x16x2	brick2x16x2Data	2	16	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x2.blb
+2x16x20	brick2x16x20Data	2	16	60	BRICK	1	Brick_20xHeights.zip/2x16x20.blb
+2x16x3	brick2x16x3Data	2	16	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x3.blb
+2x16x4	brick2x16x4Data	2	16	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x4.blb
+2x16x5	brick2x16x5Data	2	16	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x5.blb
+2x16x6	brick2x16x6Data	2	16	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x6.blb
+2x16x7	brick2x16x7Data	2	16	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x7.blb
+2x16x8	brick2x16x8Data	2	16	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x16x8.blb
+2x1F Left Side Ramp	brick2x1FSmallRampLeftData	2	1	1	SPECIAL	0	Brick_SmallRampsPack.zip/2x1fsmallrampleft.blb
+2x1F Right Side Ramp	brick2x1FSmallRampRightData	2	1	1	SPECIAL	0	Brick_SmallRampsPack.zip/2x1fsmallrampright.blb
+2x1f Fence Board	Brick2x1fplankData	1	2	1	SPECIAL	0	Brick_PrivacyFence.zip/2x1fplank.blb
+2x1x2	brick2x1x2Data	2	1	6	BRICK	1	Brick_DemiansCBFix.zip/2x1x2.blb
+2x1x20	brick2x1x20Data	2	1	60	BRICK	1	Brick_20xHeights.zip/2x1x20.blb
+2x1x3	brick2x1x3Data	2	1	9	BRICK	1	Brick_DemiansCBFix.zip/2x1x3.blb
+2x2	brick2x2Data	2	2	3	BRICK	1	base/data/bricks/bricks/2x2.blb
+2x2 Bush	brickBushData	4	4	15	SPECIAL	0	Brick_Plant.zip/bush.blb
+2x2 Corner	brick2x2cornerData	2	2	3	SPECIAL	1	v19 Add-Ons/Brick_V15.zip/2x2corner.blb
+2x2 Corner Full	brick2x2roundCornerFullData	2	2	3	SPECIAL	1	Brick_Round_Corners (v4).zip/2x2roundcornerfull.blb
+2x2 Corner Macaroni	brick2x2roundCornerMacaroniData	2	2	3	SPECIAL	1	Brick_Round_Corners (v4).zip/2x2roundcornermacaroni.blb
+2x2 Disc	brick2x2DiscData	3	3	1	SPECIAL	0	base/data/bricks/rounds/2x2disc.blb
+2x2 Fence	brickModter2x2Fencedata	2	2	12	SPECIAL	0	Brick_ModTer_siba.zip/2x2fence.blb
+2x2 Fence C	brickModter2x2FenceCdata	2	2	12	SPECIAL	0	Brick_ModTer_siba.zip/2x2fencec.blb
+2x2 Fence End	brickModter2x2FenceEnddata	2	2	12	SPECIAL	0	Brick_ModTer_siba.zip/2x2fenceend.blb
+2x2 Fence T	brickModter2x2FenceTdata	2	2	12	SPECIAL	0	Brick_ModTer_siba.zip/2x2fencet.blb
+2x2 Flower	brick2x2flowerData	3	3	3	SPECIAL	0	Brick_Plant.zip/2x2flower.blb
+2x2 Inverted Ramp	brick2x2SmallRampDownsideData	2	2	2	SPECIAL	1	Brick_SmallRampsPack.zip/2x2smallrampdownside.blb
+2x2 Left Side Ramp	brick2x2SmallRampLeftData	2	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/2x2smallrampleft.blb
+2x2 Octo	brick2x2x1OctoBrickData	2	2	3	SPECIAL	1	Brick_1RandomPack.zip/2x2x1octobrick.blb
+2x2 Octo Brick90	brick2x2OctoBrick90Data	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2octobrick90.blb
+2x2 Octo Plate	brick2x2OctoPlateData	2	2	1	SPECIAL	1	Brick_1RandomPack.zip/2x2octoplate.blb
+2x2 Petals	brick2x2petalsData	3	3	3	SPECIAL	0	Brick_Plant.zip/2x2petals.blb
+2x2 Picture Frame	brick2x2PictureFrameData	1	2	6	SPECIAL	0	Brick_DecorativeBlocks.zip/2x2pictureframe.blb
+2x2 Right Side Ramp	brick2x2SmallRampRightData	2	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/2x2smallrampright.blb
+2x2 Round	brick2x2RoundData	2	2	3	SPECIAL	1	base/data/bricks/rounds/2x2round.blb
+2x2 Small Ramp	brick2x2SmallRampData	2	2	2	SPECIAL	0	Brick_SmallRampsPack.zip/2x2smallramp.blb
+2x2 Vertical BOTTOM Ramp	brick2x2VerticalRampBOTTOMData	2	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/2x2verticalrampbottom.blb
+2x2 Vertical TOP Ramp	brick2x2VerticalRampTOPData	2	1	5	SPECIAL	0	Brick_SmallRampsPack.zip/2x2verticalramptop.blb
+2x2 disc Inv	brick2x2discInvData	3	3	1	SPECIAL	0	Brick_1RandomPack.zip/2x2discinv.blb
+2x2 half-round 90	brick2x2halfround90Data	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2halfround90.blb
+2x24F	brick2x24fData	2	24	1	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x24f.blb
+2x24x1	brick2x24x1Data	2	24	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x24x1.blb
+2x28	brick2x28Data	1	28	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28.blb
+2x28f	brick2x28fData	2	28	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28f.blb
+2x28x10	brick2x28x10Data	2	28	30	BRICK	1	Brick_DemiansCBFix.zip/2x28x10.blb
+2x28x3	brick2x28x3Data	2	28	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x3.blb
+2x28x4	brick2x28x4Data	2	28	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x4.blb
+2x28x5	brick2x28x5Data	2	28	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x5.blb
+2x28x6	brick2x28x6Data	2	28	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x6.blb
+2x28x7	brick2x28x2Data	2	28	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x2.blb
+2x28x8	brick2x28x8Data	2	28	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x28x8.blb
+2x2F	brick2x2fData	2	2	1	BRICK	1	base/data/bricks/flats/2x2F.blb
+2x2F Beveled	brick2x2fBevelData	2	2	1	SPECIAL	0	Brick_BevelBricks.zip/2x2fbevel.blb
+2x2F Ceiling Print Plate	brick2x2FPrintPlateCData	2	2	1	SPECIAL	1	Brick_PrintPlatesCeiling.zip/2x2fprintplatec.blb
+2x2F Corner Full	brick2x2FroundCornerFullData	2	2	1	SPECIAL	1	Brick_Round_Corners (v4).zip/2x2froundcornerfull.blb
+2x2F Corner Macaroni	brick2x2FroundCornerMacaroniData	2	2	1	SPECIAL	1	Brick_Round_Corners (v4).zip/2x2froundcornermacaroni.blb
+2x2F Corner Tile	brick2x2Corner_TileData	4	4	1	SPECIAL	0	Brick_TilePlates.zip/2x2corner_tile.blb
+2x2F Glass Pane	brick2x2F_GlassPaneData	2	2	1	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/2x2f_glasspane.blb
+2x2F Print	brick2x2fPrintData	2	2	1	SPECIAL	0	base/data/bricks/flats/2x2FPrint.blb
+2x2F Print Plate	brick2x2FPrintPlateData	2	2	1	SPECIAL	0	Brick_PrintPlates.zip/2x2fprintplate.blb
+2x2F Round	brick2x2fRoundData	2	2	1	SPECIAL	1	base/data/bricks/rounds/2x2Fround.blb
+2x2F Tile	brick2x2F_TileData	2	2	1	SPECIAL	0	Brick_TilePlates.zip/2x2f_tile.blb
+2x2F Vertical Double Print	brick2x2fVerticalDoublePrintData	2	1	5	SPECIAL	0	Brick_VerticalPlatePack.zip/2x2fverticaldoubleprint.blb
+2x2F Vertical Print	brick2x2fVerticalPrintData	2	1	5	SPECIAL	0	Brick_VerticalPlatePack.zip/2x2fverticalprint.blb
+2x2H	brick2x2x2BrickData	2	2	2	BRICK	1	Brick_BlackDragonIV.zip/2x2h.blb
+2x2f Print 90	brick2x2fPlatePrint90Data	2	1	5	SPECIAL	0	Brick_1RandomPack.zip/2x2fplateprint90.blb
+2x2f Round Ceiling	brick2x2fRoundPrintCData	2	2	1	SPECIAL	1	Brick_1RandomPack.zip/2x2froundprintc.blb
+2x2f Round Print 90	brick2x2fRoundPrint90Data	2	1	5	SPECIAL	0	Brick_1RandomPack.zip/2x2froundprint90.blb
+2x2x1 Octo Cone	brick2x2x1OctoConeData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2x1octocone.blb
+2x2x1 Octo Cone Inv	brick2x2x1OctoConeInvData	2	2	3	SPECIAL	1	Brick_1RandomPack.zip/2x2x1octoconeinv.blb
+2x2x10	brick2x2x10Data	2	2	30	BRICK	1	Brick_DemiansCBFix.zip/2x2x10.blb
+2x2x2	brick2x2x2Data	2	2	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x2x2.blb
+2x2x2 Beveled	brickBevel2x2x2Data	2	2	6	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel2x2x2.blb
+2x2x2 Cone	brick2x2x2ConeData	2	2	6	SPECIAL	0	base/data/bricks/rounds/2x2x2cone.blb
+2x2x2 Octo	brick2x2x2OctoBrickData	2	2	6	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octobrick.blb
+2x2x2 Octo - Elbow	brick2x2x2OctoElbowUpData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoelbowup.blb
+2x2x2 Octo Cone	brick2x2x2OctoConeData	2	2	6	SPECIAL	0	Brick_1RandomPack.zip/2x2x2octocone.blb
+2x2x2 Octo Cone Inv	brick2x2x2OctoConeInvData	2	2	6	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoconeinv.blb
+2x2x2 Octo Elbow	brick2x2x2OctoElbowData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoelbow.blb
+2x2x2 Octo Elbow Horz	brick2x2x2OctoElbowHorzData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoelbowhorz.blb
+2x2x2 Octo Plus Horz	brick2x2x2OctoPlusHorzData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoplushorz.blb
+2x2x2 Octo Plus Plus	brick2x2x2OctoPlusPlusData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoplusplus.blb
+2x2x2 Octo Plus Vert	brick2x2x2OctoPlusVertData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octoplusvert.blb
+2x2x2 Octo T	brick2x2x2OctoTData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octot.blb
+2x2x2 Octo T Horz	brick2x2x2OctoTHorzData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octothorz.blb
+2x2x2 Octo T Vert	brick2x2x2OctoTVertData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octotvert.blb
+2x2x2 Octo T inv	brick2x2x2OctoTupData	2	2	5	SPECIAL	1	Brick_1RandomPack.zip/2x2x2octotup.blb
+2x2x2 cone Inv	brick2x2x2coneInvData	2	2	6	SPECIAL	1	Brick_1RandomPack.zip/2x2x2coneinv.blb
+2x2x20	brick2x2x20Data	2	2	60	BRICK	1	Brick_20xHeights.zip/2x2x20.blb
+2x2x2Undercarriage	brick2x2x2UndercarriageData	2	2	6	SPECIAL	1	Brick_1RandomPack.zip/2x2x2undercarriage.blb
+2x2x3	brick2x2x3Data	2	2	9	BRICK	1	base/data/bricks/bricks/2x2x3.blb
+2x2x3 Beveled	brickBevel2x2x3Data	2	2	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel2x2x3.blb
+2x2x4	brick2x2x4Data	2	2	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x2x4.blb
+2x2x5	brick2x2x5Data	2	2	15	BRICK	1	base/data/bricks/bricks/2x2x5.blb
+2x2x5 Lattice	brick2x2x5girderData	2	2	15	SPECIAL	1	base/data/bricks/special/2x2x5girder.blb
+2x2x6	brick2x2x6Data	2	2	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x2x6.blb
+2x2x6 Corner Wall	brick2x2x6roundCornerWallData	2	2	18	SPECIAL	1	Brick_Round_Corners (v4).zip/2x2x6roundcornerwall.blb
+2x2x7	brick2x2x7Data	2	2	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x2x7.blb
+2x2x8	brick2x2x8Data	2	2	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x2x8.blb
+2x3	brick2x3Data	2	3	3	BRICK	1	base/data/bricks/bricks/2x3.blb
+2x3 Fence Board	Brick2x3plankData	1	2	9	SPECIAL	0	Brick_PrivacyFence.zip/2x3plank.blb
+2x3 Wedge L	brick2x3wedgeLData	2	3	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3wedgel.blb
+2x3 Wedge R	brick2x3wedgeRData	2	3	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3wedger.blb
+2x30	brick2x30Data	2	30	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30.blb
+2x30f	brick2x30fData	2	30	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30f.blb
+2x30x1	brick2x30x1Data	2	30	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x30x1.blb
+2x30x10	brick2x30x10Data	2	30	30	BRICK	1	Brick_DemiansCBFix.zip/2x30x10.blb
+2x30x2	brick2x30x2Data	2	30	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x2.blb
+2x30x20	brick2x30x20Data	2	30	60	BRICK	1	Brick_20xHeights.zip/2x30x20.blb
+2x30x3	brick2x30x3Data	2	30	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x3.blb
+2x30x4	brick2x30x4Data	2	30	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x4.blb
+2x30x5	brick2x30x5Data	2	30	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x5.blb
+2x30x6	brick2x30x6Data	2	30	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x6.blb
+2x30x7	brick2x30x7Data	2	30	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x7.blb
+2x30x8	brick2x30x8Data	2	30	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x30x8.blb
+2x31x20	brick2x31x20Data	2	31	60	BRICK	1	Brick_20xHeights.zip/2x31x20.blb
+2x32	brick2x32Data	2	32	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32.blb
+2x32f	brick2x32fData	2	32	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32f.blb
+2x32x1	brick2x32x1Data	2	32	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x32x1.blb
+2x32x10	brick2x32x10Data	2	32	30	BRICK	1	Brick_DemiansCBFix.zip/2x32x10.blb
+2x32x10 Brick	brick2x32x10Data	2	32	30	BRICK	1	Brick_Large_Walls.zip/2x32x10 brick.blb
+2x32x15 Brick	brick2x32x15Data	2	32	45	BRICK	1	Brick_Large_Walls.zip/2x32x15 brick.blb
+2x32x2	brick2x32x2Data	2	32	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x2.blb
+2x32x20	brick2x32x20Data	2	32	60	BRICK	1	Brick_20xHeights.zip/2x32x20.blb
+2x32x3	brick2x32x3Data	2	32	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x3.blb
+2x32x3 Brick	brick2x32x3Data	2	32	9	BRICK	1	Brick_Large_Walls.zip/2x32x3 brick.blb
+2x32x4	brick2x32x4Data	2	32	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x4.blb
+2x32x5	brick2x32x5Data	2	32	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x5.blb
+2x32x5 Brick	brick2x32x5Data	2	32	15	BRICK	1	Brick_Large_Walls.zip/2x32x5 brick.blb
+2x32x6	brick2x32x6Data	2	32	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x6.blb
+2x32x7	brick2x32x7Data	2	32	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x7.blb
+2x32x8	brick2x32x8Data	2	32	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x32x8.blb
+2x3F	brick2x3fData	2	3	1	BRICK	1	base/data/bricks/flats/2x3F.blb
+2x3F Tile	brick2x3F_TileData	3	2	1	SPECIAL	0	Brick_TilePlates.zip/2x3f_tile.blb
+2x3F Wedge L	brick2x3FwedgeLData	2	3	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3fwedgel.blb
+2x3F Wedge R	brick2x3FwedgeRData	2	3	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3fwedger.blb
+2x3H	brick2x3x2BrickData	2	3	2	BRICK	1	Brick_BlackDragonIV.zip/2x3h.blb
+2x3x10	brick2x3x10Data	2	3	30	BRICK	1	Brick_DemiansCBFix.zip/2x3x10.blb
+2x3x2	brick2x3x2Data	2	3	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x2.blb
+2x3x2 Octo Offset	brick2x3x2OctoBendData	3	2	6	SPECIAL	1	Brick_1RandomPack.zip/2x3x2octobend.blb
+2x3x20	brick2x3x20Data	2	3	60	BRICK	1	Brick_20xHeights.zip/2x3x20.blb
+2x3x3	brick2x3x3Data	2	3	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x3.blb
+2x3x4	brick2x3x4Data	2	3	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x4.blb
+2x3x5	brick2x3x5Data	2	3	15	BRICK	1	base/data/bricks/bricks/2x3x5.blb
+2x3x5 Wedge L	brick2x3x5wedgeLData	2	3	15	SPECIAL	1	Brick_WedgePlus.zip/2x3x5wedgeright.blb
+2x3x5 Wedge R	brick2x3x5wedgeRData	2	3	15	SPECIAL	1	Brick_WedgePlus.zip/2x3x5wedgeleft.blb
+2x3x6	brick2x3x6Data	2	3	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x6.blb
+2x3x7	brick2x3x7Data	2	3	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x7.blb
+2x3x8	brick2x3x8Data	2	3	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x3x8.blb
+2x3x8 Curved L	brick2x3x8curvedLData	3	8	6	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3x8curvedl.blb
+2x3x8 Curved R	brick2x3x8curvedRData	3	8	6	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x3x8curvedr.blb
+2x4	brick2x4Data	2	4	3	BRICK	1	base/data/bricks/bricks/2x4.blb
+2x4 Curved Ramp	brick2x4curvedrampData	4	2	2	SPECIAL	0	Brick_ExtraRamps.zip/2x4curvedramp.blb
+2x4 Fence	brickModter2x4Fencedata	2	4	12	SPECIAL	0	Brick_ModTer_siba.zip/2x4fence.blb
+2x4 Ramped L	brick2x4rampwedgeLData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4rampwedgel.blb
+2x4 Ramped R	brick2x4rampwedgeRData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4rampwedger.blb
+2x4 Sloped L	brick2x4SlopedLData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4slopedl.blb
+2x4 Sloped R	brick2x4SlopedRData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4slopedr.blb
+2x4 Wedge L	brick2x4wedgeLData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4wedgel.blb
+2x4 Wedge R	brick2x4wedgeRData	2	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4wedger.blb
+2x46x20	brick2x46x20Data	2	46	60	BRICK	1	Brick_20xHeights.zip/2x46x20.blb
+2x48x20	brick2x48x20Data	2	48	60	BRICK	1	Brick_20xHeights.zip/2x48x20.blb
+2x4F	brick2x4fData	2	4	1	BRICK	1	base/data/bricks/flats/2x4F.blb
+2x4F Arrow	brick2x4doublewedgeData	4	2	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4doublewedge.blb
+2x4F Beveled	brick2x4fBevelData	2	4	1	SPECIAL	0	Brick_BevelBricks.zip/2x4fbevel.blb
+2x4F Tile	brick2x4F_TileData	4	2	1	SPECIAL	0	Brick_TilePlates.zip/2x4f_tile.blb
+2x4F Wedge L	brick2x4FwedgeLData	2	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4fwedgel.blb
+2x4F Wedge R	brick2x4FwedgeRData	2	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x4fwedger.blb
+2x4FF Beveled	brick2x4ffBevelData	2	4	2	SPECIAL	0	Brick_BevelBricks.zip/2x4ffbevel.blb
+2x4H	brick2x4x2BrickData	2	4	2	BRICK	1	Brick_BlackDragonIV.zip/2x4h.blb
+2x4x10	brick2x4x10Data	2	4	30	BRICK	1	Brick_DemiansCBFix.zip/2x4x10.blb
+2x4x2	brick2x4x2Data	2	4	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x4x2.blb
+2x4x2 Beveled	brickBevel2x4x2Data	2	4	6	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel2x4x2.blb
+2x4x20	brick2x4x20Data	2	4	60	BRICK	1	Brick_20xHeights.zip/2x4x20.blb
+2x4x3	brick2x4x3Data	2	4	9	BRICK	1	base/data/bricks/bricks/2x4x3.blb
+2x4x3 Beveled	brickBevel2x4x3Data	2	4	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel2x4x3.blb
+2x4x3 Tube	brick2x4x3TubeData	4	2	9	SPECIAL	1	Brick_1RandomPack.zip/2x4x3tube.blb
+2x4x3 Windscreen	brick2x4x3WindscreenData	4	2	9	SPECIAL	1	Brick_1RandomPack.zip/2x4x3windscreen.blb
+2x4x3 Windscreen Inv	brick2x4x3WindscreenUpData	4	2	9	SPECIAL	1	Brick_1RandomPack.zip/2x4x3windscreenup.blb
+2x4x4	brick2x4x4Data	2	4	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x4x4.blb
+2x4x5	brick2x4x5Data	2	4	15	BRICK	1	base/data/bricks/bricks/2x4x5.blb
+2x4x5 Wedge L	brick2x4x5wedgeLData	2	4	15	SPECIAL	1	Brick_WedgePlus.zip/2x4x5wedgeright.blb
+2x4x5 Wedge R	brick2x4x5wedgeRData	2	4	15	SPECIAL	1	Brick_WedgePlus.zip/2x4x5wedgeleft.blb
+2x4x5 Window Slanted	brick2x4x5WindowData	4	2	15	SPECIAL	1	Brick_Window.zip/2x4x5window.blb
+2x4x6	brick2x4x6Data	2	4	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x4x6.blb
+2x4x7	brick2x4x7Data	2	4	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x4x7.blb
+2x4x8	brick2x4x8Data	2	4	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x4x8.blb
+2x5	brick2x5Data	2	5	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5.blb
+2x5 Brick	brick2x5Data	2	5	3	BRICK	1	Brick_Other_Bricks.zip/2x5 brick.blb
+2x5 Fence Board	Brick2x5plankData	1	2	15	SPECIAL	0	Brick_PrivacyFence.zip/2x5plank.blb
+2x5 Plate	plate2x5Data	2	5	1	BRICK	1	Brick_Other_Bricks.zip/2x5 plate.blb
+2x5f	brick2x5fData	2	5	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5f.blb
+2x5x1	brick2x5x1Data	2	5	3	BRICK	1	Brick_DemiansBP_2x_Wide.zip/2x5x1.blb
+2x5x10	brick2x5x10Data	2	5	30	BRICK	1	Brick_DemiansCBFix.zip/2x5x10.blb
+2x5x2	brick2x5x2Data	2	5	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x2.blb
+2x5x20	brick2x5x20Data	2	5	60	BRICK	1	Brick_20xHeights.zip/2x5x20.blb
+2x5x3	brick2x5x3Data	2	5	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x3.blb
+2x5x4	brick2x5x4Data	2	5	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x4.blb
+2x5x5	brick2x5x5Data	2	5	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x5.blb
+2x5x6	brick2x5x6Data	2	5	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x6.blb
+2x5x7	brick2x5x7Data	2	5	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x7.blb
+2x5x8	brick2x5x8Data	2	5	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x5x8.blb
+2x6	brick2x6Data	2	6	3	BRICK	1	base/data/bricks/bricks/2x6.blb
+2x6 Curved Inverted	brick2x6curvedrampUpData	2	6	3	SPECIAL	1	Brick_ExtraRamps.zip/2x6curvedrampup.blb
+2x6 Curved L	brick2x6curvedRampWedgeLeftData	2	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x6curvedrampwedgeleft.blb
+2x6 Curved L Inv.	brick2x6curvedRampWedgeLeftInvData	2	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x6curvedrampwedgeleftinv.blb
+2x6 Curved R	brick2x6curvedRampWedgeRightData	2	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x6curvedrampwedgeright.blb
+2x6 Curved R Inv.	brick2x6curvedRampWedgeRightInvData	2	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/2x6curvedrampwedgerightinv.blb
+2x6 Curved Ramp	brick2x6curvedrampData	2	6	3	SPECIAL	1	Brick_ExtraRamps.zip/2x6curvedramp.blb
+2x6 Fence	brickModter2x6Fencedata	2	6	12	SPECIAL	0	Brick_ModTer_siba.zip/2x6fence.blb
+2x60	brick2x60Data	2	60	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60.blb
+2x60f	brick2x60fData	2	60	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60f.blb
+2x60x10	brick2x60x10Data	2	60	30	BRICK	1	Brick_DemiansCBFix.zip/2x60x10.blb
+2x60x2	brick2x60x2Data	2	60	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x2.blb
+2x60x20	brick2x60x20Data	2	60	60	BRICK	1	Brick_20xHeights.zip/2x60x20.blb
+2x60x3	brick2x60x3Data	2	60	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x3.blb
+2x60x4	brick2x60x4Data	2	60	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x4.blb
+2x60x5	brick2x60x5Data	2	60	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x5.blb
+2x60x6	brick2x60x6Data	2	60	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x6.blb
+2x60x7	brick2x60x7Data	2	60	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x7.blb
+2x60x8	brick2x60x8Data	2	60	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x60x8.blb
+2x61x20	brick2x61x20Data	2	61	60	BRICK	1	Brick_20xHeights.zip/2x61x20.blb
+2x62	brick2x62Data	2	62	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62.blb
+2x62f	brick2x62fData	1	62	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62f.blb
+2x62x10	brick2x62x10Data	2	62	30	BRICK	1	Brick_DemiansCBFix.zip/2x62x10.blb
+2x62x2	brick2x62x2Data	2	62	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x2.blb
+2x62x20	brick2x62x20Data	2	62	60	BRICK	1	Brick_20xHeights.zip/2x62x20.blb
+2x62x3	brick2x62x3Data	2	62	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x3.blb
+2x62x4	brick2x62x4Data	2	62	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x4.blb
+2x62x5	brick2x62x5Data	2	62	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x5.blb
+2x62x6	brick2x62x6Data	2	62	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x6.blb
+2x62x7	brick2x62x7Data	2	62	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x7.blb
+2x62x8	brick2x62x8Data	2	62	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x62x8.blb
+2x64	brick2x64Data	2	64	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64.blb
+2x64f	brick2x64fData	2	64	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64f.blb
+2x64x10	brick2x64x10Data	2	64	30	BRICK	1	Brick_DemiansCBFix.zip/2x64x10.blb
+2x64x2	brick2x64x2Data	2	64	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x2.blb
+2x64x3	brick2x64x3Data	2	64	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x3.blb
+2x64x4	brick2x64x4Data	2	64	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x4.blb
+2x64x5	brick2x64x5Data	2	64	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x5.blb
+2x64x6	brick2x64x6Data	2	64	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x6.blb
+2x64x7	brick2x64x7Data	2	64	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x7.blb
+2x64x8	brick2x64x8Data	2	64	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x64x8.blb
+2x6F	brick2x6fData	2	6	1	BRICK	1	base/data/bricks/flats/2x6F.blb
+2x6F Tile	brick2x6F_TileData	6	2	1	SPECIAL	0	Brick_TilePlates.zip/2x6f_tile.blb
+2x6H	brick2x6x2BrickData	2	6	2	BRICK	1	Brick_BlackDragonIV.zip/2x6h.blb
+2x6x10	brick2x6x10Data	2	6	30	BRICK	1	Brick_DemiansCBFix.zip/2x6x10.blb
+2x6x2	brick2x6x2Data	2	6	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x6x2.blb
+2x6x20	brick2x6x20Data	2	6	60	BRICK	1	Brick_20xHeights.zip/2x6x20.blb
+2x6x3	brick2x6x3Data	2	6	9	BRICK	1	base/data/bricks/bricks/2x6x3.blb
+2x6x3 Beveled	brickBevel2x6x3Data	2	6	9	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel2x6x3.blb
+2x6x4	brick2x6x4Data	2	6	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x6x4.blb
+2x6x5	brick2x6x5Data	2	6	15	BRICK	1	base/data/bricks/bricks/2x6x5.blb
+2x6x6	brick2x6x6Data	2	6	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x6x6.blb
+2x6x7	brick2x6x7Data	2	6	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x6x7.blb
+2x6x8	brick2x6x8Data	2	6	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x6x8.blb
+2x7	brick2x7Data	2	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7.blb
+2x7 Brick	brick2x7Data	2	7	3	BRICK	1	Brick_Other_Bricks.zip/2x7 brick.blb
+2x7 Plate	plate2x7Data	2	7	1	BRICK	1	Brick_Other_Bricks.zip/2x7 plate.blb
+2x7f	brick2x7fData	2	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7f.blb
+2x7x10	brick2x7x10Data	2	7	30	BRICK	1	Brick_DemiansCBFix.zip/2x7x10.blb
+2x7x2	brick2x7x2Data	2	7	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x2.blb
+2x7x20	brick2x7x20Data	2	7	60	BRICK	1	Brick_20xHeights.zip/2x7x20.blb
+2x7x3	brick2x7x3Data	2	7	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x3.blb
+2x7x4	brick2x7x4Data	2	7	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x4.blb
+2x7x5	brick2x7x5Data	2	7	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x5.blb
+2x7x6	brick2x7x6Data	2	7	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x6.blb
+2x7x7	brick2x7x7Data	2	7	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x7.blb
+2x7x8	brick2x7x8Data	2	7	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x7x8.blb
+2x8	brick2x8Data	2	8	3	BRICK	1	base/data/bricks/bricks/2x8.blb
+2x8 Fence	brickModter2x8Fencedata	2	8	12	SPECIAL	0	Brick_ModTer_siba.zip/2x8fence.blb
+2x8F	brick2x8fData	2	8	1	BRICK	1	base/data/bricks/flats/2x8F.blb
+2x8F Tile	brick2x8F_TileData	8	2	1	SPECIAL	0	Brick_TilePlates.zip/2x8f_tile.blb
+2x8H	brick2x8x2BrickData	2	8	2	BRICK	1	Brick_BlackDragonIV.zip/2x8h.blb
+2x8x10	brick2x8x10Data	2	8	30	BRICK	1	Brick_DemiansCBFix.zip/2x8x10.blb
+2x8x2	brick2x8x2Data	2	8	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x2.blb
+2x8x20	brick2x8x20Data	2	8	60	BRICK	1	Brick_20xHeights.zip/2x8x20.blb
+2x8x3	brick2x8x3Data	2	8	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x3.blb
+2x8x4	brick2x8x4Data	2	8	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x4.blb
+2x8x5	brick2x8x5Data	2	8	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x5.blb
+2x8x6	brick2x8x6Data	2	8	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x6.blb
+2x8x7	brick2x8x7Data	2	8	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x7.blb
+2x8x8	brick2x8x8Data	2	8	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x8x8.blb
+2x9	brick2x9Data	1	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9.blb
+2x9f	brick2x9fData	2	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9f.blb
+2x9x10	brick2x9x10Data	2	9	30	BRICK	1	Brick_DemiansCBFix.zip/2x9x10.blb
+2x9x2	brick2x9x2Data	2	9	6	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x2.blb
+2x9x20	brick2x9x20Data	2	9	60	BRICK	1	Brick_20xHeights.zip/2x9x20.blb
+2x9x3	brick2x9x3Data	2	9	9	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x3.blb
+2x9x4	brick2x9x4Data	2	9	12	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x4.blb
+2x9x5	brick2x9x5Data	2	9	15	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x5.blb
+2x9x6	brick2x9x6Data	2	9	18	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x6.blb
+2x9x7	brick2x9x7Data	2	9	21	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x7.blb
+2x9x8	brick2x9x8Data	2	9	24	BRICK	1	Brick_GIANTBrickpackv2.zip/2x9x8.blb
+30x30 Baseplate	block30x30Data	30	30	1	BRICK	1	Brick_Other_Bricks.zip/30x30 plate.blb
+30° Ramp 1x	brick1x1rampData	1	1	2	SPECIAL	0	Brick_ExtraRamps.zip/1x1ramp.blb
+32x CorA 1/2h Inv.	brick32CornerA3InvData	32	32	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccainv1-2.blb
+32x CorA 1/4h Inv.	brick32CornerA4InvData	32	32	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccainv1-4.blb
+32x CorA 3/4h Inv.	brick32CornerA2InvData	32	32	60	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccainv3-4.blb
+32x CorA Inv.	brick32CornerA1InvData	32	32	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccainv.blb
+32x CorA Steep Inv.	brick32CornerA5InvData	32	32	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccainvsteep.blb
+32x CorB 1/2h Inv.	brick32CornerB3InvData	32	32	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccbinv1-2.blb
+32x CorB 1/4h Inv.	brick32CornerB4InvData	32	32	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccbinv1-4.blb
+32x CorB 3/4h Inv.	brick32CornerB2InvData	32	32	60	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccbinv3-4.blb
+32x CorB Inv.	brick32CornerB1InvData	32	32	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccbinv.blb
+32x CorB Steep Inv.	brick32CornerB5InvData	32	32	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccbinvsteep.blb
+32x CorC 1/2h Inv.	brick32CornerC3InvData	32	32	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32cccinv1-2.blb
+32x CorC 1/4h Inv.	brick32CornerC4InvData	32	32	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32cccinv1-4.blb
+32x CorC 3/4h Inv.	brick32CornerC2InvData	32	32	60	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32cccinv3-4.blb
+32x CorC Inv.	brick32CornerC1InvData	32	32	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32cccinv.blb
+32x CorC Steep Inv.	brick32CornerC5InvData	32	32	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32cccinvsteep.blb
+32x CorD 1/2h Inv.	brick32CornerD3InvData	32	32	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccdinv1-2.blb
+32x CorD 1/4h Inv.	brick32CornerD4InvData	32	32	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccdinv1-4.blb
+32x CorD 3/4h Inv.	brick32CornerD2InvData	32	32	60	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccdinv3-4.blb
+32x CorD Inv.	brick32CornerD1InvData	32	32	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccdinv.blb
+32x CorD Steep Inv.	brick32CornerD5InvData	32	32	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32ccdinvsteep.blb
+32x CornerA	brick32CornerA1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cca.blb
+32x CornerA 1/2h	brick32CornerA3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cca1-2.blb
+32x CornerA 1/4h	brick32CornerA4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cca1-4.blb
+32x CornerA 3/4h	brick32CornerA2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cca3-4.blb
+32x CornerA Steep	brick32CornerA5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccasteep.blb
+32x CornerB	brick32CornerB1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccb.blb
+32x CornerB 1/2h	brick32CornerB3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccb1-2.blb
+32x CornerB 1/4h	brick32CornerB4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccb1-4.blb
+32x CornerB 3/4h	brick32CornerB2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccb3-4.blb
+32x CornerB Steep	brick32CornerB5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccbsteep.blb
+32x CornerC	brick32CornerC1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccc.blb
+32x CornerC 1/2h	brick32CornerC3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccc1-2.blb
+32x CornerC 1/4h	brick32CornerC4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccc1-4.blb
+32x CornerC 3/4h	brick32CornerC2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccc3-4.blb
+32x CornerC Steep	brick32CornerC5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cccsteep.blb
+32x CornerD	brick32CornerD1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccd.blb
+32x CornerD 1/2h	brick32CornerD3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccd1-2.blb
+32x CornerD 1/4h	brick32CornerD4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccd1-4.blb
+32x CornerD 3/4h	brick32CornerD2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccd3-4.blb
+32x CornerD Steep	brick32CornerD5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32ccdsteep.blb
+32x Cube	brick32xCubeData	32	32	80	BRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/32x cube.blb
+32x Cube 1/16h	brickModter32x32x5Cubedata	32	32	5	SPECIAL	0	Brick_ModTer_siba.zip/32xcube1-16.blb
+32x Cube 1/2h	brick32Cube3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32c1-2.blb
+32x Cube 1/4h	brick32Cube4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32c1-4.blb
+32x Cube 3/4h	brick32Cube2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32c3-4.blb
+32x Cube Steep	brick32Cube5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32csteep.blb
+32x Rail 1/4h	brickModter32x2x25Raildata	32	2	25	SPECIAL	0	Brick_ModTer_siba.zip/32xrail1-4.blb
+32x Ramp	brick32Ramp1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cr.blb
+32x Ramp 1/2h	brick32Ramp3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cr1-2.blb
+32x Ramp 1/2h Inv.	brick32Ramp3InvData	32	32	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32crinv1-2.blb
+32x Ramp 1/4h	brick32Ramp4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cr1-4.blb
+32x Ramp 1/4h Inv.	brick32Ramp4InvData	32	32	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32crinv1-4.blb
+32x Ramp 3/4h	brick32Ramp2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cr3-4.blb
+32x Ramp 3/4h Inv.	brick32Ramp2InvData	32	32	60	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32crinv3-4.blb
+32x Ramp Inv.	brick32Ramp1InvData	32	32	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32crinv.blb
+32x Ramp Steep	brick32Ramp5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32crsteep.blb
+32x Ramp Steep Inv.	brick32Ramp5InvData	32	32	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/32crinvsteep.blb
+32x Water	brick32xWaterData	32	32	20	SPECIALBRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/32x water.blb
+32x Wedge	brick32Wedge1Data	32	32	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cw.blb
+32x Wedge 1/2h	brick32Wedge3Data	32	32	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cw1-2.blb
+32x Wedge 1/4h	brick32Wedge4Data	32	32	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cw1-4.blb
+32x Wedge 3/4h	brick32Wedge2Data	32	32	60	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cw3-4.blb
+32x Wedge Steep	brick32Wedge5Data	32	32	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/32cwsteep.blb
+32x1/2 Cube	brick32xHalfCubeData	32	32	40	BRICK	1	Brick_Large_Walls.zip/32xhalf cube.blb
+32x1/2 Water	brick32xHalfWaterData	32	32	10	SPECIALBRICK	1	Brick_Large_Walls.zip/32xhalf water.blb
+32x1/4 Cube	brick32xQuarterCubeData	32	32	20	BRICK	1	Brick_Large_Walls.zip/32xquarter cube.blb
+32x2 Water	brick32x2WaterData	32	32	40	SPECIALBRICK	1	Brick_Large_Walls.zip/32x2 water.blb
+32x32 Base	brick32x32fData	32	32	1	BRICK	1	base/data/bricks/baseplates/32x32F.blb
+32x32 Block	block32x32Data	32	32	20	BRICK	1	Brick_Other_Bricks.zip/32x32 block.blb
+32x32 Brick	brick32x32Data	32	32	3	BRICK	1	Brick_Other_Bricks.zip/32x32 brick.blb
+32x32 Road	brick32x32froadsData	32	32	1	SPECIAL	1	base/data/bricks/baseplates/32x32FRoadS.blb
+32x32 Road C	brick32x32froadcData	32	32	1	SPECIAL	1	base/data/bricks/baseplates/32x32FRoadC.blb
+32x32 Road T	brick32x32froadtData	32	32	1	SPECIAL	1	base/data/bricks/baseplates/32x32FRoadT.blb
+32x32 Road X	brick32x32froadxData	32	32	1	SPECIAL	1	base/data/bricks/baseplates/32x32FRoadX.blb
+32x32x5 Base	brick32x32x5bData	32	32	15	BRICK	1	Brick_GIANTBrickpackv2.zip/32x32x5b.blb
+32x48 Base	brick32x48x1BrickData	32	48	1	BRICK	1	Brick_BlackDragonIV.zip/32x48base.blb
+32x64 Base	brick32x64bData	32	64	1	BRICK	1	Brick_GIANTBrickpackv2.zip/32x64b.blb
+3x10	brick3x10Data	3	10	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x10.blb
+3x10 Brick	brick3x10Data	3	10	3	BRICK	1	Brick_Other_Bricks.zip/3x10 brick.blb
+3x10 Curved L	brick10x3curvedLData	3	10	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/10x3curvedl.blb
+3x10 Curved R	brick10x3curvedRData	3	10	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/10x3curvedr.blb
+3x10 Plate	plate3x10Data	3	10	1	BRICK	1	Brick_Other_Bricks.zip/3x10 plate.blb
+3x10F	brick3x10x1BrickData	3	10	1	BRICK	1	Brick_BlackDragonIV.zip/3x10f.blb
+3x10f	brick3x10fData	3	10	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x10f.blb
+3x11	brick3x11Data	3	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x11.blb
+3x11f	brick3x11fData	3	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x11f.blb
+3x12	brick3x12Data	3	12	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x12.blb
+3x12 Brick	brick3x12Data	3	12	3	BRICK	1	Brick_Other_Bricks.zip/3x12 brick.blb
+3x12 Plate	plate3x12Data	3	12	1	BRICK	1	Brick_Other_Bricks.zip/3x12 plate.blb
+3x12F	brick3x12x1BrickData	3	12	1	BRICK	1	Brick_BlackDragonIV.zip/3x12f.blb
+3x12F Wedge L	brick3x12wedgeLData	3	12	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x12wingl.blb
+3x12F Wedge R	brick3x12wedgeRData	3	12	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x12wingr.blb
+3x12f	brick3x12fData	3	12	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x12f.blb
+3x13	brick3x13Data	3	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x13.blb
+3x13f	brick3x13fData	3	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x13f.blb
+3x14	brick3x14Data	3	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x14.blb
+3x14 Brick	brick3x14Data	3	14	3	BRICK	1	Brick_Other_Bricks.zip/3x14 brick.blb
+3x14 Plate	plate3x14Data	3	14	1	BRICK	1	Brick_Other_Bricks.zip/3x14 plate.blb
+3x14f	brick3x14fData	3	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x14f.blb
+3x15	brick3x15Data	3	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x15.blb
+3x15f	brick3x15fData	3	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x15f.blb
+3x16	brick3x16Data	3	16	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x16.blb
+3x16 Brick	brick3x16Data	3	16	3	BRICK	1	Brick_Other_Bricks.zip/3x16 brick.blb
+3x16 Plate	plate3x16Data	3	16	1	BRICK	1	Brick_Other_Bricks.zip/3x16 plate.blb
+3x16F	brick3x16x1BrickData	3	16	1	BRICK	1	Brick_BlackDragonIV.zip/3x16f.blb
+3x16f	brick3x16fData	3	16	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x16f.blb
+3x16x1	brick3x16x1Data	3	3	3	BRICK	1	Brick_DemiansCBFix.zip/3x16x1.blb
+3x3	brick3x3Data	3	3	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x3.blb
+3x3 Brick	brick3x3Data	3	3	3	BRICK	1	Brick_Other_Bricks.zip/3x3 brick.blb
+3x3 Plate	plate3x3Data	3	3	1	BRICK	1	Brick_Other_Bricks.zip/3x3 plate.blb
+3x3 Wedge	brick3x3wedgeData	3	3	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x3wedge.blb
+3x3F	brick3x3x1BrickData	3	3	1	BRICK	1	Brick_BlackDragonIV.zip/3x3f.blb
+3x3F Glass Pane	brick3x3F_GlassPaneData	3	3	1	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/3x3f_glasspane.blb
+3x3F Tile	brick3x3F_TileData	3	3	1	SPECIAL	0	Brick_TilePlates.zip/3x3f_tile.blb
+3x3F Wedge	brick3x3FwedgeData	3	3	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x3fwedge.blb
+3x3f	brick3x3fData	3	3	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x3f.blb
+3x3f Print	brick3x3FPrintPlateData	3	3	1	SPECIAL	0	Brick_1RandomPack.zip/3x3fprintplate.blb
+3x3f Print Ceiling	brick3x3FPrintPlateCData	3	3	1	SPECIAL	1	Brick_1RandomPack.zip/3x3fprintplatec.blb
+3x3x1	brick3x3x1Data	3	3	3	BRICK	1	Brick_DemiansCBFix.zip/3x3x1.blb
+3x3x2 Lid	brick3x3x2binlidData	3	3	2	SPECIAL	0	Brick_DecorativeBlocks.zip/3x3x2binlid.blb
+3x3x5 Wedge	brick3x3x5wedgeData	3	3	15	SPECIAL	1	Brick_WedgePlus.zip/3x3x5wedge.blb
+3x3x6 Bin	brick3x3x6binData	3	3	6	SPECIAL	0	Brick_DecorativeBlocks.zip/3x3x6bin.blb
+3x4	brick3x4Data	3	4	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x4.blb
+3x4 Brick	brick3x4Data	3	4	3	BRICK	1	Brick_Other_Bricks.zip/3x4 brick.blb
+3x4 Glass Pane	brick3x4_GlassPaneData	1	4	9	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/3x4_glasspane.blb
+3x4 Plate	plate3x4Data	3	4	1	BRICK	1	Brick_Other_Bricks.zip/3x4 plate.blb
+3x4F	brick3x4x1BrickData	3	4	1	BRICK	1	Brick_BlackDragonIV.zip/3x4f.blb
+3x4F Arrow	brick3x4arrowData	4	3	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x4arrow.blb
+3x4F Tile	brick3x4F_TileData	4	3	1	SPECIAL	0	Brick_TilePlates (2).zip/3x4f_tile.blb
+3x4f	brick3x4fData	3	4	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x4f.blb
+3x4x1	brick3x4x1Data	3	3	3	BRICK	1	Brick_DemiansCBFix.zip/3x4x1.blb
+3x4x5 Pop Machine	brick3x4x5VendingMachineData	4	3	15	SPECIAL	0	Brick_DecorativeBlocks.zip/3x4x5vendingmachine.blb
+3x4x6 Window Slanted	brick3x4x6WindowData	4	3	18	SPECIAL	1	Brick_Window.zip/3x4x6window.blb
+3x5	brick3x5Data	3	5	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x5.blb
+3x5f	brick3x5fData	3	5	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x5f.blb
+3x6	brick3x6Data	3	6	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x6.blb
+3x6 Brick	brick3x6Data	3	6	3	BRICK	1	Brick_Other_Bricks.zip/3x6 brick.blb
+3x6 Plate	plate3x6Data	3	6	1	BRICK	1	Brick_Other_Bricks.zip/3x6 plate.blb
+3x6F	brick3x6x1BrickData	3	6	1	BRICK	1	Brick_BlackDragonIV.zip/3x6f.blb
+3x6F Arrow	brick3x6FwedgeData	3	6	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x6fwedge.blb
+3x6F Wedge L	brick3x6wedgeLData	3	6	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x6wingl.blb
+3x6F Wedge R	brick3x6wedgeRData	3	6	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x6wingr.blb
+3x6f	brick3x6fData	3	6	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x6f.blb
+3x6x1	brick3x6x1Data	3	3	3	BRICK	1	Brick_DemiansCBFix.zip/3x6x1.blb
+3x7	brick3x7Data	3	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x7.blb
+3x7f	brick3x7fData	3	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x7f.blb
+3x8	brick3x8Data	3	8	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x8.blb
+3x8 Brick	brick3x8Data	3	8	3	BRICK	1	Brick_Other_Bricks.zip/3x8 brick.blb
+3x8 Plate	plate3x8Data	3	8	1	BRICK	1	Brick_Other_Bricks.zip/3x8 plate.blb
+3x8 Wing L	brick3x8wingLData	3	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x8wingl.blb
+3x8 Wing R	brick3x8wingRData	3	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/3x8wingr.blb
+3x8F	brick3x8x1BrickData	3	8	1	BRICK	1	Brick_BlackDragonIV.zip/3x8f.blb
+3x8f	brick3x8fData	3	8	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x8f.blb
+3x8x1	brick3x8x1Data	3	3	3	BRICK	1	Brick_DemiansCBFix.zip/3x8x1.blb
+3x9	brick3x9Data	3	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/3x9.blb
+3x9f	brick3x9fData	3	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/3x9f.blb
+4-Sided Print 1x1	brick1x14PrintData	1	1	3	SPECIAL	1	Brick_Print_Icons.zip/1x1-4print.blb
+45° / 25°  Ramp Cap	brick3x4rampCapData	4	3	3	SPECIAL	1	Brick_ExtraRamps.zip/3x4rampcap.blb
+45° 25° Adapter A	brick2545RampAdapterAData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadaptera.blb
+45° 25° Adapter B	brick2545RampAdapterBData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapterb.blb
+45° 25° Adapter C	brick2545RampAdapterCData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapterc.blb
+45° 25° Adapter D	brick2545RampAdapterDData	2	3	3	SPECIAL	1	Brick_1RandomPack.zip/2545rampadapterd.blb
+45° Center Diag Ramp 1x	brick1x3rampCenterDiagData	1	3	3	SPECIAL	1	Brick_1RandomPack.zip/1x3rampcenterdiag.blb
+45° Center Ramp 1x	brick1x3rampCenterData	1	3	3	SPECIAL	1	Brick_1RandomPack.zip/1x3rampcenter.blb
+45° Crest 1x	brick1x2crestHighData	1	2	3	SPECIAL	0	base/data/bricks/ramps/1x2crestHigh.blb
+45° Crest 2x	brick2x2crestHighData	2	2	3	SPECIAL	0	base/data/bricks/ramps/2x2crestHigh.blb
+45° Crest 2x End	brick2x2crestHighEndData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2cresthighend.blb
+45° Crest 4x	brick4x2crestHighData	4	2	3	SPECIAL	0	base/data/bricks/ramps/4x2crestHigh.blb
+45° Crest Corner	brick2x2crestHighCornerData	2	2	3	SPECIAL	0	base/data/bricks/ramps/2x2crestHighCorner.blb
+45° Crest End	brick1x2crestHighEndData	1	2	3	SPECIAL	0	base/data/bricks/ramps/1x2crestHighEnd.blb
+45° Crest Plus	brick2x2crestHighplusData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2cresthighplus.blb
+45° Crest T	brick2x2crestHighTData	2	2	3	SPECIAL	0	Brick_1RandomPack.zip/2x2cresthight.blb
+45° Ramp 12x	brick12x2rampData	12	2	3	SPECIAL	1	Brick_1RandomPack.zip/12x2ramp.blb
+45° Ramp 16x	brick16x2rampData	16	2	3	SPECIAL	1	Brick_1RandomPack.zip/16x2ramp.blb
+45° Ramp 1x	brick1x2RampData	1	2	3	SPECIAL	1	base/data/bricks/ramps/1x2ramp.blb
+45° Ramp 2x	brick2x2RampData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2ramp.blb
+45° Ramp 2x Print	brick2x2RampPrintData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2rampPrint.blb
+45° Ramp 3x	brick3x2rampData	3	2	3	SPECIAL	1	Brick_1RandomPack.zip/3x2ramp.blb
+45° Ramp 4x	brick4x2RampData	4	2	3	SPECIAL	1	base/data/bricks/ramps/4x2ramp.blb
+45° Ramp 8x	brick8x2rampData	8	2	3	SPECIAL	1	Brick_1RandomPack.zip/8x2ramp.blb
+45° Ramp Corner	brick2x2RampCornerData	2	2	3	SPECIAL	1	base/data/bricks/ramps/2x2rampCorner.blb
+48x Cube	brick48xcubeData	48	48	120	BRICK	1	Brick_GIANTBrickpackv2.zip/48xcube.blb
+48x48 Base	brick48x48fData	48	48	1	BRICK	1	base/data/bricks/baseplates/48x48F.blb
+48x48 Block	block48x48Data	48	48	20	BRICK	1	Brick_Other_Bricks.zip/48x48 block.blb
+48x48 Brick	brick48x48Data	48	48	3	BRICK	1	Brick_Other_Bricks.zip/48x48 brick.blb
+48x64 Base	brick48x64x1BrickData	48	64	1	BRICK	1	Brick_BlackDragonIV.zip/48x64base.blb
+4h Panel 1x	brick1x1x4PanelData	1	1	12	SPECIAL	1	Brick_1RandomPack.zip/1x1x4panel.blb
+4h Panel 2x	brick1x2x4PanelData	2	1	12	SPECIAL	1	Brick_1RandomPack.zip/1x2x4panel.blb
+4h Panel 4x	brick1x4x4PanelData	4	1	12	SPECIAL	1	Brick_1RandomPack.zip/1x4x4panel.blb
+4h Panel 4x Print Inside	brick1x4x4PanelPrintInsideData	4	1	12	SPECIAL	1	Brick_1RandomPack.zip/1x4x4panelprintinside.blb
+4x Corner+ 1/2h	brickModter4x4x5CornerUpdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner+.blb
+4x Corner+ Inv 1/2h	brickModter4x4x5CornerUpInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner+ inv.blb
+4x Corner- 1/2h	brickModter4x4x5CornerDowndata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner-.blb
+4x Corner- Inv 1/2h	brickModter4x4x5CornerDownInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/corner- inv.blb
+4x CornerA	brick4CornerA1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4cca.blb
+4x CornerA Inv.	brick4CornerA1invData	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccainv.blb
+4x CornerB	brick4CornerB1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccb.blb
+4x CornerB Inv.	brick4CornerB1invData	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccbinv.blb
+4x CornerC	brick4CornerC1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccc.blb
+4x CornerC Inv.	brick4CornerC1invData	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4cccinv.blb
+4x CornerD	brick4CornerD1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccd.blb
+4x CornerD Inv.	brick4CornerD1invData	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4ccdinv.blb
+4x Cube	brick4xCubeData	4	4	10	BRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/4x cube.blb
+4x Cube 1/2h	brickModter4x4x5Cubedata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/cube.blb
+4x Cube 2x H	brickModter4x8x10Cubedata	4	8	10	SPECIAL	0	Brick_ModTer_siba.zip/4x8x10.blb
+4x Cube 2x V	brickModter4x4x20Cubedata	4	4	20	SPECIAL	0	Brick_ModTer_siba.zip/4x4x20.blb
+4x Cube 4x H	brickModter4x16x10Cubedata	4	16	10	SPECIAL	0	Brick_ModTer_siba.zip/4x16x10.blb
+4x Cube 4x V	brickModter4x4x40Cubedata	4	4	40	SPECIAL	0	Brick_ModTer_siba.zip/4x4x40.blb
+4x Cube 4x4 V	brickModter4x8x20Cubedata	4	8	20	SPECIAL	0	Brick_ModTer_siba.zip/4x8x20.blb
+4x Cube Print	brick4xCubePrintData	4	4	10	SPECIAL	0	Brick_PrintCubes.zip/4xcubeprint.blb
+4x Cube Wall	brickModter4xCubeWalldata	2	4	10	SPECIALBRICK	0	Brick_ModTer_siba.zip/4xcubewall.blb
+4x Ramp	brick4Ramp1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4cr.blb
+4x Ramp 1/2h	brickModter4x4x5Rampdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/ramp.blb
+4x Ramp Inv 1/2h	brickModter4x4x5RampInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/ramp inv.blb
+4x Ramp Inv.	brick4Ramp1invData	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4crinv.blb
+4x Slant+ 1/2h	brickModter4x4x5SlantUpdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant+.blb
+4x Slant+ Inv 1/2h	brickModter4x4x5SlantUpInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant+ inv.blb
+4x Slant- 1/2h	brickModter4x4x5SlantDowndata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant-.blb
+4x Slant- Inv 1/2h	brickModter4x4x5SlantDownInvdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/slant- inv.blb
+4x Wedge	brick4Wedge1Data	4	4	10	SPECIAL	0	Brick_ModTer_4xPack (BL v21 r1966).zip/4cw.blb
+4x Wedge 1/2h	brickModter4x4x5Wedgedata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/wedge.blb
+4x to 2x Adapter L	brickModter4xto2xAdapterLdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4xto2xadapterl.blb
+4x to 2x Adapter R	brickModter4xto2xAdapterRdata	4	4	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4xto2xadapterr.blb
+4x to 8x Adapter L	brickModter4xto8xAdapterLdata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4xto8xadapterl.blb
+4x to 8x Adapter R	brickModter4xto8xAdapterRdata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4xto8xadapterr.blb
+4x1 Fence Board	Brick4x1plankData	1	4	3	SPECIAL	0	Brick_PrivacyFence.zip/4x1plank.blb
+4x1 half-round 90	brick4x1halfround90Data	4	1	3	SPECIAL	0	Brick_1RandomPack.zip/4x1halfround90.blb
+4x10	brick4x10Data	4	10	3	BRICK	1	base/data/bricks/bricks/4x10.blb
+4x10F	brick4x10fData	4	10	1	BRICK	1	base/data/bricks/flats/4x10F.blb
+4x11	brick4x11Data	4	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x11.blb
+4x11f	brick4x11fData	4	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x11f.blb
+4x12	brick4x12Data	4	12	3	BRICK	1	base/data/bricks/bricks/4x12.blb
+4x12 Bench	brickModter4x12x10Benchdata	4	12	10	SPECIAL	0	Brick_ModTer_siba.zip/4x12bench.blb
+4x12 Cube 1/2h	brickModter4x12x5Cubedata	4	12	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x12x5.blb
+4x12 Ramp 1/2h	brickModter4x12x5Rampdata	4	12	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x12x5ramp.blb
+4x12F	brick4x12fData	4	12	1	BRICK	1	base/data/bricks/flats/4x12F.blb
+4x13	brick4x13Data	4	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x13.blb
+4x13f	brick4x13fData	4	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x13f.blb
+4x14	brick4x14Data	4	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x14.blb
+4x14f	brick4x14fData	4	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x14f.blb
+4x15	brick4x15Data	4	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x15.blb
+4x15f	brick4x15fData	4	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x15f.blb
+4x16	brick4x16Data	4	16	3	BRICK	1	base/data/bricks/bricks/4x16.blb
+4x16 Cube 1/2h	brickModter4x16x5Cubedata	4	16	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x16x5.blb
+4x16 Curved	brick16x4curvedData	4	16	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/16x4curved.blb
+4x16 Ramp 1/2h	brickModter4x16x5Rampdata	4	16	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x16x5ramp.blb
+4x16F	brick4x16fData	4	16	1	BRICK	1	base/data/bricks/flats/4x16F.blb
+4x1f Fence Board	Brick4x1fplankData	1	4	1	SPECIAL	0	Brick_PrivacyFence.zip/4x1fplank.blb
+4x2 half-round 90	brick4x2halfround90Data	4	2	3	SPECIAL	0	Brick_1RandomPack.zip/4x2halfround90.blb
+4x2F Half-round	brick4x2FhalfroundData	4	2	1	SPECIAL	1	Brick_1RandomPack.zip/4x2fhalfround.blb
+4x3 Fence Board	Brick4x3plankData	1	4	9	SPECIAL	0	Brick_PrivacyFence.zip/4x3plank.blb
+4x3 Leaves	brick4x3LeavesData	4	3	1	SPECIAL	0	Brick_Plant.zip/4x3leaves.blb
+4x32	brick4x32Data	4	32	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x32.blb
+4x32f	brick4x32fData	4	32	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x32f.blb
+4x3F	brick4x3fData	4	3	1	BRICK	1	Brick_DemiansCBFix.zip/4x3f.blb
+4x4	brick4x4Data	4	4	3	BRICK	1	base/data/bricks/bricks/4x4.blb
+4x4 Corner Full	brick4x4roundCornerFullData	4	4	3	SPECIAL	1	Brick_Round_Corners (v4).zip/4x4roundcornerfull.blb
+4x4 Corner Macaroni	brick4x4roundCornerMacaroniData	4	4	3	SPECIAL	1	Brick_Round_Corners (v4).zip/4x4roundcornermacaroni.blb
+4x4 Ramped	brick4x4rampwedgeData	4	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4rampwedge.blb
+4x4 Ramped Inv.	brick4x4rampwedgeInvData	4	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4rampwedgeinv.blb
+4x4 Taper	brick4x4taperData	4	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4taper.blb
+4x4 Wedge Linked	brick4x4wedgelinkedData	4	4	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4wedgelinked.blb
+4x4 Wing L	brick4x4wingLData	4	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4wingl.blb
+4x4 Wing R	brick4x4wingRData	4	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4wingr.blb
+4x4F	brick4x4fData	4	4	1	BRICK	1	base/data/bricks/flats/4x4F.blb
+4x4F Arrow	brick4x4arrowData	4	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4arrow.blb
+4x4F Ceiling Print Plate	brick4x4FPrintPlateCData	4	4	1	SPECIAL	1	Brick_4x4fPrintPlateC.zip/4x4fprintplatec.blb
+4x4F Corner Full	brick4x4FroundCornerFullData	4	4	1	SPECIAL	1	Brick_Round_Corners (v4).zip/4x4froundcornerfull.blb
+4x4F Corner Macaroni	brick4x4FroundCornerMacaroniData	4	4	1	SPECIAL	1	Brick_Round_Corners (v4).zip/4x4froundcornermacaroni.blb
+4x4F Glass Pane	brick4x4F_GlassPaneData	4	4	1	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/4x4f_glasspane.blb
+4x4F Tile	brick4x4F_TileData	4	4	1	SPECIAL	0	Brick_TilePlates.zip/4x4f_tile.blb
+4x4F Wedge	brick4x4FwedgeData	4	4	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x4wedge.blb
+4x4f Beveled	brickBevel4x4fData	4	4	1	SPECIALBRICK	0	Brick_BevelBricks.zip/bevel4x4f.blb
+4x4f Round	brick4x4froundData	4	4	1	SPECIAL	1	Brick_1RandomPack.zip/4x4fround.blb
+4x4f Round Print	brick4x4froundprintData	4	4	1	SPECIAL	0	Brick_1RandomPack.zip/4x4froundprint.blb
+4x4f Round Print Ceiling	brick4x4froundprintCData	4	4	1	SPECIAL	1	Brick_1RandomPack.zip/4x4froundprintc.blb
+4x4f_PrintPlate	Brick4x4f_PrintPlateData	4	4	1	SPECIAL	0	Brick_4x4f_PrintPlates.zip/4x4f_printplate.blb
+4x4f_PrintPlateC	Brick4x4f_PrintPlateCData	4	4	1	SPECIAL	1	Brick_4x4f_PrintPlates.zip/4x4f_printplatec.blb
+4x4x2 Corner Bars	brick4x4x2RoundCornerBarsData	4	4	6	SPECIAL	1	Brick_Fence (v4).zip/4x4x2roundcornerbars.blb
+4x4x3 Window Slanted	brick4x4x3WindowData	4	4	9	SPECIAL	1	Brick_Window.zip/4x4x3window.blb
+4x4x6 Corner Wall	brick4x4x6roundCornerWallData	4	4	18	SPECIAL	1	Brick_Round_Corners (v4).zip/4x4x6roundcornerwall.blb
+4x5	brick2x5Data	4	5	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x5.blb
+4x5 Fence Board	Brick4x5plankData	1	4	15	SPECIAL	0	Brick_PrivacyFence.zip/4x5plank.blb
+4x5f	brick4x5fData	4	5	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x5f.blb
+4x5x2 Window Slanted	brick4x5x2WindowData	4	5	6	SPECIAL	1	Brick_Window.zip/4x5x2window.blb
+4x6	brick4x6Data	4	6	3	BRICK	1	base/data/bricks/bricks/4x6.blb
+4x6 Ramped	brick4x6RampWedgeCutoutData	4	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x6rampwedgecutout.blb
+4x6 Ramped Inv.	brick4x6RampedInvData	4	6	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x6rampedinv.blb
+4x64	brick4x64Data	4	64	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x64.blb
+4x64f	brick4x64fData	4	64	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x64f.blb
+4x6F	brick4x6fData	4	6	1	BRICK	1	base/data/bricks/flats/4x6F.blb
+4x6F Arrow	brick4x6FwedgeData	4	6	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x6fwedge.blb
+4x7	brick4x7Data	4	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x7.blb
+4x7f	brick4x7fData	4	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x7f.blb
+4x8	brick4x8Data	4	8	3	BRICK	1	base/data/bricks/bricks/4x8.blb
+4x8 Cube 1/2h	brickModter4x8x5Cubedata	4	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x8x5.blb
+4x8 Ramp 1/2h	brickModter4x8x5Rampdata	4	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/4x8x5ramp.blb
+4x8 Wing L	brick4x8wingLData	4	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x8wingl.blb
+4x8 Wing R	brick4x8wingRData	4	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x8wingr.blb
+4x8F	brick4x8fData	4	8	1	BRICK	1	base/data/bricks/flats/4x8F.blb
+4x9	brick4x9Data	4	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/4x9.blb
+4x9 Wing	brick4x9wingData	4	9	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/4x9wing.blb
+4x9f	brick4x9fData	4	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/4x9f.blb
+5x1 Glass Pane	brick5x1_GlassPaneData	1	1	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x1_glasspane.blb
+5x10	brick5x10Data	5	10	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x10.blb
+5x10f	brick5x10fData	5	10	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x10f.blb
+5x11	brick5x11Data	5	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x11.blb
+5x11f	brick5x11fData	5	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x11f.blb
+5x12	brick5x12Data	5	12	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x12.blb
+5x12 Glass Pane	brick5x12_GlassPaneData	1	12	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x12_glasspane.blb
+5x12f	brick5x12fData	5	12	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x12f.blb
+5x13	brick5x13Data	5	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x13.blb
+5x13f	brick5x13fData	5	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x13f.blb
+5x14	brick5x14Data	5	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x14.blb
+5x14f	brick5x14fData	5	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x14f.blb
+5x15	brick5x15Data	5	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x15.blb
+5x15f	brick5x15fData	5	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x15f.blb
+5x16	brick5x16Data	5	16	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x16.blb
+5x16f	brick5x16fData	5	16	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x16f.blb
+5x2 Glass Pane	brick5x2_GlassPaneData	1	2	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x2_glasspane.blb
+5x3 Glass Pane	brick5x3_GlassPaneData	1	3	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x3_glasspane.blb
+5x4 Glass Pane	brick5x4_GlassPaneData	1	4	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x4_glasspane.blb
+5x5	brick5x5Data	5	5	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x5.blb
+5x5 Brick	brick5x5Data	5	5	3	BRICK	1	Brick_Other_Bricks.zip/5x5 brick.blb
+5x5 Plate	plate5x5Data	5	5	1	BRICK	1	Brick_Other_Bricks.zip/5x5 plate.blb
+5x5f	brick5x5fData	5	5	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x5f.blb
+5x6	brick5x6Data	5	6	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x6.blb
+5x6 Glass Pane	brick5x6_GlassPaneData	1	6	15	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/5x6_glasspane.blb
+5x6f	brick5x6fData	5	6	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x6f.blb
+5x7	brick5x7Data	5	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x7.blb
+5x7f	brick5x7fData	5	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x7f.blb
+5x8	brick5x8Data	5	8	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x8.blb
+5x8f	brick5x8fData	5	8	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x8f.blb
+5x9	brick5x9Data	5	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/5x9.blb
+5x9f	brick5x9fData	5	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/5x9f.blb
+64x CorA 1/2h Inv.	brick64CornerA3InvData	64	64	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccainv1-2.blb
+64x CorA 1/4h Inv.	brick64CornerA4InvData	64	64	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccainv1-4.blb
+64x CorA 3/4h Inv.	brick64CornerA2InvData	64	64	120	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccainv3-4.blb
+64x CorA Inv.	brick64CornerA1InvData	64	64	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccainv.blb
+64x CorB 1/2h Inv.	brick64CornerB3InvData	64	64	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccbinv1-2.blb
+64x CorB 1/4h Inv.	brick64CornerB4InvData	64	64	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccbinv1-4.blb
+64x CorB 3/4h Inv.	brick64CornerB2InvData	64	64	120	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccbinv3-4.blb
+64x CorB Inv.	brick64CornerB1InvData	64	64	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccbinv.blb
+64x CorC 1/2h Inv.	brick64CornerC3InvData	64	64	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64cccinv1-2.blb
+64x CorC 1/4h Inv.	brick64CornerC4InvData	64	64	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64cccinv1-4.blb
+64x CorC 3/4h Inv.	brick64CornerC2InvData	64	64	120	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64cccinv3-4.blb
+64x CorC Inv.	brick64CornerC1InvData	64	64	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64cccinv.blb
+64x CorD 1/2h Inv.	brick64CornerD3InvData	64	64	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccdinv1-2.blb
+64x CorD 1/4h Inv.	brick64CornerD4InvData	64	64	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccdinv1-4.blb
+64x CorD 3/4h Inv.	brick64CornerD2InvData	64	64	120	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccdinv3-4.blb
+64x CorD Inv.	brick64CornerD1InvData	64	64	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64ccdinv.blb
+64x CornerA	brick64CornerA1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cca.blb
+64x CornerA 1/2h	brick64CornerA3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cca1-2.blb
+64x CornerA 1/4h	brick64CornerA4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cca1-4.blb
+64x CornerA 3/4h	brick64CornerA2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cca3-4.blb
+64x CornerB	brick64CornerB1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccb.blb
+64x CornerB 1/2h	brick64CornerB3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccb1-2.blb
+64x CornerB 1/4h	brick64CornerB4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccb1-4.blb
+64x CornerB 3/4h	brick64CornerB2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccb3-4.blb
+64x CornerC	brick64CornerC1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccc.blb
+64x CornerC 1/2h	brick64CornerC3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccc1-2.blb
+64x CornerC 1/4h	brick64CornerC4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccc1-4.blb
+64x CornerC 3/4h	brick64CornerC2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccc3-4.blb
+64x CornerD	brick64CornerD1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccd.blb
+64x CornerD 1/2h	brick64CornerD3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccd1-2.blb
+64x CornerD 1/4h	brick64CornerD4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccd1-4.blb
+64x CornerD 3/4h	brick64CornerD2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64ccd3-4.blb
+64x Cube	brick64xCubeData	64	64	160	BRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/64x cube.blb
+64x Cube 1/2h	brick64Cube3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64c1-2.blb
+64x Cube 1/4h	brick64Cube4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64c1-4.blb
+64x Cube 3/4h	brick64Cube2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64c3-4.blb
+64x Ramp	brick64Ramp1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cr.blb
+64x Ramp 1/2h	brick64Ramp3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cr1-2.blb
+64x Ramp 1/2h Inv.	brick64Ramp3InvData	64	64	80	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64crinv1-2.blb
+64x Ramp 1/4h	brick64Ramp4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cr1-4.blb
+64x Ramp 1/4h Inv.	brick64Ramp4InvData	64	64	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64crinv1-4.blb
+64x Ramp 3/4h	brick64Ramp2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cr3-4.blb
+64x Ramp 3/4h Inv.	brick64Ramp2InvData	64	64	120	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64crinv3-4.blb
+64x Ramp Inv.	brick64Ramp1InvData	64	64	160	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/64crinv.blb
+64x Wedge	brick64Wedge1Data	64	64	160	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cw.blb
+64x Wedge 1/2h	brick64Wedge3Data	64	64	80	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cw1-2.blb
+64x Wedge 1/4h	brick64Wedge4Data	64	64	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cw1-4.blb
+64x Wedge 3/4h	brick64Wedge2Data	64	64	120	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/64cw3-4.blb
+64x1/2 Cube	brick64xHalfCubeData	64	64	80	BRICK	1	Brick_Large_Walls.zip/64xhalf cube.blb
+64x128 base	brick64x128bData	64	128	1	BRICK	1	Brick_DemiansCBFix.zip/64x128b.blb
+64x64 Base	brick64x64fData	64	64	1	BRICK	1	base/data/bricks/baseplates/64x64F.blb
+64x64 Block	block64x64Data	64	64	20	BRICK	1	Brick_Other_Bricks.zip/64x64 block.blb
+64x64 Brick	brick64x64Data	64	64	3	BRICK	1	Brick_Other_Bricks.zip/64x64 brick.blb
+65° Center Diag Ramp 1x	brick1x2x2rampCenterDiagData	1	3	6	SPECIAL	1	Brick_1RandomPack.zip/1x2x2rampcenterdiag.blb
+65° Center Ramp 1x	brick1x2x2rampCenterData	1	3	6	SPECIAL	1	Brick_1RandomPack.zip/1x2x2rampcenter.blb
+65° Ramp 1x	brick1x2x2rampData	1	2	6	SPECIAL	1	Brick_ExtraRamps.zip/1x2x2ramp.blb
+65° Ramp 2x	brick2x2x2rampData	2	2	6	SPECIAL	1	Brick_ExtraRamps.zip/2x2x2ramp.blb
+65° Ramp Cone	brick2x2rampConeData	2	2	3	SPECIAL	1	Brick_ExtraRamps.zip/2x2rampcone.blb
+65° Ramp Corner	brick2x2x2rampCornerData	2	2	6	SPECIAL	1	Brick_ExtraRamps.zip/2x2x2rampcorner.blb
+6x Cube Print	brick6xCubePrintData	6	6	15	SPECIAL	0	Brick_PrintCubes.zip/6xcubeprint.blb
+6x1 Brick	brick1x1x18BrickData	1	1	18	BRICK	1	Brick_6xSet.zip/1x15x1 brick.blb
+6x10	brick6x10Data	6	10	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x10.blb
+6x10 Brick	brick10x1x18BrickData	10	1	18	BRICK	1	Brick_6xSet.zip/10x15x1 brick.blb
+6x10F	brick6x10fData	6	10	1	BRICK	1	base/data/bricks/flats/6x10F.blb
+6x11	brick6x11Data	6	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x11.blb
+6x11f	brick6x11fData	6	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x11f.blb
+6x12	brick6x12Data	6	12	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x12.blb
+6x12 Wing L	brick6x12WingLData	6	12	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/6x12wingl.blb
+6x12 Wing R	brick6x12WingRData	6	12	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/6x12wingr.blb
+6x12F	brick6x12fData	6	12	1	BRICK	1	base/data/bricks/flats/6x12F.blb
+6x13	brick6x13Data	6	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x13.blb
+6x13f	brick6x13fData	6	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x13f.blb
+6x14	brick6x14Data	6	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x14.blb
+6x14f	brick6x14fData	6	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x14f.blb
+6x15	brick6x15Data	6	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x15.blb
+6x15f	brick6x15fData	6	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x15f.blb
+6x16	brick6x16Data	6	16	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x16.blb
+6x16F	brick6x16fData	6	16	1	BRICK	1	base/data/bricks/flats/6x16F.blb
+6x2 Brick	brick2x1x18BrickData	2	1	18	BRICK	1	Brick_6xSet.zip/2x15x1 brick.blb
+6x24F	brick6x24fData	6	24	1	BRICK	1	base/data/bricks/flats/6x24F.blb
+6x3 Brick	brick3x1x18BrickData	3	1	18	BRICK	1	Brick_6xSet.zip/3x15x1 brick.blb
+6x32	brick6x32Data	6	32	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x32.blb
+6x32f	brick6x32fData	6	32	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x32f.blb
+6x3F	brick6x3fData	6	3	1	BRICK	1	Brick_DemiansCBFix.zip/6x3f.blb
+6x3F Half-round	brick6x3FhalfroundData	6	3	1	SPECIAL	1	Brick_1RandomPack.zip/6x3fhalfround.blb
+6x4 Brick	brick4x1x18BrickData	4	1	18	BRICK	1	Brick_6xSet.zip/4x15x1 brick.blb
+6x5 Brick	brick5x1x18BrickData	5	1	18	BRICK	1	Brick_6xSet.zip/5x15x1 brick.blb
+6x5 Leaves	brick5x6LeavesData	6	5	1	SPECIAL	0	Brick_Plant.zip/5x6leaves.blb
+6x5F	brick6x5fData	6	5	1	BRICK	1	Brick_DemiansCBFix.zip/6x5f.blb
+6x6	brick6x6Data	6	6	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x6.blb
+6x6 Brick	brick6x1x18BrickData	6	1	18	BRICK	1	Brick_6xSet.zip/6x15x1 brick.blb
+6x64	brick6x64Data	6	64	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x64.blb
+6x64f	brick6x64fData	6	64	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x64f.blb
+6x6F	brick6x6fData	6	6	1	BRICK	1	base/data/bricks/flats/6x6F.blb
+6x6F Glass Pane	brick6x6F_GlassPaneData	6	6	1	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/6x6f_glasspane.blb
+6x6F Wedge	brick6x6FwedgeData	6	6	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/6x6wedge.blb
+6x6f Round	brick6x6froundData	6	6	1	SPECIAL	1	Brick_1RandomPack.zip/6x6fround.blb
+6x7	brick6x7Data	6	7	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x7.blb
+6x7 Brick	brick7x1x18BrickData	7	1	18	BRICK	1	Brick_6xSet.zip/7x15x1 brick.blb
+6x7f	brick6x7fData	6	7	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x7f.blb
+6x8	brick6x8Data	6	8	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x8.blb
+6x8 Brick	brick8x1x18BrickData	8	1	18	BRICK	1	Brick_6xSet.zip/8x15x1 brick.blb
+6x8 Ramped	brick6x8RampedData	6	8	3	SPECIAL	1	Brick_Wedge (v5) (1).zip/6x8ramped.blb
+6x8F	brick6x8fData	6	8	1	BRICK	1	base/data/bricks/flats/6x8F.blb
+6x9	brick6x9Data	6	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/6x9.blb
+6x9 Brick	brick9x1x18BrickData	9	1	18	BRICK	1	Brick_6xSet.zip/9x15x1 brick.blb
+6x9f	brick6x9fData	6	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/6x9f.blb
+72° Center Diag Ramp 1x	brick1x3x3rampCenterDiagData	1	3	9	SPECIAL	1	Brick_1RandomPack.zip/1x3x3rampcenterdiag.blb
+72° Center Ramp 1x	brick1x3x3rampCenterData	1	3	9	SPECIAL	1	Brick_1RandomPack.zip/1x3x3rampcenter.blb
+72° Ramp 1x	brick1x2x3RampData	1	2	9	SPECIAL	1	base/data/bricks/ramps/1x2x3ramp.blb
+72° Ramp 2x	brick2x2x3RampData	2	2	9	SPECIAL	1	base/data/bricks/ramps/2x2x3ramp.blb
+72° Ramp Cone	brick2x2x2rampConeData	2	2	6	SPECIAL	1	Brick_ExtraRamps.zip/2x2x2rampcone.blb
+72° Ramp Corner	brick2x2x3RampCornerData	2	2	9	SPECIAL	1	base/data/bricks/ramps/2x2x3rampCorner.blb
+8.53° 1x4 Ramp	brick1x4xdot666rampData	1	4	2	SPECIAL	0	Brick_1RandomPack.zip/1x4xdot666ramp.blb
+80° Center Diag Ramp 1x	brick1x3x5rampCenterDiagData	1	3	15	SPECIAL	1	Brick_1RandomPack.zip/1x3x5rampcenterdiag.blb
+80° Center Ramp 1x	brick1x3x5rampCenterData	1	3	15	SPECIAL	1	Brick_1RandomPack.zip/1x3x5rampcenter.blb
+80° Ramp 1x	brick1x2x5RampData	1	2	15	SPECIAL	1	base/data/bricks/ramps/1x2x5ramp.blb
+80° Ramp 2x	brick2x2x5RampData	2	2	15	SPECIAL	1	base/data/bricks/ramps/2x2x5ramp.blb
+80° Ramp Cone	brick2x2x3rampConeData	2	2	9	SPECIAL	1	Brick_ExtraRamps.zip/2x2x3rampcone.blb
+80° Ramp Corner	brick2x2x5RampCornerData	2	2	15	SPECIAL	1	base/data/bricks/ramps/2x2x5rampCorner.blb
+8x CorA 1/2h Inv.	brick8CornerA3InvData	8	8	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccainv1-2.blb
+8x CorA 1/4h Inv.	brick8CornerA4InvData	8	8	5	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccainv1-4.blb
+8x CorA 3/4h Inv.	brick8CornerA2InvData	8	8	15	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccainv3-4.blb
+8x CorA Inv.	brick8CornerA1InvData	8	8	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccainv.blb
+8x CorA Steep Inv.	brick8CornerA5InvData	8	8	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccainvsteep.blb
+8x CorB 1/2h Inv.	brick8CornerB3InvData	8	8	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccbinv1-2.blb
+8x CorB 1/4h Inv.	brick8CornerB4InvData	8	8	5	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccbinv1-4.blb
+8x CorB 3/4h Inv.	brick8CornerB2InvData	8	8	15	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccbinv3-4.blb
+8x CorB Inv.	brick8CornerB1InvData	8	8	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccbinv.blb
+8x CorB Steep Inv.	brick8CornerB5InvData	8	8	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccbinvsteep.blb
+8x CorC 1/2h Inv.	brick8CornerC3InvData	8	8	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8cccinv1-2.blb
+8x CorC 1/4h Inv.	brick8CornerC4InvData	8	8	5	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8cccinv1-4.blb
+8x CorC 3/4h Inv.	brick8CornerC2InvData	8	8	15	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8cccinv3-4.blb
+8x CorC Steep Inv.	brick8CornerC5InvData	8	8	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8cccinvsteep.blb
+8x CorC inv.	brick8CornerC1InvData	8	8	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8cccinv.blb
+8x CorD 1/2h Inv.	brick8CornerD3InvData	8	8	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccdinv1-2.blb
+8x CorD 1/4h Inv.	brick8CornerD4InvData	8	8	5	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccdinv1-4.blb
+8x CorD 3/4h Inv.	brick8CornerD2InvData	8	8	15	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccdinv3-4.blb
+8x CorD Inv.	brick8CornerD1InvData	8	8	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccdinv.blb
+8x CorD Steep Inv.	brick8CornerD5InvData	8	8	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8ccdinvsteep.blb
+8x CornerA	brick8CornerA1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cca.blb
+8x CornerA 1/2h	brick8CornerA3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cca1-2.blb
+8x CornerA 1/4h	brick8CornerA4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cca1-4.blb
+8x CornerA 3/4h	brick8CornerA2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cca3-4.blb
+8x CornerA Steep	brick8CornerA5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccasteep.blb
+8x CornerB	brick8CornerB1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccb.blb
+8x CornerB 1/2h	brick8CornerB3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccb1-2.blb
+8x CornerB 1/4h	brick8CornerB4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccb1-4.blb
+8x CornerB 3/4h	brick8CornerB2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccb3-4.blb
+8x CornerB Steep	brick8CornerB5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccbsteep.blb
+8x CornerC	brick8CornerC1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccc.blb
+8x CornerC 1/2h	brick8CornerC3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccc1-2.blb
+8x CornerC 1/4h	brick8CornerC4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccc1-4.blb
+8x CornerC 3/4h	brick8CornerC2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccc3-4.blb
+8x CornerC Steep	brick8CornerC5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cccsteep.blb
+8x CornerD	brick8CornerD1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccd.blb
+8x CornerD 1/2h	brick8CornerD3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccd1-2.blb
+8x CornerD 1/4h	brick8CornerD4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccd1-4.blb
+8x CornerD 3/4h	brick8CornerD2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccd3-4.blb
+8x CornerD Steep	brick8CornerD5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8ccdsteep.blb
+8x Cube	brick8xCubeData	8	8	20	BRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/8x cube.blb
+8x Cube 1/2h	brick8Cube3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8c1-2.blb
+8x Cube 1/4h	brick8Cube4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8c1-4.blb
+8x Cube 3/4h	brick8Cube2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8c3-4.blb
+8x Cube Print	brick8xCubePrintData	8	8	20	SPECIAL	0	Brick_PrintCubes.zip/8xcubeprint.blb
+8x Cube Steep	brick8Cube5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8csteep.blb
+8x Cube Wall	brickModter8xCubeWalldata	2	8	20	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xcubewall.blb
+8x Rail 1/4h	brickModter8x2x10Raildata	8	2	10	SPECIAL	0	Brick_ModTer_siba.zip/8xrail1-4.blb
+8x Railroad	brickModter8x8x5Railroaddata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xrailroad.blb
+8x Railroad Crossing	brickModter8x8x5RailroadCrossingdata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xrailroadcrossing.blb
+8x Railroad Ramp	brickModter8x8x5RailroadRampdata	8	8	10	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xrailroadramp.blb
+8x Ramp	brick8Ramp1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cr.blb
+8x Ramp 1/2h	brick8Ramp3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cr1-2.blb
+8x Ramp 1/2h Inv.	brick8Ramp3InvData	8	8	10	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8crinv1-2.blb
+8x Ramp 1/4h	brick8Ramp4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cr1-4.blb
+8x Ramp 1/4h Inv.	brick8Ramp4InvData	8	8	5	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8crinv1-4.blb
+8x Ramp 3/4h	brick8Ramp2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cr3-4.blb
+8x Ramp 3/4h Inv.	brick8Ramp2InvData	8	8	15	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8crinv3-4.blb
+8x Ramp Inv.	brick8Ramp1InvData	8	8	20	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8crinv.blb
+8x Ramp Steep	brick8Ramp5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8crsteep.blb
+8x Ramp Steep Inv.	brick8Ramp5InvData	8	8	40	SPECIALBRICK	0	Brick_ModTer_InvertedPackFix.zip/8crinvsteep.blb
+8x Rapids	brick8xWaterRapidsData	8	8	20	SPECIALBRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/8x rapids.blb
+8x River	brick8xWaterRiverData	8	8	20	SPECIALBRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/8x river.blb
+8x Water	brick8xWaterData	8	8	20	SPECIALBRICK	1	v19 Add-Ons/Brick_Large_Cubes.zip/8x water.blb
+8x Wedge	brick8Wedge1Data	8	8	20	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cw.blb
+8x Wedge 1/2h	brick8Wedge3Data	8	8	10	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cw1-2.blb
+8x Wedge 1/4h	brick8Wedge4Data	8	8	5	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cw1-4.blb
+8x Wedge 3/4h	brick8Wedge2Data	8	8	15	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cw3-4.blb
+8x Wedge Steep	brick8Wedge5Data	8	8	40	SPECIALBRICK	0	Brick_ModTer_BasicPack (BL v21 r1972).zip/8cwsteep.blb
+8x to 4x Adapter L	brickModter8xto4xAdapterLdata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xto4xadapterl.blb
+8x to 4x Adapter R	brickModter8xto4xAdapterRdata	8	8	5	SPECIALBRICK	0	Brick_ModTer_siba.zip/8xto4xadapterr.blb
+8x1/2 Cube	brick8xHalfCubeData	8	8	10	BRICK	1	Brick_Large_Walls.zip/8xhalf cube.blb
+8x1/2 Water	brick8xHalfWaterData	8	8	10	SPECIALBRICK	1	Brick_Large_Walls.zip/8xhalf water.blb
+8x10	brick8x10Data	8	10	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x10.blb
+8x10F	brick8x10x1BrickData	8	10	1	BRICK	1	Brick_BlackDragonIV.zip/8x10f.blb
+8x10f	brick8x10fData	8	10	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x10f.blb
+8x11	brick8x11Data	8	11	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x11.blb
+8x11f	brick8x11fData	8	11	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x11f.blb
+8x12	brick8x12Data	8	12	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x12.blb
+8x12F	brick8x12x1BrickData	8	12	1	BRICK	1	Brick_BlackDragonIV.zip/8x12f.blb
+8x12f	brick8x12fData	8	12	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x12f.blb
+8x13	brick8x13Data	8	13	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x13.blb
+8x13f	brick8x13fData	8	13	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x13f.blb
+8x14	brick8x14Data	8	14	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x14.blb
+8x14f	brick8x14fData	8	14	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x14f.blb
+8x15	brick8x15Data	8	15	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x15.blb
+8x15f	brick8x15fData	8	15	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x15f.blb
+8x16	brick8x16Data	8	16	3	BRICK	1	base/data/bricks/bricks/8x16.blb
+8x16 Base	brick8x16bData	8	16	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x16b.blb
+8x16F	brick8x16fData	8	16	1	BRICK	1	base/data/bricks/flats/8x16F.blb
+8x2 Water	brick8x2WaterData	8	8	40	SPECIALBRICK	1	Brick_Large_Walls.zip/8x2 water.blb
+8x32F	brick8x32fData	2	30	1	BRICK	1	Brick_DemiansCBFix.zip/8x32f.blb
+8x3F	brick8x3fData	8	3	1	BRICK	1	Brick_DemiansCBFix.zip/8x3f.blb
+8x5F	brick8x5fData	8	5	1	BRICK	1	Brick_DemiansCBFix.zip/8x5f.blb
+8x7F	brick8x7fData	8	7	1	BRICK	1	Brick_DemiansCBFix.zip/8x7f.blb
+8x8	brick8x8Data	8	8	3	BRICK	1	base/data/bricks/bricks/8x8.blb
+8x8 Base	brick8x8bData	8	8	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x8b.blb
+8x8 Grill	brick8x8GrillData	8	8	1	SPECIAL	1	v19 Add-Ons/Brick_V15.zip/8x8grill.blb
+8x8F	brick8x8fData	8	8	1	BRICK	1	base/data/bricks/flats/8x8F.blb
+8x8F Arrow	brick8x8arrowData	8	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/8x8arrow.blb
+8x8F Glass Pane	brick8x8F_GlassPaneData	8	8	1	SPECIALBRICK	0	Brick_GlassPanes (v1).zip/8x8f_glasspane.blb
+8x8F Wedge	brick8x8FwedgeData	8	8	1	SPECIAL	1	Brick_Wedge (v5) (1).zip/8x8wedge.blb
+8x9	brick8x9Data	8	9	3	BRICK	1	Brick_GIANTBrickpackv2.zip/8x9.blb
+8x9f	brick8x9fData	8	9	1	BRICK	1	Brick_GIANTBrickpackv2.zip/8x9f.blb
+Antenna	brick1x1x5AntennaData	1	1	15	SPECIAL	0	Brick_1RandomPack.zip/1x1x5antenna.blb
+Apple	brickFood_Apple_Data	1	1	3	SPECIAL	0	Brick_Food.zip/apple.blb
+Bacon	brickFood_Bacon_Data	1	2	1	SPECIAL	0	Brick_Food.zip/bacon.blb
+Baguette	brickFood_Baguette_Data	1	3	2	SPECIAL	0	Brick_Food.zip/baguette.blb
+Banana	brickFood_Banana_Data	1	2	1	SPECIAL	0	Brick_Food.zip/banana.blb
+Banana Bundle	brickFood_BananaBundle_Data	2	1	3	SPECIAL	0	Brick_Food.zip/bananabundle.blb
+Bay Window	brick3x8x6BayWindowData	8	3	18	SPECIAL	1	Brick_Window.zip/3x8x6baywindow.blb
+Bell Pepper	brickFood_Bellpepper_Data	1	1	3	SPECIAL	0	Brick_Food.zip/bellpepper.blb
+Berries	brickFood_Berries_Data	1	1	1	SPECIAL	0	Brick_Food.zip/berries.blb
+Blockhead Hole	BrickBlockheadBot_HoleSpawnData	4	4	1	SPECIALBRICK	0	Bot_Blockhead.zip/4xspawn.blb
+Bottom Print 1x1F	brick1x1FBPrintData	1	1	1	SPECIAL	1	Brick_Print_Icons.zip/1x1fbprint.blb
+Bottom Print 2x2F	brick2x2FBPrintData	2	2	1	SPECIAL	1	Brick_Print_Icons.zip/2x2fbprint.blb
+Bread	brickFood_Bread_Data	2	3	3	SPECIAL	0	Brick_Food.zip/bread.blb
+Cabbage	brickFood_Cabbage_Data	2	2	3	SPECIAL	0	Brick_Food.zip/cabbage.blb
+Cabbage Plant	brickFood_CabbagePlant_Data	3	3	3	SPECIAL	0	Brick_Food.zip/cabbageplant.blb
+Carrot	brickFood_Carrot_Data	2	1	1	SPECIAL	0	Brick_Food.zip/carrot.blb
+Carrot Bundle	brickFood_CarrotBundle_Data	2	1	2	SPECIAL	0	Brick_Food.zip/carrotbundle.blb
+Carrot Bundle Planted	brickFood_CarrotBundlePlanted_Data	1	1	3	SPECIAL	0	Brick_Food.zip/carrotbundleplanted.blb
+Carrot Planted	brickFood_CarrotPlanted_Data	1	1	3	SPECIAL	0	Brick_Food.zip/carrotplanted.blb
+Castle Wall	brick3x1x7WallData	3	1	18	SPECIAL	1	base/data/bricks/special/3x1x7wall.blb
+Checkpoint	brickCheckpointData	3	3	15	SPECIAL	0	v19 Add-Ons/Brick_Checkpoint.zip/checkpoint.blb
+Cheese Quarter	brickFood_CheeseQuarter_Data	1	1	3	SPECIAL	0	Brick_Food.zip/cheesequarter.blb
+Cheese Slice	brickFood_CheeseSlice_Data	1	1	2	SPECIAL	0	Brick_Food.zip/cheeseslice.blb
+Cheese Wheel	brickFood_CheeseWheel_Data	2	2	3	SPECIAL	0	Brick_Food.zip/cheesewheel.blb
+Christmas Tree	brickChristmasTreeData	6	6	22	SPECIAL	0	Brick_Christmas_Tree.zip/christmastree.blb
+Coconut	brickFood_Coconut_Data	1	2	3	SPECIAL	0	Brick_Food.zip/coconut.blb
+Coffin	brickCoffinDownData	5	7	8	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/coffin_down.blb
+Coffin Standing	brickCoffinOpenData	5	3	18	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/coffin_open.blb
+ConveyorBelt	brickzoneConveyorBeltData	4	4	1	SPECIAL	0	Brick_Zones.zip/conveyorbelt.blb
+Corn	brickFood_Corn_Data	2	1	2	SPECIAL	0	Brick_Food.zip/corn.blb
+Corn Plant	brickFood_CornPlant_Data	4	4	1	SPECIAL	0	Brick_Food.zip/cornplant.blb
+Dead Tree	TreeDeadBrickData	10	10	57	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/dead.blb
+Detailed Pine Jitter Top	brickDetailedPineTopJitterData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/detailedpinetopjitter.blb
+Detailed Pine Smooth Top	brickDetailedPineTopSmoothData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/detailedpinetopsmooth.blb
+Detailed Pine Top	brickDetailedPineTopData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/detailedpinetop.blb
+Detailed Pine Trunk	brickDetailedPineTrunkData	2	2	40	SPECIAL	0	Brick_LLSylvanorTrees.zip/detailedpinetrunk.blb
+Detailed Pine Trunk Taller	brickDetailedPineTrunkTallerData	2	2	60	SPECIAL	0	Brick_LLSylvanorTrees.zip/detailedpinetrunktaller.blb
+Dog-Ear Top	BrickbasictopperData	1	1	1	SPECIAL	0	Brick_PrivacyFence.zip/basictopper.blb
+Drumbell	brickFood_Drumbell_Data	1	2	2	SPECIAL	0	Brick_Food.zip/drumbell.blb
+Force Gate	brickzoneForceGateData	1	4	15	SPECIAL	1	Brick_Zones.zip/forcegate.blb
+Generic Plant	brickFood_GenericPlant_Data	1	1	1	SPECIAL	0	Brick_Food.zip/plant.blb
+Glassiest Door	brickDoorGlassCWData	4	1	18	SPECIALBRICK	1	Brick_Doors (BL v21 r1865).zip/door_glass_closedcw.blb
+Gothic Top	BrickgothictopperData	1	1	3	SPECIAL	0	Brick_PrivacyFence.zip/gothictopper.blb
+Grass Patch	brickGrass16Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/grass.blb
+Gravestone	brickGraveStoneData	2	4	10	SPECIAL	0	Brick_Halloween (BL v21 r1865).zip/gravestone.blb
+Horse Hole	BrickHorseBot_HoleSpawnData	6	6	1	SPECIALBRICK	0	Bot_Horse.zip/6xspawn.blb
+House Door	brickDoorHouseOpenCWData	4	7	18	SPECIALBRICK	1	Brick_Doors (BL v21 r1865).zip/door_house_opencw.blb
+Jail Door	brickDoorJailCWData	4	1	18	SPECIALBRICK	1	Brick_Doors (BL v21 r1865).zip/door_jail_closed.blb
+Large Dead Tree	TreeDeadLargeBrickData	15	15	85	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/deadlarge.blb
+Large Palm Tree	TreePalmLargeBrickData	6	6	118	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/palmlarge.blb
+Large Pine Tree	TreePineLargeBrickData	5	5	192	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/pinelarge.blb
+Lemon	brickFood_Lemon_Data	1	1	2	SPECIAL	0	Brick_Food.zip/lemon.blb
+Maple Tree	TreeMapleBrickData	5	5	57	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/maple.blb
+Music Brick	brickMusicData	1	1	3	SPECIAL	1	base/data/bricks/special/1x1music.blb
+No Lines 1x1	brick1x1NoLineData	1	1	3	SPECIAL	1	Brick_Print_Icons.zip/1x1-nolines.blb
+Oak Top	brickOakTopData	3	3	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/oaktop.blb
+Oak Top 2	brickOakTop2Data	3	3	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/oaktop2.blb
+Oak Tree	TreeOakBrickData	9	9	69	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/oak.blb
+Oak Trunk	brickOakTrunkData	3	3	46	SPECIAL	0	Brick_LLSylvanorTrees.zip/oaktrunk.blb
+Onion	brickFood_Onion_Data	1	1	3	SPECIAL	0	Brick_Food.zip/onion.blb
+Orange	brickFood_Orange_Data	1	1	3	SPECIAL	0	Brick_Food.zip/orange.blb
+Palm Top	brickPalmTopData	1	1	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/palmtop.blb
+Palm Top Lush	brickPalmTopLushData	1	1	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/palmtoplush.blb
+Palm Tree	TreePalmBrickData	5	5	71	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/palm.blb
+Palm Trunk	brickPalmTrunkData	2	2	30	SPECIAL	1	Brick_LLSylvanorTrees.zip/palmtrunk.blb
+Palm Trunk Tall	brickPalmTrunkTallData	4	4	45	SPECIAL	1	Brick_LLSylvanorTrees.zip/palmtrunktall.blb
+Palm Trunk Tallest	brickPalmTrunkTallestData	4	4	60	SPECIAL	1	Brick_LLSylvanorTrees.zip/palmtrunktallest.blb
+Pear	brickFood_Pear_Data	1	1	3	SPECIAL	0	Brick_Food.zip/pear.blb
+Pine Tree	brickPineTreeData	6	6	22	SPECIAL	0	base/data/bricks/special/pineTree.blb
+Pine_Tree	TreePineBrickData	5	5	84	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/pine.blb
+Pineapple	brickFood_Pineapple_Data	2	2	9	SPECIAL	0	Brick_Food.zip/pineapple.blb
+Plain Door	brickDoorPlainCWData	4	1	18	SPECIALBRICK	1	Brick_Doors (BL v21 r1865).zip/door_plain_closed.blb
+Poster 8x	brickPosterData	1	8	20	SPECIALBRICK	0	Brick_Poster_8x.zip/poster 8x.blb
+Potatos	brickFood_PotatoBundle_Data	1	1	2	SPECIAL	0	Brick_Food.zip/potatobundle.blb
+Pumpkin	brickPumpkinBaseData	3	3	5	SPECIAL	0	Brick_Halloween (BL v21 r1865).zip/pumpkin_base.blb
+Pumpkin_Ascii	brickPumpkinAsciiData	3	3	5	SPECIAL	0	Brick_Halloween (BL v21 r1865).zip/pumpkin_ascii.blb
+Pumpkin_Face	brickPumpkinFaceData	3	3	5	SPECIAL	0	Brick_Halloween (BL v21 r1865).zip/pumpkin_face.blb
+Pumpkin_Scared	brickPumpkinScaredData	3	3	5	SPECIAL	0	Brick_Halloween (BL v21 r1865).zip/pumpkin_scared.blb
+Ribs	brickFood_Ribs_Data	2	3	2	SPECIAL	0	Brick_Food.zip/ribs.blb
+Sea Grass	brickseagrassData	1	5	15	SPECIAL	0	Brick_Plant.zip/seagrass.blb
+Sea Grass Inverted	brickseagrassInvData	1	5	15	SPECIAL	0	Brick_Plant.zip/seagrassinv.blb
+Shark Hole	BrickSharkBot_HoleSpawnData	8	8	1	SPECIALBRICK	0	Bot_Shark.zip/8xspawn.blb
+Skull	brickSkullData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull.blb
+Skull Angry	brickSkullAngryData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_angry.blb
+Skull Angry Open	brickSkullAngryOpenData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_angry_open.blb
+Skull Cool	brickSkullCoolData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_cool.blb
+Skull Cool Open	brickSkullCoolOpenData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_cool_open.blb
+Skull Murray	brickSkullMurrayData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_murray.blb
+Skull Murray Open	brickSkullMurrayOpenData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_murray_open.blb
+Skull Open	brickSkullOpenData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_open.blb
+Skull Sad	brickSkullSadData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_sad.blb
+Skull Sad Open	brickSkullSadOpenData	1	1	2	SPECIALBRICK	0	Brick_Halloween (BL v21 r1865).zip/skull_sad_open.blb
+Spawn Point	brickSpawnPointData	3	3	15	SPECIAL	0	base/data/bricks/special/spawnPoint.blb
+Steak	brickFood_Steak_Data	1	2	1	SPECIAL	0	Brick_Food.zip/steak.blb
+Stockade Top	BrickstocktopperData	1	1	2	SPECIAL	0	Brick_PrivacyFence.zip/stocktopper.blb
+Streetbulb	brickModter2x4x1Streetbulbdata	2	4	1	SPECIAL	0	Brick_ModTer_siba.zip/streetbulb.blb
+Streetlight	brickModter2x26x46Streetlightdata	2	26	46	SPECIAL	0	Brick_ModTer_siba.zip/streetlight.blb
+Streetlight Double	brickModter2x26x46StreetlightDoubledata	2	26	46	SPECIAL	0	Brick_ModTer_siba.zip/streetlightdouble.blb
+Stump	TreeStumpBrickData	4	4	7	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/stump.blb
+Teledoor	brickTeledoorData	1	4	19	SPECIALBRICK	0	Brick_Teledoor.zip/teledoor.blb
+Tomato	brickFood_Tomato_Data	1	1	2	SPECIAL	0	Brick_Food.zip/tomato.blb
+Treasure Chest	brickTreasureChestData	4	2	5	SPECIALBRICK	0	Brick_Treasure_Chest.zip/chest.blb
+Tree Base 1	brickTree1Data	2	2	25	SPECIAL	0	Brick_LLSylvanorTrees.zip/tree1.blb
+Tree Base 2	brickTree2Data	2	2	47	SPECIAL	0	Brick_LLSylvanorTrees.zip/tree2.blb
+Tree Base 3	brickTree3Data	2	2	12	SPECIAL	0	Brick_LLSylvanorTrees.zip/tree3.blb
+Tree Classic	brickTreeTop17Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop7.blb
+Tree Grouped	brickTreeTop13aData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop3a.blb
+Tree Grouped Wedge	brickTreeTop13bData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop3b.blb
+Tree Marshmallow	brickTreeTop11Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop1.blb
+Tree Pine	brickTreeTop12Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop2.blb
+Tree Simple	brickTreeTop14Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop4.blb
+Tree Simple Fat	brickTreeTop14FatData	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop4fat.blb
+Tree Trapezoidal	brickTreeTop15Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop5.blb
+Tree Wedge	brickTreeTop16Data	2	2	1	SPECIAL	0	Brick_LLSylvanorTrees.zip/treetop6.blb
+Vehicle Spawn	brickVehicleSpawnData	8	8	1	SPECIAL	0	base/data/bricks/special/vehicleSpawn.blb
+Vert Thick Pole Corner	brickVertThickPoleCornerData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolecorner.blb
+Vert Thick Pole Corner Down	brickVertThickPoleCornerDownData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpolecornerdown.blb
+Vert Thick Pole Corner Top	brickVertThickPoleCorner2Data	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolecornertop.blb
+Vert Thick Pole Corner Up	brickVertThickPoleCornerUpData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpolecornervert.blb
+Vert Thick Pole T Down	brickVertThickPoleTDownData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletdown.blb
+Vert Thick Pole T Flat	brickVertThickPoleTFlatData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletflat.blb
+Vert Thick Pole T Flat Top	brickVertThickPoleTFlattopData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletflattop.blb
+Vert Thick Pole T Side	brickVertThickPoleTFlattop2Data	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletflattop2.blb
+Vert Thick Pole T Up	brickVertThickPoleTUpData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletup.blb
+Vert Thick Pole T X	brickVertThickPoleTXData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/vertthickpoletx.blb
+Vert Thick Pole X	brickVertThickPoleXData	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolex.blb
+Vert Thick Pole X Top	brickVertThickPoleX2Data	1	1	2	SPECIAL	0	Brick_ThickPolesPlus.zip/thickpolex2.blb
+Willow Tree	TreeWillowBrickData	9	9	63	SPECIALBRICK	0	Brick_DetailTrees (v2).zip/willow.blb
+Window Door	brickDoorHouseWindowCWData	4	1	18	SPECIALBRICK	1	Brick_Doors (BL v21 r1865).zip/door_housewindow_closed.blb
+Wire Fence	Wirefence3Data	1	6	15	SPECIAL	0	Brick_WireFence.zip/wirefence.blb
+Wire Fence Footless	Wirefence2Data	1	6	15	SPECIAL	0	Brick_WireFence.zip/wirefence2.blb
+Wire Fence Sign Large	WirefenceSign1Data	1	6	15	SPECIAL	0	Brick_WireFence.zip/wirefencesign1.blb
+Wire Fence Sign Small	WirefenceSign2Data	1	6	15	SPECIAL	0	Brick_WireFence.zip/wirefencesign2.blb
+Zombie Hole	BrickZombie_HoleSpawnData	4	4	1	SPECIALBRICK	0	Bot_Zombie.zip/4xspawn.blb

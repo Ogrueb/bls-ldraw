@@ -1,0 +1,435 @@
+target	part	way	brick	outcome	q	r	dx	dy	dz	mismatch
+rebuilt	11213	up	6x6F	approx	0	0	0	0	0	0.111
+rebuilt	1126	up	1x2F	approx	1	0	0	0	0	0.100
+rebuilt	11833	up	4x4F	approx	0	0	0	0	0	0.180
+rebuilt	14719	up	2x2F	approx	0	0	0	0	0	0.129
+rebuilt	15535	up	2x2F Round	approx	0	0	0	0	0	0.093
+rebuilt	1745	up	1x2F	approx	1	0	0	0	0	0.113
+rebuilt	1748	up	1x2F	approx	1	0	0	0	0	0.163
+rebuilt	1751	up	4x4F	twin	0	0	0	0	0	0.050
+rebuilt	18759	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+rebuilt	18759	up	1x3	approx	0	0	0	0	0	0.191
+rebuilt	22385	up	2x3F	approx	0	0	0	0	0	0.145
+rebuilt	22886	up	-72° Ramp 1x	approx	1	0	0	0	0	0.141
+rebuilt	2341	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+rebuilt	2341	up	1x3	approx	0	0	0	0	0	0.214
+rebuilt	23969	up	1x2	approx	1	0	0	0	0	0.225
+rebuilt	2412a	up	1x2F	twin	1	0	0	0	0	0.050
+rebuilt	2412b	up	1x2F	twin	1	0	0	0	0	0.050
+rebuilt	2420	up	2x2F	approx	0	0	0	0	0	0.083
+rebuilt	24246	up	1x1F	approx	0	0	0	0	0	0.100
+rebuilt	2431	up	1x4F	twin	1	0	0	0	0	0.050
+rebuilt	25269	up	1x1F Round	approx	0	0	0	0	0	0.147
+rebuilt	2639	up	4x4F	approx	0	0	0	0	0	0.083
+rebuilt	2654a	down	2x2 Disc	approx	0	5	0	0	0	0.248
+rebuilt	26603	up	2x3F	twin	1	0	0	0	0	0.050
+rebuilt	27263	up	2x2F	approx	0	0	0	0	0	0.160
+rebuilt	27925	up	2x2F Round	approx	0	0	0	0	0	0.162
+rebuilt	27cc01	down	45° Ramp 1x	approx	1	5	0	0	0	0.195
+rebuilt	30077	up	1x6x2 Arch Up	approx	1	0	0	0	0	0.250
+rebuilt	3038	up	2x3	approx	1	0	0	0	0	0.139
+rebuilt	3049a	up	45° Crest 2x	approx	3	0	0	0	0	0.189
+rebuilt	3049b	up	45° Crest 2x	approx	1	0	0	0	0	0.210
+rebuilt	3049c	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+rebuilt	3049d	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+rebuilt	30503	up	4x4F	approx	0	0	0	0	0	0.086
+rebuilt	30565	up	4x4F	approx	0	0	0	0	0	0.115
+rebuilt	3068a	up	2x2F	twin	0	0	0	0	0	0.050
+rebuilt	3068b	up	2x2F	twin	0	0	0	0	0	0.050
+rebuilt	3069a	up	1x2F	twin	1	0	0	0	0	0.050
+rebuilt	3069b	up	1x2F	twin	1	0	0	0	0	0.050
+rebuilt	3070a	up	1x1F	twin	0	0	0	0	0	0.050
+rebuilt	3070b	up	1x1F	twin	0	0	0	0	0	0.050
+rebuilt	32627	up	4x4F	approx	0	0	0	0	0	0.111
+rebuilt	3386	up	Skull Open	approx	0	0	0	0	0	0.145
+rebuilt	3396	up	2x2F	approx	0	0	0	0	0	0.144
+rebuilt	34732	up	Glassiest Door	approx	0	0	0	0	0	0.112
+rebuilt	35044	up	4x4F	approx	0	0	0	0	0	0.139
+rebuilt	35464	up	Skull Open	approx	0	0	0	0	0	0.232
+rebuilt	3567	up	2x2F Round	approx	0	0	0	0	0	0.087
+rebuilt	3688	up	2x2x2 Cone	approx	0	0	0	0	0	0.172
+rebuilt	37352	up	1x2	approx	1	0	0	0	0	0.167
+rebuilt	3942a	up	2x2x2 Cone	approx	0	0	0	0	0	0.099
+rebuilt	3942b	up	2x2x2 Cone	approx	0	0	0	0	0	0.095
+rebuilt	4045b	up	1x4	approx	1	0	0	0	0	0.231
+rebuilt	4070	up	1x1	approx	0	0	0	0	0	0.080
+rebuilt	4132	up	2x4x3	approx	1	0	0	0	0	0.189
+rebuilt	4161	down	-25° Ramp Corner	approx	0	5	0	0	0	0.210
+rebuilt	4161	up	25° Ramp Corner	approx	1	0	0	0	0	0.146
+rebuilt	4162	up	1x8F	twin	1	0	0	0	0	0.050
+rebuilt	42022	up	1x6	approx	0	0	0	0	0	0.123
+rebuilt	42023	up	1x6	approx	0	0	0	0	0	0.155
+rebuilt	42862	up	25° Ramp Corner	approx	1	0	0	0	0	0.214
+rebuilt	44126	up	2x6	approx	0	0	0	0	0	0.123
+rebuilt	4445	up	2x8	approx	1	0	0	0	0	0.139
+rebuilt	44675	up	45° Ramp 2x	approx	2	0	0	0	0	0.117
+rebuilt	4588	up	2x2 Round	approx	0	0	0	0	0	0.205
+rebuilt	4730	up	2x3	approx	3	0	0	0	0	0.125
+rebuilt	48165	up	25° Ramp Corner	approx	2	0	0	0	0	0.214
+rebuilt	4861	up	25° Ramp 4x	approx	2	0	0	0	0.01	0.189
+rebuilt	48995	up	2x3F	approx	0	0	0	0	0	0.114
+rebuilt	49307	up	Skull Open	twin	0	0	0	0	0	0.042
+rebuilt	50950	up	25° Ramp 1x	approx	2	0	0	0	0	0.167
+rebuilt	5103	up	1x4x2 Bars	approx	1	0	0	0	0	0.225
+rebuilt	5846	up	45° Crest Corner	approx	3	0	0	0	0	0.167
+rebuilt	5848	up	1x1 Cone	approx	3	0	0	0	0	0.219
+rebuilt	5849	up	1x4	approx	1	0	0	0	0	0.167
+rebuilt	5924	up	2x2 Round	approx	1	0	0	0	0	0.209
+rebuilt	6003	up	6x6F	approx	0	0	0	0	0	0.076
+rebuilt	60474	up	4x4F	approx	0	0	0	0	0	0.102
+rebuilt	6160c01	up	Glassiest Door	twin	0	0	0	0	0	0.003
+rebuilt	6160c02	up	Glassiest Door	twin	0	0	0	0	0	0.003
+rebuilt	6160c03	up	Glassiest Door	twin	0	0	0	0	0	0.003
+rebuilt	6160c04	up	Glassiest Door	twin	0	0	0	0	0	0.003
+rebuilt	6192a	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+rebuilt	6192b	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+rebuilt	6231	up	1x1 Cone	approx	0	0	0	0	0	0.167
+rebuilt	6232	up	2x3	approx	1	0	0	0	0	0.128
+rebuilt	63864	up	1x3F	twin	1	0	0	0	0	0.050
+rebuilt	64225	up	25° Ramp 4x	approx	2	0	0	0	0	0.218
+rebuilt	6564	up	2x3	approx	2	0	0	0	0	0.075
+rebuilt	6565	up	2x3	approx	0	0	0	0	0	0.076
+rebuilt	6636	up	1x6F	twin	1	0	0	0	0	0.050
+rebuilt	66857	up	2x4F	approx	0	0	0	0	0	0.113
+rebuilt	69729	up	2x6F	twin	1	0	0	0	0	0.050
+rebuilt	70681	up	25° Ramp 1x	approx	2	0	0	0	0	0.155
+rebuilt	7126	up	1x1	approx	0	0	0	0	0	0.167
+rebuilt	7134	up	1x2	approx	1	0	0	0	0	0.167
+rebuilt	7212	up	6x6F	approx	0	0	0	0	0	0.170
+rebuilt	7534	up	1x2	approx	3	0	0	0	0	0.152
+rebuilt	7652	side	2x4x5	approx	0	3	0	0	0	0.114
+rebuilt	7818	up	Skull Open	twin	1	0	0	0	0	0.062
+rebuilt	7836	up	2x2F Round	approx	0	0	0	0	0	0.162
+rebuilt	792c01	up	2x3	approx	0	0	0	0	0	0.135
+rebuilt	792c02	up	2x3	approx	0	0	0	0	0	0.134
+rebuilt	79491	up	2x2F Round	approx	0	0	0	0	0	0.114
+rebuilt	86996	up	Skull Open	twin	0	0	0	0	0	0.053
+rebuilt	87079	up	2x4F	twin	1	0	0	0	0	0.050
+rebuilt	93095	up	1x2	approx	1	0	0	0	0	0.225
+rebuilt	96910	up	1x2F	twin	1	0	0	0	0	0.050
+rebuilt	98100	down	-45° Ramp 2x	approx	0	5	0	0	0	0.237
+rebuilt	98138	up	1x1F	approx	0	0	0	0	0	0.100
+rebuilt	u9251	up	2x2F	approx	0	0	0	0	0	0.096
+v19	11213	up	6x6F	approx	0	0	0	0	0	0.111
+v19	1126	up	1x2F	approx	1	0	0	0	0	0.100
+v19	11833	up	4x4F	approx	0	0	0	0	0	0.180
+v19	14719	up	2x2F	approx	0	0	0	0	0	0.129
+v19	15535	up	2x2F Round	approx	0	0	0	0	0	0.093
+v19	1745	up	1x2F	approx	1	0	0	0	0	0.113
+v19	1748	up	1x2F	approx	1	0	0	0	0	0.163
+v19	1751	up	4x4F	twin	0	0	0	0	0	0.050
+v19	18759	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v19	18759	up	1x3	approx	0	0	0	0	0	0.191
+v19	22385	up	2x3F	approx	0	0	0	0	0	0.145
+v19	22886	up	-72° Ramp 1x	approx	1	0	0	0	0	0.141
+v19	2341	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v19	2341	up	1x3	approx	0	0	0	0	0	0.214
+v19	23969	up	1x2	approx	1	0	0	0	0	0.225
+v19	2412a	up	1x2F	twin	1	0	0	0	0	0.050
+v19	2412b	up	1x2F	twin	1	0	0	0	0	0.050
+v19	2420	up	2x2F	approx	0	0	0	0	0	0.083
+v19	24246	up	1x1F	approx	0	0	0	0	0	0.100
+v19	2431	up	1x4F	twin	1	0	0	0	0	0.050
+v19	25269	up	1x1F Round	approx	0	0	0	0	0	0.147
+v19	2639	up	4x4F	approx	0	0	0	0	0	0.083
+v19	2654a	down	2x2 Disc	approx	0	5	0	0	0	0.248
+v19	26603	up	2x3F	twin	1	0	0	0	0	0.050
+v19	27263	up	2x2F	approx	0	0	0	0	0	0.160
+v19	27925	up	2x2F Round	approx	0	0	0	0	0	0.162
+v19	27cc01	down	45° Ramp 1x	approx	1	5	0	0	0	0.195
+v19	30077	up	1x6x2 Arch Up	approx	1	0	0	0	0	0.250
+v19	3038	up	2x3	approx	1	0	0	0	0	0.139
+v19	3049a	up	45° Crest 2x	approx	3	0	0	0	0	0.189
+v19	3049b	up	45° Crest 2x	approx	1	0	0	0	0	0.210
+v19	3049c	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v19	3049d	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v19	30503	up	4x4F	approx	0	0	0	0	0	0.086
+v19	30565	up	4x4F	approx	0	0	0	0	0	0.115
+v19	3068a	up	2x2F	twin	0	0	0	0	0	0.050
+v19	3068b	up	2x2F	twin	0	0	0	0	0	0.050
+v19	3069a	up	1x2F	twin	1	0	0	0	0	0.050
+v19	3069b	up	1x2F	twin	1	0	0	0	0	0.050
+v19	3070a	up	1x1F	twin	0	0	0	0	0	0.050
+v19	3070b	up	1x1F	twin	0	0	0	0	0	0.050
+v19	32627	up	4x4F	approx	0	0	0	0	0	0.111
+v19	3396	up	2x2F	approx	0	0	0	0	0	0.144
+v19	35044	up	4x4F	approx	0	0	0	0	0	0.139
+v19	3567	up	2x2F Round	approx	0	0	0	0	0	0.087
+v19	3688	up	2x2x2 Cone	approx	0	0	0	0	0	0.172
+v19	37352	up	1x2	approx	1	0	0	0	0	0.167
+v19	3942a	up	2x2x2 Cone	approx	0	0	0	0	0	0.099
+v19	3942b	up	2x2x2 Cone	approx	0	0	0	0	0	0.095
+v19	4045b	up	1x4	approx	1	0	0	0	0	0.231
+v19	4070	up	1x1	approx	0	0	0	0	0	0.080
+v19	4132	up	2x4x3	approx	1	0	0	0	0	0.189
+v19	4161	down	-25° Ramp Corner	approx	0	5	0	0	0	0.210
+v19	4161	up	25° Ramp Corner	approx	1	0	0	0	0	0.146
+v19	4162	up	1x8F	twin	1	0	0	0	0	0.050
+v19	42022	up	1x6	approx	0	0	0	0	0	0.123
+v19	42023	up	1x6	approx	0	0	0	0	0	0.155
+v19	42862	up	25° Ramp Corner	approx	1	0	0	0	0	0.214
+v19	44126	up	2x6	approx	0	0	0	0	0	0.123
+v19	4445	up	2x8	approx	1	0	0	0	0	0.139
+v19	44675	up	45° Ramp 2x	approx	2	0	0	0	0	0.117
+v19	4588	up	2x2 Round	approx	0	0	0	0	0	0.205
+v19	4730	up	2x3	approx	3	0	0	0	0	0.125
+v19	48165	up	25° Ramp Corner	approx	2	0	0	0	0	0.214
+v19	4861	up	25° Ramp 4x	approx	2	0	0	0	0.01	0.189
+v19	48995	up	2x3F	approx	0	0	0	0	0	0.114
+v19	50950	up	25° Ramp 1x	approx	2	0	0	0	0	0.167
+v19	5103	up	1x4x2 Bars	approx	1	0	0	0	0	0.225
+v19	5846	up	45° Crest Corner	approx	3	0	0	0	0	0.167
+v19	5848	up	1x1 Cone	approx	3	0	0	0	0	0.219
+v19	5849	up	1x4	approx	1	0	0	0	0	0.167
+v19	5924	up	2x2 Round	approx	1	0	0	0	0	0.209
+v19	6003	up	6x6F	approx	0	0	0	0	0	0.076
+v19	60474	up	4x4F	approx	0	0	0	0	0	0.102
+v19	6192a	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v19	6192b	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v19	6231	up	1x1 Cone	approx	0	0	0	0	0	0.167
+v19	6232	up	2x3	approx	1	0	0	0	0	0.128
+v19	63864	up	1x3F	twin	1	0	0	0	0	0.050
+v19	64225	up	25° Ramp 4x	approx	2	0	0	0	0	0.218
+v19	6564	up	2x3	approx	2	0	0	0	0	0.075
+v19	6565	up	2x3	approx	0	0	0	0	0	0.076
+v19	6636	up	1x6F	twin	1	0	0	0	0	0.050
+v19	66857	up	2x4F	approx	0	0	0	0	0	0.113
+v19	69729	up	2x6F	twin	1	0	0	0	0	0.050
+v19	70681	up	25° Ramp 1x	approx	2	0	0	0	0	0.155
+v19	7126	up	1x1	approx	0	0	0	0	0	0.167
+v19	7134	up	1x2	approx	1	0	0	0	0	0.167
+v19	7212	up	6x6F	approx	0	0	0	0	0	0.170
+v19	7534	up	1x2	approx	3	0	0	0	0	0.152
+v19	7652	side	2x4x5	approx	0	3	0	0	0	0.114
+v19	7836	up	2x2F Round	approx	0	0	0	0	0	0.162
+v19	792c01	up	2x3	approx	0	0	0	0	0	0.135
+v19	792c02	up	2x3	approx	0	0	0	0	0	0.134
+v19	79491	up	2x2F Round	approx	0	0	0	0	0	0.114
+v19	87079	up	2x4F	twin	1	0	0	0	0	0.050
+v19	93095	up	1x2	approx	1	0	0	0	0	0.225
+v19	96910	up	1x2F	twin	1	0	0	0	0	0.050
+v19	98100	down	-45° Ramp 2x	approx	0	5	0	0	0	0.237
+v19	98138	up	1x1F	approx	0	0	0	0	0	0.100
+v19	u9251	up	2x2F	approx	0	0	0	0	0	0.096
+v20	11213	up	6x6F	approx	0	0	0	0	0	0.111
+v20	1126	up	1x2F	approx	1	0	0	0	0	0.100
+v20	11833	up	4x4F	approx	0	0	0	0	0	0.180
+v20	14719	up	2x2F	approx	0	0	0	0	0	0.129
+v20	15535	up	2x2F Round	approx	0	0	0	0	0	0.093
+v20	1745	up	1x2F	approx	1	0	0	0	0	0.113
+v20	1748	up	1x2F	approx	1	0	0	0	0	0.163
+v20	1751	up	4x4F	twin	0	0	0	0	0	0.050
+v20	18759	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v20	18759	up	1x3	approx	0	0	0	0	0	0.191
+v20	22385	up	2x3F	approx	0	0	0	0	0	0.145
+v20	22886	up	-72° Ramp 1x	approx	1	0	0	0	0	0.141
+v20	2341	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v20	2341	up	1x3	approx	0	0	0	0	0	0.214
+v20	23969	up	1x2	approx	1	0	0	0	0	0.225
+v20	2412a	up	1x2F	twin	1	0	0	0	0	0.050
+v20	2412b	up	1x2F	twin	1	0	0	0	0	0.050
+v20	2420	up	2x2F	approx	0	0	0	0	0	0.083
+v20	24246	up	1x1F	approx	0	0	0	0	0	0.100
+v20	2431	up	1x4F	twin	1	0	0	0	0	0.050
+v20	25269	up	1x1F Round	approx	0	0	0	0	0	0.147
+v20	2639	up	4x4F	approx	0	0	0	0	0	0.083
+v20	2654a	down	2x2 Disc	approx	0	5	0	0	0	0.248
+v20	26603	up	2x3F	twin	1	0	0	0	0	0.050
+v20	27263	up	2x2F	approx	0	0	0	0	0	0.160
+v20	27925	up	2x2F Round	approx	0	0	0	0	0	0.162
+v20	27cc01	down	45° Ramp 1x	approx	1	5	0	0	0	0.195
+v20	30077	up	1x6x2 Arch Up	approx	1	0	0	0	0	0.250
+v20	3038	up	2x3	approx	1	0	0	0	0	0.139
+v20	3049a	up	45° Crest 2x	approx	3	0	0	0	0	0.189
+v20	3049b	up	45° Crest 2x	approx	1	0	0	0	0	0.210
+v20	3049c	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v20	3049d	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v20	30503	up	4x4F	approx	0	0	0	0	0	0.086
+v20	30565	up	4x4F	approx	0	0	0	0	0	0.115
+v20	3068a	up	2x2F	twin	0	0	0	0	0	0.050
+v20	3068b	up	2x2F	twin	0	0	0	0	0	0.050
+v20	3069a	up	1x2F	twin	1	0	0	0	0	0.050
+v20	3069b	up	1x2F	twin	1	0	0	0	0	0.050
+v20	3070a	up	1x1F	twin	0	0	0	0	0	0.050
+v20	3070b	up	1x1F	twin	0	0	0	0	0	0.050
+v20	32627	up	4x4F	approx	0	0	0	0	0	0.111
+v20	3386	up	Skull Open	approx	0	0	0	0	0	0.145
+v20	3396	up	2x2F	approx	0	0	0	0	0	0.144
+v20	34732	up	Glassiest Door	approx	0	0	0	0	0	0.112
+v20	35044	up	4x4F	approx	0	0	0	0	0	0.139
+v20	35464	up	Skull Open	approx	0	0	0	0	0	0.232
+v20	3567	up	2x2F Round	approx	0	0	0	0	0	0.087
+v20	3688	up	2x2x2 Cone	approx	0	0	0	0	0	0.172
+v20	37352	up	1x2	approx	1	0	0	0	0	0.167
+v20	3942a	up	2x2x2 Cone	approx	0	0	0	0	0	0.099
+v20	3942b	up	2x2x2 Cone	approx	0	0	0	0	0	0.095
+v20	4045b	up	1x4	approx	1	0	0	0	0	0.231
+v20	4070	up	1x1	approx	0	0	0	0	0	0.080
+v20	4132	up	2x4x3	approx	1	0	0	0	0	0.189
+v20	4161	down	-25° Ramp Corner	approx	0	5	0	0	0	0.210
+v20	4161	up	25° Ramp Corner	approx	1	0	0	0	0	0.146
+v20	4162	up	1x8F	twin	1	0	0	0	0	0.050
+v20	42022	up	1x6	approx	0	0	0	0	0	0.123
+v20	42023	up	1x6	approx	0	0	0	0	0	0.155
+v20	42862	up	25° Ramp Corner	approx	1	0	0	0	0	0.214
+v20	44126	up	2x6	approx	0	0	0	0	0	0.123
+v20	4445	up	2x8	approx	1	0	0	0	0	0.139
+v20	44675	up	45° Ramp 2x	approx	2	0	0	0	0	0.117
+v20	4588	up	2x2 Round	approx	0	0	0	0	0	0.205
+v20	4730	up	2x3	approx	3	0	0	0	0	0.125
+v20	48165	up	25° Ramp Corner	approx	2	0	0	0	0	0.214
+v20	4861	up	25° Ramp 4x	approx	2	0	0	0	0.01	0.189
+v20	48995	up	2x3F	approx	0	0	0	0	0	0.114
+v20	49307	up	Skull Open	twin	0	0	0	0	0	0.042
+v20	50950	up	25° Ramp 1x	approx	2	0	0	0	0	0.167
+v20	5103	up	1x4x2 Bars	approx	1	0	0	0	0	0.225
+v20	5846	up	45° Crest Corner	approx	3	0	0	0	0	0.167
+v20	5848	up	1x1 Cone	approx	3	0	0	0	0	0.219
+v20	5849	up	1x4	approx	1	0	0	0	0	0.167
+v20	5924	up	2x2 Round	approx	1	0	0	0	0	0.209
+v20	6003	up	6x6F	approx	0	0	0	0	0	0.076
+v20	60474	up	4x4F	approx	0	0	0	0	0	0.102
+v20	6160c01	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v20	6160c02	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v20	6160c03	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v20	6160c04	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v20	6192a	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v20	6192b	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v20	6231	up	1x1 Cone	approx	0	0	0	0	0	0.167
+v20	6232	up	2x3	approx	1	0	0	0	0	0.128
+v20	63864	up	1x3F	twin	1	0	0	0	0	0.050
+v20	64225	up	25° Ramp 4x	approx	2	0	0	0	0	0.218
+v20	6564	up	2x3	approx	2	0	0	0	0	0.075
+v20	6565	up	2x3	approx	0	0	0	0	0	0.076
+v20	6636	up	1x6F	twin	1	0	0	0	0	0.050
+v20	66857	up	2x4F	approx	0	0	0	0	0	0.113
+v20	69729	up	2x6F	twin	1	0	0	0	0	0.050
+v20	70681	up	25° Ramp 1x	approx	2	0	0	0	0	0.155
+v20	7126	up	1x1	approx	0	0	0	0	0	0.167
+v20	7134	up	1x2	approx	1	0	0	0	0	0.167
+v20	7212	up	6x6F	approx	0	0	0	0	0	0.170
+v20	7534	up	1x2	approx	3	0	0	0	0	0.152
+v20	7652	side	2x4x5	approx	0	3	0	0	0	0.114
+v20	7818	up	Skull Open	twin	1	0	0	0	0	0.062
+v20	7836	up	2x2F Round	approx	0	0	0	0	0	0.162
+v20	792c01	up	2x3	approx	0	0	0	0	0	0.135
+v20	792c02	up	2x3	approx	0	0	0	0	0	0.134
+v20	79491	up	2x2F Round	approx	0	0	0	0	0	0.114
+v20	86996	up	Skull Open	twin	0	0	0	0	0	0.053
+v20	87079	up	2x4F	twin	1	0	0	0	0	0.050
+v20	93095	up	1x2	approx	1	0	0	0	0	0.225
+v20	96910	up	1x2F	twin	1	0	0	0	0	0.050
+v20	98100	down	-45° Ramp 2x	approx	0	5	0	0	0	0.237
+v20	98138	up	1x1F	approx	0	0	0	0	0	0.100
+v20	u9251	up	2x2F	approx	0	0	0	0	0	0.096
+v21	11213	up	6x6F	approx	0	0	0	0	0	0.111
+v21	1126	up	1x2F	approx	1	0	0	0	0	0.100
+v21	11833	up	4x4F	approx	0	0	0	0	0	0.180
+v21	14719	up	2x2F	approx	0	0	0	0	0	0.129
+v21	15535	up	2x2F Round	approx	0	0	0	0	0	0.093
+v21	1745	up	1x2F	approx	1	0	0	0	0	0.113
+v21	1748	up	1x2F	approx	1	0	0	0	0	0.163
+v21	1751	up	4x4F	twin	0	0	0	0	0	0.050
+v21	18759	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v21	18759	up	1x3	approx	0	0	0	0	0	0.191
+v21	22385	up	2x3F	approx	0	0	0	0	0	0.145
+v21	22886	up	-72° Ramp 1x	approx	1	0	0	0	0	0.141
+v21	2341	down	25° Ramp 1x	approx	0	5	0	0	0	0.221
+v21	2341	up	1x3	approx	0	0	0	0	0	0.214
+v21	23969	up	1x2	approx	1	0	0	0	0	0.225
+v21	2412a	up	1x2F	twin	1	0	0	0	0	0.050
+v21	2412b	up	1x2F	twin	1	0	0	0	0	0.050
+v21	2420	up	2x2F	approx	0	0	0	0	0	0.083
+v21	24246	up	1x1F	approx	0	0	0	0	0	0.100
+v21	2431	up	1x4F	twin	1	0	0	0	0	0.050
+v21	25269	up	1x1F Round	approx	0	0	0	0	0	0.147
+v21	2639	up	4x4F	approx	0	0	0	0	0	0.083
+v21	2654a	down	2x2 Disc	approx	0	5	0	0	0	0.248
+v21	26603	up	2x3F	twin	1	0	0	0	0	0.050
+v21	27263	up	2x2F	approx	0	0	0	0	0	0.160
+v21	27925	up	2x2F Round	approx	0	0	0	0	0	0.162
+v21	27cc01	down	45° Ramp 1x	approx	1	5	0	0	0	0.195
+v21	30077	up	1x6x2 Arch Up	approx	1	0	0	0	0	0.250
+v21	3038	up	2x3	approx	1	0	0	0	0	0.139
+v21	3049a	up	45° Crest 2x	approx	3	0	0	0	0	0.189
+v21	3049b	up	45° Crest 2x	approx	1	0	0	0	0	0.210
+v21	3049c	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v21	3049d	up	45° Crest 2x	approx	3	0	0	0	0	0.210
+v21	30503	up	4x4F	approx	0	0	0	0	0	0.086
+v21	30565	up	4x4F	approx	0	0	0	0	0	0.115
+v21	3068a	up	2x2F	twin	0	0	0	0	0	0.050
+v21	3068b	up	2x2F	twin	0	0	0	0	0	0.050
+v21	3069a	up	1x2F	twin	1	0	0	0	0	0.050
+v21	3069b	up	1x2F	twin	1	0	0	0	0	0.050
+v21	3070a	up	1x1F	twin	0	0	0	0	0	0.050
+v21	3070b	up	1x1F	twin	0	0	0	0	0	0.050
+v21	32627	up	4x4F	approx	0	0	0	0	0	0.111
+v21	3386	up	Skull Open	approx	0	0	0	0	0	0.145
+v21	3396	up	2x2F	approx	0	0	0	0	0	0.144
+v21	34732	up	Glassiest Door	approx	0	0	0	0	0	0.112
+v21	35044	up	4x4F	approx	0	0	0	0	0	0.139
+v21	35464	up	Skull Open	approx	0	0	0	0	0	0.232
+v21	3567	up	2x2F Round	approx	0	0	0	0	0	0.087
+v21	3688	up	2x2x2 Cone	approx	0	0	0	0	0	0.172
+v21	37352	up	1x2	approx	1	0	0	0	0	0.167
+v21	3942a	up	2x2x2 Cone	approx	0	0	0	0	0	0.099
+v21	3942b	up	2x2x2 Cone	approx	0	0	0	0	0	0.095
+v21	4045b	up	1x4	approx	1	0	0	0	0	0.231
+v21	4070	up	1x1	approx	0	0	0	0	0	0.080
+v21	4132	up	2x4x3	approx	1	0	0	0	0	0.189
+v21	4161	down	-25° Ramp Corner	approx	0	5	0	0	0	0.210
+v21	4161	up	25° Ramp Corner	approx	1	0	0	0	0	0.146
+v21	4162	up	1x8F	twin	1	0	0	0	0	0.050
+v21	42022	up	1x6	approx	0	0	0	0	0	0.123
+v21	42023	up	1x6	approx	0	0	0	0	0	0.155
+v21	42862	up	25° Ramp Corner	approx	1	0	0	0	0	0.214
+v21	44126	up	2x6	approx	0	0	0	0	0	0.123
+v21	4445	up	2x8	approx	1	0	0	0	0	0.139
+v21	44675	up	45° Ramp 2x	approx	2	0	0	0	0	0.117
+v21	4588	up	2x2 Round	approx	0	0	0	0	0	0.205
+v21	4730	up	2x3	approx	3	0	0	0	0	0.125
+v21	48165	up	25° Ramp Corner	approx	2	0	0	0	0	0.214
+v21	4861	up	25° Ramp 4x	approx	2	0	0	0	0.01	0.189
+v21	48995	up	2x3F	approx	0	0	0	0	0	0.114
+v21	49307	up	Skull Open	twin	0	0	0	0	0	0.042
+v21	50950	up	25° Ramp 1x	approx	2	0	0	0	0	0.167
+v21	5103	up	1x4x2 Bars	approx	1	0	0	0	0	0.225
+v21	5846	up	45° Crest Corner	approx	3	0	0	0	0	0.167
+v21	5848	up	1x1 Cone	approx	3	0	0	0	0	0.219
+v21	5849	up	1x4	approx	1	0	0	0	0	0.167
+v21	5924	up	2x2 Round	approx	1	0	0	0	0	0.209
+v21	6003	up	6x6F	approx	0	0	0	0	0	0.076
+v21	60474	up	4x4F	approx	0	0	0	0	0	0.102
+v21	6160c01	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v21	6160c02	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v21	6160c03	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v21	6160c04	up	Glassiest Door	twin	0	0	0	0	0	0.003
+v21	6192a	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v21	6192b	up	45° Crest 4x	approx	0	0	0	0	0	0.152
+v21	6231	up	1x1 Cone	approx	0	0	0	0	0	0.167
+v21	6232	up	2x3	approx	1	0	0	0	0	0.128
+v21	63864	up	1x3F	twin	1	0	0	0	0	0.050
+v21	64225	up	25° Ramp 4x	approx	2	0	0	0	0	0.218
+v21	6564	up	2x3	approx	2	0	0	0	0	0.075
+v21	6565	up	2x3	approx	0	0	0	0	0	0.076
+v21	6636	up	1x6F	twin	1	0	0	0	0	0.050
+v21	66857	up	2x4F	approx	0	0	0	0	0	0.113
+v21	69729	up	2x6F	twin	1	0	0	0	0	0.050
+v21	70681	up	25° Ramp 1x	approx	2	0	0	0	0	0.155
+v21	7126	up	1x1	approx	0	0	0	0	0	0.167
+v21	7134	up	1x2	approx	1	0	0	0	0	0.167
+v21	7212	up	6x6F	approx	0	0	0	0	0	0.170
+v21	7534	up	1x2	approx	3	0	0	0	0	0.152
+v21	7652	side	2x4x5	approx	0	3	0	0	0	0.114
+v21	7818	up	Skull Open	twin	1	0	0	0	0	0.062
+v21	7836	up	2x2F Round	approx	0	0	0	0	0	0.162
+v21	792c01	up	2x3	approx	0	0	0	0	0	0.135
+v21	792c02	up	2x3	approx	0	0	0	0	0	0.134
+v21	79491	up	2x2F Round	approx	0	0	0	0	0	0.114
+v21	86996	up	Skull Open	twin	0	0	0	0	0	0.053
+v21	87079	up	2x4F	twin	1	0	0	0	0	0.050
+v21	93095	up	1x2	approx	1	0	0	0	0	0.225
+v21	96910	up	1x2F	twin	1	0	0	0	0	0.050
+v21	98100	down	-45° Ramp 2x	approx	0	5	0	0	0	0.237
+v21	98138	up	1x1F	approx	0	0	0	0	0	0.100
+v21	u9251	up	2x2F	approx	0	0	0	0	0	0.096

@@ -1,0 +1,15 @@
+samples/hut.bls -> samples/hut.ldr: 28 LDraw parts
+
+twin               28  100.0%
+
+[buildability]  (report only: nothing was changed for it)
+  contacts between converted bricks            31
+  of those, LEGO stud-to-tube joins            31
+  contacts that are not a LEGO join             0
+  converted bricks                             28
+          28  held: a chain of joins to the ground
+           0  loose: no such chain, but standing on something that stands
+           0  unsupported: would fall
+             0  already unsupported in the save
+             0  their support was dropped or hidden
+             0  hung from a contact that is not a LEGO join, in 0 groups

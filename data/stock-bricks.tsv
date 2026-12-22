@@ -1,0 +1,428 @@
+uiName	v19	v20	v21	rebuilt
+-25° Ramp 1x	1	1	1	1
+-25° Ramp 2x	1	1	1	1
+-25° Ramp Corner	1	1	1	1
+-45° Ramp 1x	1	1	1	1
+-45° Ramp 2x	1	1	1	1
+-45° Ramp 2x Print	1	1	1	1
+-45° Ramp Corner	1	1	1	1
+-72° Ramp 1x	1	1	1	1
+-72° Ramp 2x	1	1	1	1
+-72° Ramp Corner	1	1	1	1
+-80° Ramp 1x	1	1	1	1
+-80° Ramp 2x	1	1	1	1
+-80° Ramp Corner	1	1	1	1
+10x10	1	1	1	1
+10x20	1	1	1	1
+12x24	1	1	1	1
+16x CorA 1/2h Inv.	0	0	1	1
+16x CorA 1/4h Inv.	0	0	1	1
+16x CorA 3/4h Inv.	0	0	1	1
+16x CorA Inv.	0	0	1	1
+16x CorA Steep Inv.	0	0	1	1
+16x CorB 1/2h Inv.	0	0	1	1
+16x CorB 1/4h Inv.	0	0	1	1
+16x CorB 3/4h Inv.	0	0	1	1
+16x CorB Inv.	0	0	1	1
+16x CorB Steep Inv.	0	0	1	1
+16x CorC 1/2h Inv.	0	0	1	1
+16x CorC 1/4h Inv.	0	0	1	1
+16x CorC 3/4h Inv.	0	0	1	1
+16x CorC Inv.	0	0	1	1
+16x CorC Steep Inv.	0	0	1	1
+16x CorD 1/2h Inv.	0	0	1	1
+16x CorD 1/4h Inv.	0	0	1	1
+16x CorD 3/4h Inv.	0	0	1	1
+16x CorD Inv.	0	0	1	1
+16x CorD Steep Inv.	0	0	1	1
+16x CornerA	0	0	1	1
+16x CornerA 1/2h	0	0	1	1
+16x CornerA 1/4h	0	0	1	1
+16x CornerA 3/4h	0	0	1	1
+16x CornerA Steep	0	0	1	1
+16x CornerB	0	0	1	1
+16x CornerB 1/2h	0	0	1	1
+16x CornerB 1/4h	0	0	1	1
+16x CornerB 3/4h	0	0	1	1
+16x CornerB Steep	0	0	1	1
+16x CornerC	0	0	1	1
+16x CornerC 1/2h	0	0	1	1
+16x CornerC 1/4h	0	0	1	1
+16x CornerC 3/4h	0	0	1	1
+16x CornerC Steep	0	0	1	1
+16x CornerD	0	0	1	1
+16x CornerD 1/2h	0	0	1	1
+16x CornerD 1/4h	0	0	1	1
+16x CornerD 3/4h	0	0	1	1
+16x CornerD Steep	0	0	1	1
+16x Cube	1	1	1	1
+16x Cube 1/2h	0	0	1	1
+16x Cube 1/4h	0	0	1	1
+16x Cube 3/4h	0	0	1	1
+16x Cube Steep	0	0	1	1
+16x Ramp	0	0	1	1
+16x Ramp 1/2h	0	0	1	1
+16x Ramp 1/2h Inv.	0	0	1	1
+16x Ramp 1/4h	0	0	1	1
+16x Ramp 1/4h Inv.	0	0	1	1
+16x Ramp 3/4h	0	0	1	1
+16x Ramp 3/4h Inv.	0	0	1	1
+16x Ramp Inv.	0	0	1	1
+16x Ramp Steep	0	0	1	1
+16x Ramp Steep Inv.	0	0	1	1
+16x Wedge	0	0	1	1
+16x Wedge 1/2h	0	0	1	1
+16x Wedge 1/4h	0	0	1	1
+16x Wedge 3/4h	0	0	1	1
+16x Wedge Steep	0	0	1	1
+16x16 Base	1	1	1	1
+16x32 Base	1	1	1	1
+1x1	1	1	1	1
+1x1 Cone	1	1	1	1
+1x1 Print	1	1	1	1
+1x1 Round	1	1	1	1
+1x10	1	1	1	1
+1x10F	1	1	1	1
+1x12	1	1	1	1
+1x12F	1	1	1	1
+1x12x5	1	1	1	1
+1x16	1	1	1	1
+1x16F	1	1	1	1
+1x1F	1	1	1	1
+1x1F Print	1	1	1	1
+1x1F Round	1	1	1	1
+1x1x5	1	1	1	1
+1x2	1	1	1	1
+1x2F	1	1	1	1
+1x2F Print	1	1	1	1
+1x2x5	1	1	1	1
+1x3	1	1	1	1
+1x3 Arch	1	1	1	1
+1x3 Arch Up	1	1	1	1
+1x3F	1	1	1	1
+1x3x5	1	1	1	1
+1x4	1	1	1	1
+1x4 Arch	1	1	1	1
+1x4 Arch Up	1	1	1	1
+1x4F	1	1	1	1
+1x4x2 Bars	1	1	1	1
+1x4x2 Fence	1	1	1	1
+1x4x2 Picket	1	1	1	1
+1x4x4 Print	1	1	1	1
+1x4x5	1	1	1	1
+1x4x5 Window	1	1	1	1
+1x5 Arch	1	1	1	1
+1x5 Arch Up	1	1	1	1
+1x6	1	1	1	1
+1x6F	1	1	1	1
+1x6x1 Arch	1	1	1	1
+1x6x1 Arch Up	1	1	1	1
+1x6x2 Arch	1	1	1	1
+1x6x2 Arch Up	1	1	1	1
+1x6x5	1	1	1	1
+1x8	1	1	1	1
+1x8 Arch	1	1	1	1
+1x8 Arch Up	1	1	1	1
+1x8F	1	1	1	1
+25° Crest 1x	1	1	1	1
+25° Crest 2x	1	1	1	1
+25° Crest 4x	1	1	1	1
+25° Crest Corner	1	1	1	1
+25° Crest End	1	1	1	1
+25° Ramp 1x	1	1	1	1
+25° Ramp 2x	1	1	1	1
+25° Ramp 4x	1	1	1	1
+25° Ramp Corner	1	1	1	1
+2x10	1	1	1	1
+2x10F	1	1	1	1
+2x12x5	1	1	1	1
+2x2	1	1	1	1
+2x2 Corner	1	1	1	1
+2x2 Disc	1	1	1	1
+2x2 Round	1	1	1	1
+2x2F	1	1	1	1
+2x2F Print	1	1	1	1
+2x2F Round	1	1	1	1
+2x2x2 Cone	1	1	1	1
+2x2x3	1	1	1	1
+2x2x5	1	1	1	1
+2x2x5 Lattice	1	1	1	1
+2x3	1	1	1	1
+2x3F	1	1	1	1
+2x3x5	1	1	1	1
+2x4	1	1	1	1
+2x4F	1	1	1	1
+2x4x3	1	1	1	1
+2x4x5	1	1	1	1
+2x6	1	1	1	1
+2x6F	1	1	1	1
+2x6x3	1	1	1	1
+2x6x5	1	1	1	1
+2x8	1	1	1	1
+2x8F	1	1	1	1
+32x CorA 1/2h Inv.	0	0	1	1
+32x CorA 1/4h Inv.	0	0	1	1
+32x CorA 3/4h Inv.	0	0	1	1
+32x CorA Inv.	0	0	1	1
+32x CorA Steep Inv.	0	0	1	1
+32x CorB 1/2h Inv.	0	0	1	1
+32x CorB 1/4h Inv.	0	0	1	1
+32x CorB 3/4h Inv.	0	0	1	1
+32x CorB Inv.	0	0	1	1
+32x CorB Steep Inv.	0	0	1	1
+32x CorC 1/2h Inv.	0	0	1	1
+32x CorC 1/4h Inv.	0	0	1	1
+32x CorC 3/4h Inv.	0	0	1	1
+32x CorC Inv.	0	0	1	1
+32x CorC Steep Inv.	0	0	1	1
+32x CorD 1/2h Inv.	0	0	1	1
+32x CorD 1/4h Inv.	0	0	1	1
+32x CorD 3/4h Inv.	0	0	1	1
+32x CorD Inv.	0	0	1	1
+32x CorD Steep Inv.	0	0	1	1
+32x CornerA	0	0	1	1
+32x CornerA 1/2h	0	0	1	1
+32x CornerA 1/4h	0	0	1	1
+32x CornerA 3/4h	0	0	1	1
+32x CornerA Steep	0	0	1	1
+32x CornerB	0	0	1	1
+32x CornerB 1/2h	0	0	1	1
+32x CornerB 1/4h	0	0	1	1
+32x CornerB 3/4h	0	0	1	1
+32x CornerB Steep	0	0	1	1
+32x CornerC	0	0	1	1
+32x CornerC 1/2h	0	0	1	1
+32x CornerC 1/4h	0	0	1	1
+32x CornerC 3/4h	0	0	1	1
+32x CornerC Steep	0	0	1	1
+32x CornerD	0	0	1	1
+32x CornerD 1/2h	0	0	1	1
+32x CornerD 1/4h	0	0	1	1
+32x CornerD 3/4h	0	0	1	1
+32x CornerD Steep	0	0	1	1
+32x Cube	1	1	1	1
+32x Cube 1/2h	0	0	1	1
+32x Cube 1/4h	0	0	1	1
+32x Cube 3/4h	0	0	1	1
+32x Cube Steep	0	0	1	1
+32x Ramp	0	0	1	1
+32x Ramp 1/2h	0	0	1	1
+32x Ramp 1/2h Inv.	0	0	1	1
+32x Ramp 1/4h	0	0	1	1
+32x Ramp 1/4h Inv.	0	0	1	1
+32x Ramp 3/4h	0	0	1	1
+32x Ramp 3/4h Inv.	0	0	1	1
+32x Ramp Inv.	0	0	1	1
+32x Ramp Steep	0	0	1	1
+32x Ramp Steep Inv.	0	0	1	1
+32x Water	1	1	1	1
+32x Wedge	0	0	1	1
+32x Wedge 1/2h	0	0	1	1
+32x Wedge 1/4h	0	0	1	1
+32x Wedge 3/4h	0	0	1	1
+32x Wedge Steep	0	0	1	1
+32x32 Base	1	1	1	1
+32x32 Road	1	1	1	1
+32x32 Road C	1	1	1	1
+32x32 Road T	1	1	1	1
+32x32 Road X	1	1	1	1
+45° Crest 1x	1	1	1	1
+45° Crest 2x	1	1	1	1
+45° Crest 4x	1	1	1	1
+45° Crest Corner	1	1	1	1
+45° Crest End	1	1	1	1
+45° Ramp 1x	1	1	1	1
+45° Ramp 2x	1	1	1	1
+45° Ramp 2x Print	1	1	1	1
+45° Ramp 4x	1	1	1	1
+45° Ramp Corner	1	1	1	1
+48x48 Base	1	1	1	1
+4x CornerA	0	0	1	1
+4x CornerA Inv.	0	0	1	1
+4x CornerB	0	0	1	1
+4x CornerB Inv.	0	0	1	1
+4x CornerC	0	0	1	1
+4x CornerC Inv.	0	0	1	1
+4x CornerD	0	0	1	1
+4x CornerD Inv.	0	0	1	1
+4x Cube	1	1	1	1
+4x Ramp	0	0	1	1
+4x Ramp Inv.	0	0	1	1
+4x Wedge	0	0	1	1
+4x10	1	1	1	1
+4x10F	1	1	1	1
+4x12	1	1	1	1
+4x12F	1	1	1	1
+4x16	1	1	1	1
+4x16F	1	1	1	1
+4x4	1	1	1	1
+4x4F	1	1	1	1
+4x6	1	1	1	1
+4x6F	1	1	1	1
+4x8	1	1	1	1
+4x8F	1	1	1	1
+64x CorA 1/2h Inv.	0	0	1	1
+64x CorA 1/4h Inv.	0	0	1	1
+64x CorA 3/4h Inv.	0	0	1	1
+64x CorA Inv.	0	0	1	1
+64x CorB 1/2h Inv.	0	0	1	1
+64x CorB 1/4h Inv.	0	0	1	1
+64x CorB 3/4h Inv.	0	0	1	1
+64x CorB Inv.	0	0	1	1
+64x CorC 1/2h Inv.	0	0	1	1
+64x CorC 1/4h Inv.	0	0	1	1
+64x CorC 3/4h Inv.	0	0	1	1
+64x CorC Inv.	0	0	1	1
+64x CorD 1/2h Inv.	0	0	1	1
+64x CorD 1/4h Inv.	0	0	1	1
+64x CorD 3/4h Inv.	0	0	1	1
+64x CorD Inv.	0	0	1	1
+64x CornerA	0	0	1	1
+64x CornerA 1/2h	0	0	1	1
+64x CornerA 1/4h	0	0	1	1
+64x CornerA 3/4h	0	0	1	1
+64x CornerB	0	0	1	1
+64x CornerB 1/2h	0	0	1	1
+64x CornerB 1/4h	0	0	1	1
+64x CornerB 3/4h	0	0	1	1
+64x CornerC	0	0	1	1
+64x CornerC 1/2h	0	0	1	1
+64x CornerC 1/4h	0	0	1	1
+64x CornerC 3/4h	0	0	1	1
+64x CornerD	0	0	1	1
+64x CornerD 1/2h	0	0	1	1
+64x CornerD 1/4h	0	0	1	1
+64x CornerD 3/4h	0	0	1	1
+64x Cube	1	1	1	1
+64x Cube 1/2h	0	0	1	1
+64x Cube 1/4h	0	0	1	1
+64x Cube 3/4h	0	0	1	1
+64x Ramp	0	0	1	1
+64x Ramp 1/2h	0	0	1	1
+64x Ramp 1/2h Inv.	0	0	1	1
+64x Ramp 1/4h	0	0	1	1
+64x Ramp 1/4h Inv.	0	0	1	1
+64x Ramp 3/4h	0	0	1	1
+64x Ramp 3/4h Inv.	0	0	1	1
+64x Ramp Inv.	0	0	1	1
+64x Wedge	0	0	1	1
+64x Wedge 1/2h	0	0	1	1
+64x Wedge 1/4h	0	0	1	1
+64x Wedge 3/4h	0	0	1	1
+64x64 Base	1	1	1	1
+6x10F	1	1	1	1
+6x12F	1	1	1	1
+6x16F	1	1	1	1
+6x24F	1	1	1	1
+6x6F	1	1	1	1
+6x8F	1	1	1	1
+72° Ramp 1x	1	1	1	1
+72° Ramp 2x	1	1	1	1
+72° Ramp Corner	1	1	1	1
+80° Ramp 1x	1	1	1	1
+80° Ramp 2x	1	1	1	1
+80° Ramp Corner	1	1	1	1
+8x CorA 1/2h Inv.	0	0	1	1
+8x CorA 1/4h Inv.	0	0	1	1
+8x CorA 3/4h Inv.	0	0	1	1
+8x CorA Inv.	0	0	1	1
+8x CorA Steep Inv.	0	0	1	1
+8x CorB 1/2h Inv.	0	0	1	1
+8x CorB 1/4h Inv.	0	0	1	1
+8x CorB 3/4h Inv.	0	0	1	1
+8x CorB Inv.	0	0	1	1
+8x CorB Steep Inv.	0	0	1	1
+8x CorC 1/2h Inv.	0	0	1	1
+8x CorC 1/4h Inv.	0	0	1	1
+8x CorC 3/4h Inv.	0	0	1	1
+8x CorC Steep Inv.	0	0	1	1
+8x CorC inv.	0	0	1	1
+8x CorD 1/2h Inv.	0	0	1	1
+8x CorD 1/4h Inv.	0	0	1	1
+8x CorD 3/4h Inv.	0	0	1	1
+8x CorD Inv.	0	0	1	1
+8x CorD Steep Inv.	0	0	1	1
+8x CornerA	0	0	1	1
+8x CornerA 1/2h	0	0	1	1
+8x CornerA 1/4h	0	0	1	1
+8x CornerA 3/4h	0	0	1	1
+8x CornerA Steep	0	0	1	1
+8x CornerB	0	0	1	1
+8x CornerB 1/2h	0	0	1	1
+8x CornerB 1/4h	0	0	1	1
+8x CornerB 3/4h	0	0	1	1
+8x CornerB Steep	0	0	1	1
+8x CornerC	0	0	1	1
+8x CornerC 1/2h	0	0	1	1
+8x CornerC 1/4h	0	0	1	1
+8x CornerC 3/4h	0	0	1	1
+8x CornerC Steep	0	0	1	1
+8x CornerD	0	0	1	1
+8x CornerD 1/2h	0	0	1	1
+8x CornerD 1/4h	0	0	1	1
+8x CornerD 3/4h	0	0	1	1
+8x CornerD Steep	0	0	1	1
+8x Cube	1	1	1	1
+8x Cube 1/2h	0	0	1	1
+8x Cube 1/4h	0	0	1	1
+8x Cube 3/4h	0	0	1	1
+8x Cube Steep	0	0	1	1
+8x Ramp	0	0	1	1
+8x Ramp 1/2h	0	0	1	1
+8x Ramp 1/2h Inv.	0	0	1	1
+8x Ramp 1/4h	0	0	1	1
+8x Ramp 1/4h Inv.	0	0	1	1
+8x Ramp 3/4h	0	0	1	1
+8x Ramp 3/4h Inv.	0	0	1	1
+8x Ramp Inv.	0	0	1	1
+8x Ramp Steep	0	0	1	1
+8x Ramp Steep Inv.	0	0	1	1
+8x Rapids	1	1	1	1
+8x River	1	1	1	1
+8x Water	1	1	1	1
+8x Wedge	0	0	1	1
+8x Wedge 1/2h	0	0	1	1
+8x Wedge 1/4h	0	0	1	1
+8x Wedge 3/4h	0	0	1	1
+8x Wedge Steep	0	0	1	1
+8x16	1	1	1	1
+8x16F	1	1	1	1
+8x8	1	1	1	1
+8x8 Grill	1	1	1	1
+8x8F	1	1	1	1
+Blockhead Hole	0	0	1	1
+Castle Wall	1	1	1	1
+Checkpoint	1	1	1	1
+Christmas Tree	0	1	1	1
+Coffin	0	1	1	1
+Coffin Standing	0	1	1	1
+Glassiest Door	0	1	1	1
+Gravestone	0	1	1	1
+Horse Hole	0	0	1	1
+House Door	0	1	1	1
+Jail Door	0	1	1	1
+Music Brick	1	1	1	1
+Pine Tree	1	1	1	1
+Plain Door	0	1	1	1
+Poster 8x	0	1	1	0
+Pumpkin	0	1	1	1
+Pumpkin_Ascii	0	1	1	1
+Pumpkin_Face	0	1	1	1
+Pumpkin_Scared	0	1	1	1
+Shark Hole	0	0	1	1
+Skull	0	1	1	1
+Skull Angry	0	1	1	1
+Skull Angry Open	0	1	1	1
+Skull Cool	0	1	1	1
+Skull Cool Open	0	1	1	1
+Skull Murray	0	1	1	1
+Skull Murray Open	0	1	1	1
+Skull Open	0	1	1	1
+Skull Sad	0	1	1	1
+Skull Sad Open	0	1	1	1
+Spawn Point	1	1	1	1
+Teledoor	0	1	1	1
+Treasure Chest	0	1	1	1
+Vehicle Spawn	1	1	1	1
+Window Door	0	1	1	1
+Zombie Hole	0	0	1	1
